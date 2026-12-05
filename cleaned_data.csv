@@ -1,0 +1,1001 @@
+id,name,signup_date,last_login,age,income,country,email,phone,purchase_amount,preferred_contact,subscription,latitude,longitude,comments,product_codes,feedback_score,canceled,extra_json,ref_id,promo_group
+461,Unknown,2023-01-27,2024-03-18,31,55930.0,United States,,,123.27,Phone,No,-41.833318,120.772881,,"P332,P856,P601,P245",3,,"{""ref"": 1078, ""promo"": ""B""}",1078,B
+975,Élodie Chen,2024-09-18,2025-02-13,,-92095.0,Brazil,élodie99@example.com,+18382370844,-223.6,Phone,,36.589901,120.404971,Loved it 😊,"P832,P792,P405",5,No,"{""ref"": 3635, ""promo"": null}",3635,
+841,Unknown,2022-01-20,2024-02-08,,54609.0,Brazil,header@example.com,0493397453,90.25,Email,Yes,76.690721,-121.789961,,"P410,P361,P329",4,No,"{""ref"": 7188, ""promo"": ""A""}",7188,A
+576,Unknown,2023-08-28,2024-07-07,49,37306.0,United States,,0441429049,241.54,,Yes,57.92957,57.423877,Loved it 😊,"P565,P515,P870",3,No,"{""ref"": 1735, ""promo"": ""A""}",1735,A
+328,Mikhail Khan,2023-09-30,2025-11-19,,77409.0,Brazil,mikhail88@hotmail.com,0444953006,196.42,,Yes,51.950694,6.21686,spaced out,P174,2,No,"{""ref"": 4008, ""promo"": ""C""}",4008,C
+674,Élodie García,2025-10-20,2024-04-29,,57638.0,United States,élodie40@mail.org,+11786057767,153.57,Email,Yes,41.106754,-55.509805,Great service!,"P643,P554",,No,"{""ref"": 1211, ""promo"": ""B""}",1211,B
+640,Élodie O'Reilly Jr,2022-12-15,2025-11-18,,84914.0,United Kingdom,élodie26@gmail.com,0407718235,82.68,,No,78.387212,-113.136094,Loved it 😊,"P546,P463,P451,P363",3,No,"{""ref"": 4690, ""promo"": ""C""}",4690,C
+237,Sara Brown,2023-02-22,2023-12-28,,57982.0,United States,sara80@example.com,4346066643,126.29,,Yes,-82.516885,-126.596448,,"P778,P806",4,Yes,"{""ref"": 4004, ""promo"": ""C""}",4004,C
+931,Sara Chen,2020-12-03,2024-04-14,,57000.0,United Kingdom,sara20@gmail.com,+440910276471,72.12,Phone,Yes,,,,P233,2,No,"{""ref"": 8373, ""promo"": ""B""}",8373,B
+646,Charlie Chen,2021-11-23,2025-06-16,,90577.0,United States,charlie39@mail.org,+448628868879,99.29,Email,Yes,-68.419603,84.573305,spaced out,P632,1,No,"{""ref"": 5910, ""promo"": ""C""}",5910,C
+465,Zoë Khan Jr,2024-04-12,2024-06-17,,60000.0,France,zoë86@mail.org,0629179265,173.83,Phone,Yes,-68.362699,-84.39018,,P848,2,Yes,"{""ref"": 5033, ""promo"": null}",5033,
+68,José García,2022-11-01,2024-04-25,,73677.0,United States,josé80@example.com,+445503758997,103.82,Phone,Yes,64.514295,-25.56215,,"P818,P208,P146",4,Yes,"{""ref"": 5166, ""promo"": ""B""}",5166,B
+469,Charlie D'Amico,2021-07-27,2024-08-20,,18920.0,United States,charlie51@company.co.uk,+14117614215,105.93,,No,-79.587999,164.804328,,"P590,P127,P961",5,No,"{""ref"": 9364, ""promo"": null}",9364,
+998,Mikhail Nguyen Sr,2023-04-13,2024-11-16,,30575.0,United States,mikhail34@mail.org,9215296458,265.64,Phone,Yes,-60.023068,175.023647,,"P198,P544",1,No,"{""ref"": 1051, ""promo"": ""A""}",1051,A
+433,Diana García,2021-09-20,,,25509.0,United States,diana46@hotmail.com,0437103073,69.86,Email,No,-52.073107,164.681287,,"P667,P828,P119,P669",2,Yes,"{""ref"": 3159, ""promo"": ""A""}",3159,A
+456,Élodie Lopez,2022-04-24,2024-03-28,,47296.0,Brazil,élodie4@mail.org,6815947470,108.18,Phone,Yes,48.162173,-30.058405,Loved it 😊,"P108,P982",4,,"{""ref"": 9254, ""promo"": ""C""}",9254,C
+597,李 Nguyen,2025-11-28,2025-06-12,43,73953.0,Spain,李18@gmail.com,,-82.36,Email,No,-62.335612,26.138604,,"P345,P552,P708,P903",5,No,"{""ref"": 8268, ""promo"": ""C""}",8268,C
+733,O'Neil Smith,2023-12-04,2025-03-07,,63276.0,United Kingdom,oneil76@mail.org,5371564153,113.8,,,18.325212,29.425193,Great service!,"P318,P883,P338,P192",5,,"{""ref"": 2528, ""promo"": ""A""}",2528,A
+144,José Brown,2021-06-10,2025-07-22,40,64000.0,France,josé69@example.com,2897317912,108.45,,Yes,-53.074865,-111.352421,spaced out,"P638,P811,P594",4,,"{""ref"": 1599, ""promo"": ""B""}",1599,B
+184,Anne-Marie Chen,2022-11-01,2024-12-26,47,44056.0,United States,annemarie15@hotmail.com,1814396661,77.52,Email,No,-50.312482,-112.882226,,"P851,P103,P196",3,,"{""ref"": 4909, ""promo"": ""B""}",4909,B
+836,Sara Khan,2021-06-26,2024-06-17,,35798.0,France,sara32@mail.org,+446481105129,95.18,Email,No,,-54.596124,,"P582,P609,P732,P629",1,Yes,"{""ref"": 9080, ""promo"": ""A""}",9080,A
+714,Diana D'Amico,2024-12-30,,,38457.0,France,diana79@company.co.uk,+10453980488,122.4,Phone,Yes,-43.207532,8.797104,,P856,4,No,"{""ref"": 2204, ""promo"": null}",2204,
+766,Élodie Brown,2022-02-11,2024-08-26,,35858.0,United Kingdom,élodie70@company.co.uk,3317931347,250.33,Phone,No,-66.058236,-122.854765,Great service!,"P215,P921",,No,"{""ref"": 9170, ""promo"": null}",9170,
+282,Zoë Lopez,2025-10-29,2025-05-27,35,43297.0,Germany,zoë71@company.co.uk,+443816432126,199.36,Email,Yes,-75.434529,-34.927136,Great service!,"P529,P874",5,No,"{""ref"": 4504, ""promo"": ""A""}",4504,A
+859,Élodie García,2023-04-25,2024-11-17,48,70704.0,Brazil,élodie95@mail.org,9641135076,97.6,,Yes,-60.210041,74.377486,,P141,3,No,"{""ref"": 6147, ""promo"": ""A""}",6147,A
+413,José O'Reilly,2022-01-28,,,59638.0,France,josé20@mail.org,7551545260,163.7,Phone,No,-20.842792,-165.961435,Loved it 😊,P130,3,No,"{""ref"": 4497, ""promo"": ""B""}",4497,B
+545,Sara Smith,2024-06-07,2025-03-13,,44694.0,Brazil,sara87@company.co.uk,5932135961,33.19,Phone,,2.701019,12.799373,Great service!,P259,3,,"{""ref"": 9115, ""promo"": ""B""}",9115,B
+978,Zoë O'Reilly,2023-05-20,2025-10-15,,70517.0,United States,zoë6@hotmail.com,+441745741791,7376.63,Email,Yes,0.111516,148.24264,,"P344,P160",1,Yes,"{""ref"": 9971, ""promo"": ""A""}",9971,A
+194,Anne-Marie Nguyen,2023-12-02,2025-02-06,,55822.0,Brazil,annemarie95@mail.org,0377107044,131.74,,No,87.662972,-29.678606,,"P554,P145,P329,P310",3,Yes,"{""ref"": 9872, ""promo"": ""C""}",9872,C
+897,Charlie Brown,2022-09-10,2023-12-13,,56567.0,Spain,charlie37@hotmail.com,6676226761,196.62,,No,-62.686276,35.210885,,"P841,P874,P274",3,No,"{""ref"": 7000, ""promo"": ""C""}",7000,C
+668,Charlie Lopez,2021-06-18,2024-10-26,,22138.0,United Kingdom,charlie88@company.co.uk,0440375353,145.73,,Yes,0.436912,83.335089,,"P524,P562,P950",,Yes,"{""ref"": 7048, ""promo"": null}",7048,
+775,José O'Reilly,2021-11-24,,42,-61291.0,United Kingdom,josé48@gmail.com,4558048294,138.33,,Yes,70.318522,34.90028,,"P988,P850",2,,"{""ref"": 6917, ""promo"": null}",6917,
+702,O'Neil García,2021-09-19,2024-11-20,,38828.0,Australia,,0410728394,219.97,Phone,Yes,-3.864893,154.389438,,"P724,P814,P754",2,Yes,"{""ref"": 7469, ""promo"": ""B""}",7469,B
+72,Anne-Marie D'Amico,2024-09-22,2024-06-07,,75602.0,Australia,annemarie15@company.co.uk,0458877043,170.27,Email,,,,Loved it 😊,"P955,P206,P310,P650",4,,"{""ref"": 2181, ""promo"": ""B""}",2181,B
+415,Sara Johnson,2024-02-26,2024-04-10,85,99000.0,France,sara65@company.co.uk,9550493266,164.87,Email,Yes,-69.094987,164.130778,,"P835,P661",1,,"{""ref"": 2709, ""promo"": ""C""}",2709,C
+69,李 Nguyen,2021-11-26,2024-04-09,,,Spain,李56@mail.org,9221699586,224.44,,No,-32.391072,142.388362,,"P241,P522",5,Yes,"{""ref"": 4560, ""promo"": ""B""}",4560,B
+734,Zoë Brown,2022-08-02,2025-10-05,,17933.0,Germany,zoë48@mail.org,+442474246847,38.08,,No,-67.171676,-38.972718,Great service!,"P833,P324,P493",1,No,"{""ref"": 1396, ""promo"": null}",1396,
+574,Alice Khan,2021-05-22,2024-01-10,87,105232.0,Australia,alice89@hotmail.com,0306951657,102.56,Phone,Yes,,,,"P984,P784",5,,"{""ref"": 4631, ""promo"": ""B""}",4631,B
+744,Bob O'Reilly,2023-06-10,2024-03-11,43,44816.0,United Kingdom,bob66@gmail.com,0719129433,113.82,Phone,Yes,57.687765,117.482692,Loved it 😊,"P425,P130,P180",1,Yes,"{""ref"": 2864, ""promo"": ""C""}",2864,C
+311,李 García,2022-11-09,2024-06-27,,53079.0,Brazil,李65@mail.org,+448839062467,144.59,Phone,Yes,,-38.536778,,P407,2,Yes,"{""ref"": 3674, ""promo"": ""B""}",3674,B
+67,Élodie D'Amico,2023-07-23,2025-06-22,,75259.0,Brazil,élodie15@company.co.uk,+18993588916,118.33,,Yes,-23.036745,99.508666,Great service!,P758,4,No,"{""ref"": 2226, ""promo"": null}",2226,
+310,Bob O'Reilly,2025-06-11,,56,33879.0,Spain,bob75@company.co.uk,3141961560,-37.31,Phone,No,-10.907102,40.65825,spaced out,P897,4,No,"{""ref"": 5798, ""promo"": ""A""}",5798,A
+727,Alice D'Amico,2025-03-19,2025-10-07,,53932.0,Germany,alice37@company.co.uk,+16495060541,37.89,Phone,No,31.619322,-37.462599,,"P860,P908,P347,P747",5,,"{""ref"": 1745, ""promo"": null}",1745,
+38,O'Neil Smith,2025-02-28,2024-11-06,,80551.0,United States,oneil39@company.co.uk,3752431069,271.74,Phone,No,-73.138542,-47.622311,Great service!,"P858,P145",1,No,"{""ref"": 9255, ""promo"": ""C""}",9255,C
+643,Alice Smith,2025-02-18,2024-09-02,,79435.0,United Kingdom,alice54@hotmail.com,6841546351,157.33,Phone,Yes,72.784759,114.266825,,"P682,P790,P495,P467",4,Yes,"{""ref"": 7747, ""promo"": ""A""}",7747,A
+347,José O'Reilly,,,27,62153.0,United States,josé55@hotmail.com,3024530123,34.23,Phone,Yes,-60.160583,160.451333,,P230,5,,"{""ref"": 1268, ""promo"": ""A""}",1268,A
+214,Diana Khan,2023-01-15,2024-08-05,39,,Australia,,+442447951330,-43.34,,No,-74.18403,-53.774305,spaced out,"P587,P671,P112,P451",4,,"{""ref"": 9175, ""promo"": ""B""}",9175,B
+210,O'Neil Khan,2022-03-25,2025-11-24,,81016.0,Spain,oneil76@mail.org,4595764038,67.79,Email,Yes,-34.134847,-16.120746,,"P681,P869",1,Yes,"{""ref"": 6067, ""promo"": ""B""}",6067,B
+100,Diana O'Reilly,2023-11-19,2025-01-04,47,46743.0,United States,diana84@gmail.com,+443938276153,56.57,,Yes,-58.138113,-148.067088,,P857,5,,"{""ref"": 8584, ""promo"": ""C""}",8584,C
+894,Zoë Khan,2025-05-25,2025-05-31,46,52643.0,Australia,zoë40@hotmail.com,+19720409324,228.53,Email,Yes,66.516061,-114.963285,,"P330,P214,P485,P297",5,,"{""ref"": 9158, ""promo"": ""B""}",9158,B
+992,Bob Brown,2022-11-16,,,94000.0,Australia,bob15@gmail.com,0459491926,187.15,,,-43.712577,78.979736,,P385,3,Yes,"{""ref"": 1010, ""promo"": ""A""}",1010,A
+200,Anne-Marie O'Reilly,2020-12-04,2024-11-19,,89000.0,Spain,annemarie16@company.co.uk,4151315285,-1.85,,Yes,-81.766434,133.75325,spaced out,"P961,P671",,No,"{""ref"": 3242, ""promo"": null}",3242,
+165,Élodie Nguyen,2023-04-07,2025-05-23,31,63050.0,Australia,élodie90@hotmail.com,+440414545635,32480.68,,No,-29.8361,97.528393,,P541,3,Yes,"{""ref"": 2587, ""promo"": ""A""}",2587,A
+997,O'Neil Smith,2021-07-12,2024-08-05,,52520.0,Germany,,+447265581326,184.71,,Yes,,,,"P307,P761",1,Yes,"{""ref"": 3720, ""promo"": ""C""}",3720,C
+812,Mikhail García,2024-01-13,2024-02-14,,79829.0,France,mikhail3@company.co.uk,6603098051,110.24,Phone,Yes,-27.896969,-160.296226,,P809,2,Yes,"{""ref"": 8982, ""promo"": ""B""}",8982,B
+903,Élodie Khan,2025-01-15,,,88194.0,Germany,élodie1@hotmail.com,6335231754,126.89,Phone,Yes,,-14.91043,Great service!,"P192,P806,P311,P730",5,No,"{""ref"": 8366, ""promo"": null}",8366,
+993,Alice Johnson,2023-08-16,2024-11-04,,52488.0,Germany,alice58@mail.org,0480345948,39.55,Email,Yes,58.140643,-95.388732,,P105,1,,"{""ref"": 9778, ""promo"": ""B""}",9778,B
+227,Charlie Brown,2022-09-03,2025-10-14,,94502.0,France,charlie28@company.co.uk,8552457871,69.95,,Yes,38.848494,147.251707,,P332,3,No,"{""ref"": 6695, ""promo"": ""C""}",6695,C
+846,Mikhail Smith,2021-07-15,2024-12-17,42,58398.0,France,mikhail97@mail.org,3642209470,162.9,Phone,No,-1.971288,-53.406046,Great service!,P675,5,No,"{""ref"": 8311, ""promo"": ""A""}",8311,A
+446,李 Brown,2021-02-23,2024-06-02,32,42632.0,Spain,李4@company.co.uk,2673512724,87.26,,No,23.320385,-160.440467,spaced out,"P728,P580,P520,P366",2,No,"{""ref"": 5565, ""promo"": ""C""}",5565,C
+138,Anne-Marie D'Amico,,2025-11-13,,56000.0,France,annemarie19@example.com,+448700794200,85.85,,No,54.513621,-178.332472,Loved it 😊,"P146,P265,P856",,No,"{""ref"": 5578, ""promo"": null}",5578,
+428,Charlie O'Reilly,2021-02-24,2024-05-21,,6608.0,Germany,charlie62@hotmail.com,+14733145461,371.02,,No,13.910225,131.607772,,"P703,P943,P424,P318",1,Yes,"{""ref"": 1228, ""promo"": ""C""}",1228,C
+198,Bob Brown,2023-05-28,2024-05-31,33,57000.0,Australia,bob19@mail.org,7021648712,142.32,Phone,Yes,23.871941,155.530118,,"P462,P230,P511,P813",3,,"{""ref"": 2765, ""promo"": ""A""}",2765,A
+568,Élodie O'Reilly,2022-05-11,2024-08-10,26,76288.0,Spain,élodie11@gmail.com,+448606734767,28.99,,No,-2.881914,-178.087149,spaced out,P848,2,Yes,"{""ref"": 3402, ""promo"": null}",3402,
+21,Mikhail Lopez,2025-09-30,,,51808.0,Australia,mikhail68@example.com,1836736576,88.63,,Yes,57.242658,129.86301,,P193,,No,"{""ref"": 1982, ""promo"": ""C""}",1982,C
+689,José Nguyen,2022-05-12,2025-06-24,,42634.0,Brazil,josé20@company.co.uk,+17635064272,27.65,Phone,No,32.345499,-159.595044,,"P507,P238,P985,P271",3,Yes,"{""ref"": 5039, ""promo"": ""A""}",5039,A
+927,José Khan,2021-03-26,2024-03-09,27,95612.0,Spain,josé31@hotmail.com,+12750769769,112.66,Email,No,-18.99371,132.141666,,P219,2,Yes,"{""ref"": 9158, ""promo"": ""C""}",9158,C
+206,Anne-Marie Chen,2023-04-18,2024-02-28,70,28711.0,United States,annemarie36@hotmail.com,,235.5,Email,Yes,65.584485,-9.644434,Great service!,"P179,P153,P240",3,Yes,"{""ref"": 9198, ""promo"": ""A""}",9198,A
+454,Sara Johnson Sr,2021-12-12,,67,75394.0,Germany,sara29@example.com,+441921496791,216.31,,,-81.326518,-50.381832,,"P931,P259",4,,"{""ref"": 3272, ""promo"": null}",3272,
+600,José O'Reilly Jr,2025-06-16,2024-01-29,,31734.0,Germany,josé73@mail.org,3279042338,169.82,Phone,No,65.33943,138.993637,spaced out,"P229,P717",3,,"{""ref"": 7658, ""promo"": ""C""}",7658,C
+866,Zoë O'Reilly,2023-11-18,2024-06-14,49,94064.0,United States,zoë51@example.com,3997021461,251.25,,,-1.838544,10.316377,Great service!,"P725,P977",3,Yes,"{""ref"": 5812, ""promo"": ""A""}",5812,A
+213,O'Neil Brown Jr,2022-01-27,,,31000.0,Spain,oneil23@gmail.com,+446457938970,240.27,Phone,Yes,10.736763,-176.482495,,"P752,P867,P409",3,,"{""ref"": 2298, ""promo"": null}",2298,
+318,Élodie García,2023-11-27,2024-11-27,,54774.0,United States,élodie65@mail.org,0499698829,51.96,Email,No,54.012774,-106.547172,,"P359,P485",5,,"{""ref"": 7247, ""promo"": ""C""}",7247,C
+889,Zoë Brown,2024-10-02,2024-09-06,65,12208.0,United States,zoë93@gmail.com,+18220448435,224.89,Phone,Yes,69.342998,-148.785636,spaced out,"P214,P922,P877,P135",3,,"{""ref"": 1279, ""promo"": ""A""}",1279,A
+16,Charlie Chen,2021-12-19,2025-07-07,,69034.0,United Kingdom,charlie75@company.co.uk,8867533963,243.04,,Yes,48.774092,-2.233585,,"P137,P229,P614,P704",1,,"{""ref"": 8486, ""promo"": ""A""}",8486,A
+661,Sara Khan,2021-05-30,2024-01-09,27,43543.0,United States,sara81@mail.org,0480210936,156.28,,No,84.807163,22.387972,,"P883,P567,P486",1,No,"{""ref"": 5099, ""promo"": ""A""}",5099,A
+533,Sara García,2024-01-06,2025-09-04,32,66587.0,Brazil,sara76@gmail.com,0480971861,143.54,Email,No,42.970167,-175.051601,Loved it 😊,"P819,P436,P808",2,Yes,"{""ref"": 6340, ""promo"": ""C""}",6340,C
+440,Alice O'Reilly,2025-07-06,2024-12-30,,19811.0,Brazil,alice11@mail.org,+443578037891,58.98,,Yes,-48.170822,-78.83838,Loved it 😊,"P710,P689,P114,P426",4,Yes,"{""ref"": 6014, ""promo"": ""A""}",6014,A
+243,Élodie Lopez,2024-02-19,2024-09-15,,,Germany,élodie80@gmail.com,7660465586,171.1,Phone,No,-19.104407,54.443872,,"P787,P186,P924,P782",1,No,"{""ref"": 2753, ""promo"": ""B""}",2753,B
+622,Unknown,2021-09-06,2025-06-08,,89493.0,Spain,,+447186442624,135.53,,No,,,Great service!,P614,2,Yes,"{""ref"": 8589, ""promo"": ""A""}",8589,A
+8,Zoë Nguyen,2025-11-29,2024-01-16,58,80563.0,Brazil,zoë54@company.co.uk,6804436995,22.33,Email,,,,spaced out,P938,2,No,"{""ref"": 1400, ""promo"": ""A""}",1400,A
+654,Diana García,2022-01-17,2024-12-16,21,12304.0,United Kingdom,diana47@gmail.com,4421117549,51.17,Email,No,-80.937085,-161.004507,,"P976,P740",3,Yes,"{""ref"": 3644, ""promo"": ""A""}",3644,A
+463,Bob García,2025-09-10,2025-08-28,61,79615.0,Spain,bob61@hotmail.com,7461215756,118.46,Email,No,83.429863,6.851621,,P626,4,No,"{""ref"": 3617, ""promo"": ""A""}",3617,A
+401,Sara García,2022-11-09,2025-03-23,,65000.0,Australia,sara78@mail.org,5949722042,196.25,Email,Yes,40.31515,-136.59897,,P564,2,Yes,"{""ref"": 7176, ""promo"": ""B""}",7176,B
+233,Sara O'Reilly,2021-12-25,2024-07-01,45,49297.0,France,sara76@company.co.uk,+448057215149,240.06,,Yes,-59.932457,-119.657082,Loved it 😊,"P417,P651,P813,P790",5,No,"{""ref"": 3363, ""promo"": ""C""}",3363,C
+281,Charlie Khan,2024-04-23,2025-02-10,41,,United States,charlie34@hotmail.com,8482669136,193.53,Email,No,66.250204,110.133144,,"P847,P142,P665,P831",4,No,"{""ref"": 4938, ""promo"": null}",4938,
+312,Bob Nguyen,2025-12-02,2024-06-27,37,55821.0,United States,bob90@example.com,+17718249898,142.61,,No,45.907547,-14.205781,,P378,1,No,"{""ref"": 6348, ""promo"": ""B""}",6348,B
+503,Bob Lopez,2023-05-11,2025-04-17,,66255.0,Australia,bob93@company.co.uk,5104848094,279.65,Phone,Yes,-23.529461,155.852951,spaced out,"P120,P977,P449,P965",5,Yes,"{""ref"": 5897, ""promo"": null}",5897,
+850,Diana Nguyen,2021-11-10,2025-01-29,24,101726.0,United States,diana62@gmail.com,8320143545,44.6,,No,-8.936931,89.626734,Loved it 😊,"P612,P543,P340,P529",3,,"{""ref"": 6069, ""promo"": ""A""}",6069,A
+929,Diana D'Amico,2025-07-25,2024-07-06,44,10111.0,Spain,diana78@mail.org,0284052185,30.3,Phone,No,42.565171,-161.403351,,P368,5,,"{""ref"": 7898, ""promo"": ""C""}",7898,C
+356,Charlie Khan,2024-03-19,,29,48816.0,United States,charlie25@mail.org,+443478536988,222.48,Email,Yes,74.716212,11.890392,,"P996,P110,P434,P275",5,No,"{""ref"": 8515, ""promo"": ""A""}",8515,A
+232,Sara Johnson,2022-07-27,2024-10-22,,61920.0,United Kingdom,sara29@hotmail.com,0430977688,17.36,,,-29.339428,118.398012,,"P823,P915,P472",2,Yes,"{""ref"": 9853, ""promo"": ""C""}",9853,C
+815,Anne-Marie Lopez,2022-03-15,2023-12-17,,64000.0,France,annemarie87@company.co.uk,+12983584480,234.31,,No,39.36926,-140.182704,spaced out,"P762,P613,P446,P299",1,,"{""ref"": 8387, ""promo"": ""C""}",8387,C
+607,Sara Khan,2021-06-14,2025-10-14,28,27597.0,Brazil,sara37@company.co.uk,0495843835,83.51,,Yes,-52.108751,111.248511,,"P163,P813",1,No,"{""ref"": 7250, ""promo"": null}",7250,
+557,Zoë Khan,,2024-10-16,,83106.0,Brazil,zoë88@example.com,0471408633,38.89,,No,19.01482,-137.806594,,"P392,P812,P654",2,No,"{""ref"": 8669, ""promo"": ""C""}",8669,C
+242,Zoë D'Amico,2023-04-16,2024-01-23,45,65000.0,Spain,zoë47@company.co.uk,+449551512294,204.05,Phone,,-84.530329,155.14153,,"P717,P918,P606",4,No,"{""ref"": 6983, ""promo"": ""C""}",6983,C
+459,O'Neil Lopez,2022-05-03,2024-04-08,,37448.0,United Kingdom,oneil97@gmail.com,2336931806,50.43,Phone,Yes,26.069869,-37.752873,,"P494,P766",5,No,"{""ref"": 6955, ""promo"": ""B""}",6955,B
+642,Mikhail Johnson,2025-06-13,2025-10-29,,62130.0,United Kingdom,mikhail21@mail.org,2007227683,-119.29,,Yes,-45.601449,-10.454309,,P157,3,No,"{""ref"": 1647, ""promo"": ""A""}",1647,A
+981,Mikhail Lopez,2021-03-18,,,26000.0,Australia,mikhail57@mail.org,+12295576930,-6.69,,No,74.752189,-84.353197,,P527,3,,"{""ref"": 5620, ""promo"": ""B""}",5620,B
+858,José Johnson,2021-11-23,2025-07-12,34,45075.0,United States,josé83@company.co.uk,3420457813,-71.22,,No,,,Great service!,"P387,P970",,Yes,"{""ref"": 4455, ""promo"": ""A""}",4455,A
+544,Mikhail Khan,2022-04-14,2025-04-30,,79759.0,Spain,mikhail97@company.co.uk,+446816085571,147.2,,Yes,56.542623,66.648352,,P381,2,Yes,"{""ref"": 9246, ""promo"": null}",9246,
+452,Unknown,,2025-07-27,,-970.0,Brazil,,7863090071,109.26,Email,No,23.888138,73.388553,,"P321,P794,P153,P457",4,No,"{""ref"": 2539, ""promo"": null}",2539,
+578,Sara D'Amico,2024-02-14,2025-09-29,,30610.0,Brazil,sara53@gmail.com,2322109129,48.39,Email,,-55.633215,70.070745,,P926,2,Yes,"{""ref"": 4224, ""promo"": null}",4224,
+346,Élodie O'Reilly,2022-02-28,,57,70720.0,Spain,élodie84@example.com,6902177417,175.45,Email,Yes,-77.819695,74.820635,spaced out,P267,4,No,"{""ref"": 6543, ""promo"": ""B""}",6543,B
+884,José Chen,2025-04-06,2024-03-29,,84000.0,France,josé43@company.co.uk,+444697950804,10103.9,,No,26.762932,143.729611,,"P132,P833,P402",1,,"{""ref"": 3666, ""promo"": ""A""}",3666,A
+543,李 Lopez,2022-07-29,2024-01-17,,144135.0,United States,李7@hotmail.com,3920102975,19.48,,,-61.291393,-122.233459,,"P709,P987,P866",2,Yes,"{""ref"": 3479, ""promo"": null}",3479,
+958,O'Neil O'Reilly,2023-11-20,2024-02-01,25,87001.0,Spain,oneil88@company.co.uk,,195.42,Phone,No,60.548144,170.798152,,"P923,P519",3,No,"{""ref"": 7898, ""promo"": ""A""}",7898,A
+441,Élodie O'Reilly,2021-03-30,2024-11-30,,55154.0,United States,élodie41@hotmail.com,8149802530,98.84,Email,,-49.31478,50.571375,,"P375,P408,P570",3,Yes,"{""ref"": 9708, ""promo"": ""C""}",9708,C
+240,José Nguyen,2024-12-10,,,44405.0,United Kingdom,josé54@company.co.uk,+445556283333,273.12,,No,66.265606,-116.226076,,"P759,P414,P318",4,Yes,"{""ref"": 7752, ""promo"": ""A""}",7752,A
+102,O'Neil O'Reilly,2023-11-26,2025-11-21,,42506.0,United States,oneil55@mail.org,+449097384689,137.12,Phone,No,67.244152,151.514064,,"P847,P848",3,No,"{""ref"": 9469, ""promo"": ""A""}",9469,A
+745,José D'Amico,2021-01-05,2025-09-26,73,,Brazil,josé1@hotmail.com,+443733970101,140.21,Phone,Yes,58.667816,47.325165,,"P843,P793",,No,"{""ref"": 9588, ""promo"": null}",9588,
+142,李 Khan,2022-02-18,,,106223.0,France,李32@hotmail.com,+448549822749,21012.52,Email,Yes,-87.642998,58.873454,Great service!,"P452,P300,P305,P755",4,,"{""ref"": 8657, ""promo"": ""C""}",8657,C
+236,O'Neil Khan,2022-03-15,2024-10-25,,78190.0,Brazil,oneil40@company.co.uk,0803149982,124.16,Email,Yes,-82.918163,-136.040431,Great service!,"P856,P620,P636,P969",2,Yes,"{""ref"": 8491, ""promo"": ""B""}",8491,B
+491,Sara García,2023-04-05,,77,26742.0,United Kingdom,sara59@example.com,8626751199,104.87,,No,,,spaced out,"P418,P214,P726,P512",1,Yes,"{""ref"": 4384, ""promo"": ""C""}",4384,C
+186,Diana Khan,2023-11-27,2025-02-25,,46194.0,United States,diana90@example.com,0454107272,170.63,,Yes,,,,P564,5,Yes,"{""ref"": 1871, ""promo"": null}",1871,
+371,Zoë García,2022-02-15,2024-12-08,30,26350.0,Spain,zoë94@mail.org,0468623760,130.11,Email,Yes,-35.044078,-103.448025,,P678,5,No,"{""ref"": 2404, ""promo"": null}",2404,
+682,Alice Brown,2024-08-23,2024-03-27,37,57769.0,United Kingdom,alice37@example.com,3765439994,116.99,Email,No,15.9034,-36.833611,Great service!,"P755,P360,P940,P198",2,,"{""ref"": 1766, ""promo"": ""C""}",1766,C
+962,O'Neil Lopez,2021-06-17,2025-06-19,,65011.0,Spain,oneil9@gmail.com,0468617730,168.71,Phone,No,-33.902475,9.114575,,"P556,P529,P169,P576",1,Yes,"{""ref"": 1649, ""promo"": ""B""}",1649,B
+778,Bob Smith,2022-05-14,2024-10-03,,-113119.0,Brazil,bob98@mail.org,+10714923603,226.51,Email,Yes,-13.230045,41.551481,,"P921,P952",2,No,"{""ref"": 9099, ""promo"": null}",9099,
+316,李 García,2023-07-16,2025-03-20,71,74137.0,United States,李34@mail.org,3854540064,-20.86,Email,No,33.999354,134.39625,,P243,4,Yes,"{""ref"": 9802, ""promo"": null}",9802,
+292,O'Neil Khan,2022-05-26,2024-12-19,,-3848.0,Brazil,oneil41@company.co.uk,9707986617,194.75,,Yes,-66.472132,139.177517,,P473,2,No,"{""ref"": 4668, ""promo"": ""C""}",4668,C
+66,Bob Chen,2024-06-12,2025-10-23,,80321.0,Brazil,bob93@gmail.com,4701204556,170.37,Email,,-39.233777,-116.121764,spaced out,"P548,P736,P374",2,Yes,"{""ref"": 7566, ""promo"": null}",7566,
+845,Sara O'Reilly,2024-07-25,2024-08-29,,55000.0,Brazil,sara99@gmail.com,+10925683596,144.14,,No,-13.721378,-56.832264,spaced out,"P100,P237,P329",3,Yes,"{""ref"": 2875, ""promo"": ""B""}",2875,B
+679,李 Nguyen,2024-04-10,2025-06-30,67,41105.0,United States,李31@example.com,0310166366,203.9,,Yes,,,Great service!,"P564,P730,P974",3,Yes,"{""ref"": 2705, ""promo"": ""A""}",2705,A
+445,Zoë O'Reilly,2022-04-15,2024-03-03,55,128991.0,United Kingdom,zoë26@company.co.uk,6848563711,151.39,Email,No,-41.146312,-1.189648,spaced out,"P683,P870",2,,"{""ref"": 2198, ""promo"": ""B""}",2198,B
+901,Bob Lopez,2022-08-10,2024-02-19,73,100958.0,United States,bob52@mail.org,+10970183256,150.5,Email,Yes,-7.760147,-8.960989,Loved it 😊,"P141,P106,P611,P163",2,No,"{""ref"": 2912, ""promo"": ""B""}",2912,B
+913,李 D'Amico,2022-09-11,2024-09-22,63,20858.0,Spain,李24@example.com,,-120.61,Email,Yes,-39.835023,165.193874,,P496,5,No,"{""ref"": 3377, ""promo"": null}",3377,
+598,Zoë O'Reilly,2022-03-14,2024-04-29,35,69658.0,France,zoë72@mail.org,+446681182292,103.64,Email,Yes,14.974345,33.422465,,"P290,P153",5,Yes,"{""ref"": 1872, ""promo"": null}",1872,
+294,Anne-Marie Chen,2025-09-20,2024-05-24,,45587.0,France,annemarie81@company.co.uk,9968722589,-87.28,,,-86.54539,-86.467245,,"P798,P740",1,,"{""ref"": 6904, ""promo"": null}",6904,
+569,Charlie Johnson,2023-09-04,2024-10-04,,76708.0,Australia,charlie61@gmail.com,1027366325,61.27,Email,Yes,47.972709,30.136892,Loved it 😊,"P617,P562,P374",5,Yes,"{""ref"": 2573, ""promo"": ""A""}",2573,A
+339,Alice Chen,2023-12-08,2024-05-10,36,69184.0,United Kingdom,alice27@hotmail.com,8019442589,193.09,Email,Yes,-9.046828,99.615801,spaced out,"P158,P486,P287,P940",3,,"{""ref"": 1807, ""promo"": null}",1807,
+512,Charlie García,2023-08-31,2024-04-23,32,48029.0,Australia,charlie85@gmail.com,+16979206754,50.98,,No,,-37.791804,spaced out,"P857,P896",3,No,"{""ref"": 9411, ""promo"": null}",9411,
+183,Diana Khan,2024-05-07,2023-12-05,,69560.0,Australia,diana76@mail.org,7281235679,133.32,Email,,19.392623,4.567864,,"P572,P997",5,No,"{""ref"": 5370, ""promo"": ""A""}",5370,A
+757,Anne-Marie Smith,2022-02-14,,,94658.0,United Kingdom,annemarie59@mail.org,8334658672,95.83,Email,Yes,-15.22026,-171.358184,,"P157,P427,P755",3,No,"{""ref"": 1398, ""promo"": null}",1398,
+375,Zoë Johnson,2025-02-20,2025-09-22,,81185.0,United Kingdom,zoë4@gmail.com,,77.17,,Yes,43.182742,150.507559,,"P869,P432,P329,P934",3,Yes,"{""ref"": 7255, ""promo"": ""A""}",7255,A
+313,Mikhail D'Amico,2022-06-19,2024-10-23,64,78371.0,United States,mikhail93@mail.org,+445360511716,173.03,,No,-58.062821,16.209691,Loved it 😊,"P826,P763,P228,P202",1,No,"{""ref"": 8954, ""promo"": ""A""}",8954,A
+711,Diana Khan,2023-05-19,2025-10-17,,50549.0,Brazil,diana29@company.co.uk,+14924137173,138.52,,Yes,-71.381859,-35.270202,,"P799,P613,P309",5,Yes,"{""ref"": 7936, ""promo"": null}",7936,
+594,Unknown,2021-02-24,2025-05-01,,90771.0,Brazil,,4123872493,254.8,Email,No,-57.715918,73.850092,,"P682,P804,P854",1,No,"{""ref"": 7985, ""promo"": ""B""}",7985,B
+952,Diana Lopez,2025-01-14,2025-06-25,,84861.0,United Kingdom,diana49@example.com,0681484991,171.68,Phone,No,-60.596199,-142.447289,Great service!,"P343,P762,P323",5,,"{""ref"": 2903, ""promo"": ""A""}",2903,A
+357,Élodie Lopez,2021-03-18,2025-04-20,21,38841.0,Spain,,+445000305661,68.52,Email,No,64.292266,146.211572,,"P885,P678,P296",3,No,"{""ref"": 8353, ""promo"": ""A""}",8353,A
+813,Sara García,2023-10-01,2024-03-10,,26298.0,Germany,sara54@hotmail.com,4826277331,62.83,,Yes,-68.334556,-155.66229,Loved it 😊,"P107,P362,P916",3,Yes,"{""ref"": 8661, ""promo"": null}",8661,
+995,李 Lopez,2025-11-18,2023-12-12,,45733.0,Spain,李43@mail.org,0412776151,188.2,Email,Yes,83.780754,149.693165,,P162,3,,"{""ref"": 8270, ""promo"": null}",8270,
+439,Bob Chen,2023-04-11,2024-01-27,,65332.0,France,bob1@example.com,+449135113505,120.1,Email,,53.012798,74.551132,,P910,3,No,"{""ref"": 1670, ""promo"": null}",1670,
+147,Mikhail Lopez,2022-07-16,2025-05-06,,50713.0,United States,mikhail27@hotmail.com,7299493874,7.4,Phone,Yes,25.919918,-32.855698,,"P573,P689,P140,P854",3,,"{""ref"": 5873, ""promo"": null}",5873,
+397,Sara Chen Jr,2023-07-21,2024-09-05,32,63669.0,United Kingdom,sara75@mail.org,+19827182653,248.98,Email,Yes,-69.392225,-41.818002,,"P275,P514,P701",5,,"{""ref"": 4840, ""promo"": ""A""}",4840,A
+818,Anne-Marie Brown,2023-01-12,2024-03-19,60,39674.0,France,annemarie53@gmail.com,+19416795202,185.86,Phone,Yes,6.911096,177.16883,,P929,4,,"{""ref"": 3649, ""promo"": ""C""}",3649,C
+833,Mikhail D'Amico,2023-08-08,2025-11-02,,89292.0,Australia,mikhail39@hotmail.com,9004491007,25.91,Email,No,-63.716217,157.70309,Great service!,"P682,P715,P312",3,Yes,"{""ref"": 5340, ""promo"": ""A""}",5340,A
+830,Charlie García,2022-08-12,,,38587.0,Australia,charlie89@mail.org,1535833878,127.81,Email,No,-22.074628,-31.134049,Great service!,"P448,P674,P593",2,Yes,"{""ref"": 8815, ""promo"": ""B""}",8815,B
+195,Zoë Brown,2021-05-18,2024-09-14,,50166.0,Spain,zoë67@example.com,2044138459,122.3,Email,No,-88.850543,-76.666272,spaced out,"P967,P283,P554",3,No,"{""ref"": 4569, ""promo"": null}",4569,
+412,Anne-Marie Chen,2023-10-28,2023-12-23,,59000.0,United States,annemarie78@example.com,9732396440,142.41,Email,Yes,33.889362,-129.400932,,"P732,P980,P707,P768",2,,"{""ref"": 3612, ""promo"": ""B""}",3612,B
+686,李 Lopez,2025-05-19,,79,57233.0,Germany,李21@gmail.com,+447169916587,48.27,Email,Yes,-29.25823,133.447844,spaced out,"P669,P831,P529,P560",3,No,"{""ref"": 3618, ""promo"": ""A""}",3618,A
+764,O'Neil Smith,2024-11-29,2024-05-04,83,102801.0,United Kingdom,oneil34@example.com,0406313959,-19.81,Email,No,59.870119,109.499603,,"P807,P845",1,Yes,"{""ref"": 3989, ""promo"": null}",3989,
+90,Sara Khan,2022-04-27,2024-12-25,,63007.0,Australia,sara20@example.com,6799813646,161.16,,Yes,,,,"P880,P238",5,No,"{""ref"": 9589, ""promo"": ""B""}",9589,B
+159,O'Neil Brown,2025-06-16,,42,35540.0,France,oneil42@gmail.com,+440688871898,152.66,Phone,Yes,27.25567,118.707049,,P668,,,"{""ref"": 3641, ""promo"": ""A""}",3641,A
+438,José D'Amico,2022-09-22,2024-02-28,,40189.0,Brazil,josé52@hotmail.com,6070014413,95.36,Email,Yes,55.482338,161.167689,,P997,4,No,"{""ref"": 9871, ""promo"": ""A""}",9871,A
+984,Sara García,2025-08-13,2025-01-12,68,55000.0,Australia,sara79@company.co.uk,+448134145244,46.98,,No,53.204108,-129.10192,Great service!,P784,1,,"{""ref"": 5543, ""promo"": ""A""}",5543,A
+273,Bob Smith,2025-02-25,2024-10-07,48,61900.0,Germany,bob15@gmail.com,+12939130448,163.1,Email,Yes,-53.831936,12.897966,,"P870,P141,P419,P999",1,No,"{""ref"": 2126, ""promo"": ""A""}",2126,A
+399,Zoë O'Reilly,2023-06-03,2025-09-26,,61921.0,United States,zoë67@mail.org,7411680691,102.01,,Yes,79.510628,60.686153,Great service!,P643,4,Yes,"{""ref"": 3870, ""promo"": null}",3870,
+740,Élodie García,2021-04-06,2025-01-05,49,64887.0,Germany,élodie87@company.co.uk,0509530727,112.09,Email,No,-67.617749,135.048103,spaced out,"P161,P834,P668,P695",4,No,"{""ref"": 1374, ""promo"": ""B""}",1374,B
+71,Diana Khan,2023-06-09,2024-04-09,40,112000.0,United States,diana16@company.co.uk,8422940572,39.52,Email,No,31.053322,90.854831,spaced out,P902,5,Yes,"{""ref"": 9276, ""promo"": ""B""}",9276,B
+700,Anne-Marie Khan,2024-04-13,2024-04-28,,41617.0,Australia,annemarie77@gmail.com,9514909671,-177.72,Email,Yes,34.623775,-96.000184,spaced out,"P287,P379,P260,P774",3,,"{""ref"": 7456, ""promo"": null}",7456,
+793,Anne-Marie Chen,2024-11-17,2025-09-22,43,,Australia,annemarie25@mail.org,3689906574,182.63,,Yes,64.301569,95.274342,Loved it 😊,"P587,P859",5,Yes,"{""ref"": 6792, ""promo"": ""B""}",6792,B
+820,Alice O'Reilly,2022-09-18,2023-12-22,31,40449.0,United States,alice69@hotmail.com,+19100634741,59.22,Email,Yes,-77.726408,-112.635263,spaced out,"P996,P452,P567,P355",5,,"{""ref"": 4067, ""promo"": null}",4067,
+615,Mikhail Brown,2022-01-23,2024-11-18,,102602.0,Australia,mikhail86@mail.org,+443985238182,219.75,Phone,,-24.94732,129.526083,,"P628,P121,P589,P855",2,Yes,"{""ref"": 8481, ""promo"": ""B""}",8481,B
+474,Mikhail Nguyen,2025-05-26,,21,84683.0,United States,mikhail35@gmail.com,3063236540,113.92,Email,Yes,37.389843,-157.606839,,"P785,P784",2,Yes,"{""ref"": 1119, ""promo"": ""C""}",1119,C
+638,O'Neil Johnson,2023-09-11,2025-05-08,33,37768.0,Spain,oneil79@mail.org,+442469476293,196.42,,Yes,-39.309112,166.809715,,"P704,P568,P295,P544",1,Yes,"{""ref"": 1064, ""promo"": ""B""}",1064,B
+868,Zoë Johnson,2025-02-20,2025-03-25,31,108086.0,Germany,zoë67@hotmail.com,4083378361,58.03,,Yes,-11.210972,-80.368512,Great service!,P592,1,Yes,"{""ref"": 4054, ""promo"": ""B""}",4054,B
+466,Bob Brown,2023-06-25,2024-01-04,26,62546.0,Spain,bob1@hotmail.com,8789034502,243.92,Phone,,-27.342793,-46.173854,,P719,4,,"{""ref"": 6701, ""promo"": ""C""}",6701,C
+843,Alice Nguyen,2024-11-01,2024-10-29,19,63944.0,Germany,alice10@example.com,+449190487860,32.21,Phone,No,46.768259,-58.023546,,"P172,P283,P720",3,Yes,"{""ref"": 5478, ""promo"": ""A""}",5478,A
+531,Bob Smith,2022-01-22,,,,Spain,bob30@gmail.com,4375391692,85.06,,Yes,40.220607,-176.740502,,"P726,P494,P956,P671",,Yes,"{""ref"": 5165, ""promo"": ""C""}",5165,C
+193,O'Neil Lopez,2023-03-30,2025-11-06,,72681.0,Brazil,oneil79@example.com,3190368900,205.33,,Yes,21.350048,90.97799,spaced out,"P716,P770,P350",1,,"{""ref"": 2258, ""promo"": ""A""}",2258,A
+693,Bob D'Amico,2024-02-16,2025-07-01,,51730.0,United Kingdom,bob14@hotmail.com,0440894374,57.58,Phone,Yes,30.828749,-82.568181,,"P872,P715,P355,P108",,Yes,"{""ref"": 9320, ""promo"": ""A""}",9320,A
+967,Diana Brown,2025-02-20,2025-07-28,,72000.0,Spain,diana69@example.com,5773432823,11.45,Phone,Yes,-71.661822,148.003381,Loved it 😊,"P499,P694,P931,P843",5,,"{""ref"": 1162, ""promo"": ""C""}",1162,C
+348,Charlie O'Reilly,2025-08-18,2025-03-12,3,70913.0,Germany,charlie34@gmail.com,+442725812259,192.31,Email,Yes,-6.786799,-31.764405,,"P597,P355",1,No,"{""ref"": 2633, ""promo"": ""B""}",2633,B
+75,José Chen,2024-03-17,2025-07-12,,47326.0,United Kingdom,josé70@company.co.uk,0442788165,82.32,Email,Yes,-74.729211,175.190248,,"P679,P679",4,Yes,"{""ref"": 1662, ""promo"": ""B""}",1662,B
+627,Bob Chen,2023-09-17,2024-01-06,81,6982.0,Spain,bob76@example.com,9595781273,71.45,Email,No,-2.292236,-25.205323,Loved it 😊,"P970,P248",,,"{""ref"": 4418, ""promo"": null}",4418,
+706,Élodie García,2024-09-24,2025-05-18,,18285.0,Brazil,élodie19@hotmail.com,8191502374,204.7,,Yes,75.108252,-33.627407,,P714,3,No,"{""ref"": 3139, ""promo"": null}",3139,
+717,Unknown,2024-12-19,2024-12-06,,68450.0,France,,5275056880,23.44,Email,No,-17.51333,62.102615,,"P500,P292",5,No,"{""ref"": 9007, ""promo"": ""A""}",9007,A
+85,Mikhail Nguyen,2022-06-26,2025-03-02,45,106904.0,United States,mikhail3@hotmail.com,+440312073564,196.03,Email,No,,,,P372,2,Yes,"{""ref"": 7251, ""promo"": ""A""}",7251,A
+523,Élodie Lopez,2021-01-02,,,64420.0,United States,élodie98@hotmail.com,0433078111,76.27,Email,Yes,17.828026,44.51356,,P374,3,Yes,"{""ref"": 7928, ""promo"": null}",7928,
+712,Anne-Marie D'Amico,2025-08-30,2024-08-30,,82035.0,Australia,annemarie38@gmail.com,0498810855,177.69,,No,-68.720648,-179.988941,Great service!,P256,1,Yes,"{""ref"": 1971, ""promo"": null}",1971,
+728,Zoë Brown,2025-04-18,2023-12-21,58,52890.0,France,zoë56@mail.org,,247.25,,No,-15.789649,156.50277,,"P759,P118,P855",,Yes,"{""ref"": 6736, ""promo"": null}",6736,
+231,李 Smith,2024-07-01,2024-09-02,,89020.0,Germany,李12@example.com,5411659726,82.58,,No,84.567788,-16.635765,,"P116,P214,P294",5,Yes,"{""ref"": 9818, ""promo"": ""B""}",9818,B
+143,Zoë Brown,2025-01-04,2025-11-29,35,32336.0,Australia,zoë46@gmail.com,9500334234,325.87,Email,Yes,-77.926234,89.985769,,P951,1,Yes,"{""ref"": 4444, ""promo"": ""C""}",4444,C
+418,José Johnson,2024-02-06,,23,103000.0,Spain,josé41@company.co.uk,6309442386,298.5,Phone,Yes,47.142326,120.113986,,P317,4,,"{""ref"": 2084, ""promo"": null}",2084,
+252,Diana Johnson,2022-02-05,,,25260.0,France,diana94@hotmail.com,+17676209014,-11.63,Email,No,14.431026,12.096917,,P765,4,,"{""ref"": 9004, ""promo"": ""B""}",9004,B
+951,Zoë Nguyen,2023-05-22,2025-10-19,44,65581.0,United States,zoë28@gmail.com,0459512920,-19.38,,Yes,8.177031,-131.970119,Loved it 😊,"P169,P208,P815",5,,"{""ref"": 9144, ""promo"": null}",9144,
+697,O'Neil Chen,2023-07-25,2024-11-02,,91971.0,United States,oneil95@gmail.com,+447906674772,43.81,Email,Yes,-88.910517,47.765405,Loved it 😊,"P352,P859,P579",,,"{""ref"": 9949, ""promo"": null}",9949,
+802,Bob O'Reilly,2021-11-02,2024-12-31,,73333.0,France,bob74@example.com,1841732652,187.16,,Yes,-71.027752,121.98739,,"P937,P774",3,,"{""ref"": 7739, ""promo"": null}",7739,
+883,Alice O'Reilly,2023-10-02,,46,64871.0,United States,alice48@company.co.uk,9590994414,38.42,Phone,No,14.709875,95.884997,,"P527,P399,P888",4,No,"{""ref"": 7843, ""promo"": ""C""}",7843,C
+180,Alice Brown,2022-01-16,2024-05-17,32,26388.0,Spain,alice40@hotmail.com,+446945919663,46.51,Email,Yes,-36.664538,-95.90121,,"P400,P718,P946,P998",1,Yes,"{""ref"": 3947, ""promo"": ""C""}",3947,C
+676,Mikhail Brown Sr,2021-09-17,2024-07-04,48,101237.0,United Kingdom,mikhail45@company.co.uk,0492349524,205.65,,No,33.8482,-136.660472,,"P296,P648,P656,P107",3,,"{""ref"": 3381, ""promo"": null}",3381,
+988,Diana García,2023-05-09,2024-12-09,54,72520.0,United States,diana84@mail.org,,49.72,Email,Yes,31.372843,172.783961,,"P227,P365,P727,P986",5,Yes,"{""ref"": 3118, ""promo"": null}",3118,
+485,Anne-Marie Johnson,2022-12-19,2024-03-26,89,43811.0,Australia,annemarie15@company.co.uk,0431934891,179.54,Phone,Yes,,,,"P293,P365,P230,P820",2,Yes,"{""ref"": 7061, ""promo"": null}",7061,
+2,José O'Reilly,2024-06-04,2025-03-27,,99480.0,Australia,josé9@hotmail.com,7672423884,181.39,Email,Yes,-86.294791,169.167547,Great service!,P256,1,No,"{""ref"": 7252, ""promo"": null}",7252,
+915,Charlie Chen,2024-11-24,2024-01-27,41,44342.0,United States,charlie33@mail.org,3413503346,159.53,,No,-43.417366,-66.075433,,"P816,P422,P411,P825",4,No,"{""ref"": 3898, ""promo"": ""A""}",3898,A
+999,Bob Brown,2021-05-14,2025-08-22,40,80790.0,Spain,bob47@company.co.uk,6253671171,136.76,,Yes,77.177416,-1.172366,,"P489,P452,P983",1,Yes,"{""ref"": 3137, ""promo"": ""B""}",3137,B
+110,Mikhail Brown,2025-03-17,2024-08-20,,38109.0,Brazil,mikhail36@gmail.com,6939290600,9.38,,No,26.265103,25.48019,,"P607,P346,P185,P671",2,No,"{""ref"": 6872, ""promo"": ""C""}",6872,C
+161,Charlie Brown,2025-10-10,2024-10-12,,28000.0,Australia,charlie29@company.co.uk,0449718594,70.01,,Yes,-60.068994,85.692102,,"P706,P230,P365,P109",2,No,"{""ref"": 5380, ""promo"": ""A""}",5380,A
+853,李 Brown,2025-10-26,2024-10-21,38,,Spain,李85@hotmail.com,3945349732,195.97,,No,4.508881,74.620408,Great service!,"P325,P283,P913",3,,"{""ref"": 9958, ""promo"": ""A""}",9958,A
+829,Diana D'Amico Sr,2024-11-13,2024-09-27,,10787.0,United Kingdom,diana95@hotmail.com,+14629222283,172.4,,Yes,26.196184,-123.921626,Loved it 😊,"P715,P128,P494",3,Yes,"{""ref"": 2571, ""promo"": ""C""}",2571,C
+516,Zoë Smith,2022-03-20,,,46604.0,France,zoë27@example.com,0830697899,-16.59,Email,No,33.379899,-60.315783,,"P181,P366,P496,P592",5,,"{""ref"": 7846, ""promo"": null}",7846,
+410,Mikhail Khan,2024-04-26,2025-04-16,51,92757.0,Australia,mikhail22@mail.org,0470566036,231.65,Email,No,,-28.69125,,"P875,P531",3,Yes,"{""ref"": 6996, ""promo"": ""C""}",6996,C
+922,Mikhail Chen,2025-01-07,2025-02-08,40,44728.0,France,mikhail77@gmail.com,4987493203,160.36,,Yes,-20.787154,-55.094778,Loved it 😊,"P475,P481,P855,P911",3,No,"{""ref"": 7332, ""promo"": ""C""}",7332,C
+173,Bob Brown,2025-05-10,2024-04-11,,77037.0,United States,bob65@mail.org,7254596063,122.27,,No,-32.561915,118.409571,,"P660,P988,P916",,No,"{""ref"": 5843, ""promo"": ""B""}",5843,B
+129,José Lopez,2023-09-30,2024-11-20,81,38597.0,United States,josé56@gmail.com,4386490810,125.73,Email,No,47.242563,135.635629,,P216,4,Yes,"{""ref"": 2364, ""promo"": null}",2364,
+657,Alice Lopez,2021-09-24,2024-03-09,73,25072.0,United States,alice29@company.co.uk,+441595285994,73.31,,No,-52.369313,-149.512197,Loved it 😊,P448,5,,"{""ref"": 9759, ""promo"": ""B""}",9759,B
+601,Alice Brown,2021-12-23,,,39892.0,Germany,alice62@company.co.uk,0610922168,191.63,,No,89.502822,-169.190638,,"P954,P258",5,No,"{""ref"": 8265, ""promo"": ""C""}",8265,C
+797,Alice García,2024-11-02,2025-08-17,57,28553.0,Spain,alice28@gmail.com,5579990072,178.51,,Yes,80.234946,-67.348963,Great service!,"P756,P314,P529,P456",1,,"{""ref"": 7066, ""promo"": ""A""}",7066,A
+170,O'Neil Brown,2021-12-07,2024-01-31,,73994.0,Australia,oneil55@company.co.uk,2366878878,206.46,Phone,No,34.609782,125.710435,Great service!,"P971,P117",1,Yes,"{""ref"": 6723, ""promo"": ""C""}",6723,C
+505,Zoë O'Reilly,2023-06-07,2024-12-01,43,72443.0,United Kingdom,zoë19@hotmail.com,+440606943069,173.27,,No,-40.667114,110.545525,,P239,1,Yes,"{""ref"": 7267, ""promo"": ""C""}",7267,C
+224,José Lopez,2021-08-09,2025-06-29,,29355.0,United Kingdom,josé35@hotmail.com,7160736077,2.85,Phone,Yes,87.776921,-165.560691,,"P874,P314",3,No,"{""ref"": 4129, ""promo"": ""B""}",4129,B
+472,O'Neil Brown,2024-12-16,2025-08-01,83,,Germany,oneil89@mail.org,0454585835,139.72,Phone,Yes,56.002279,48.943695,,"P718,P747",3,Yes,"{""ref"": 8175, ""promo"": ""C""}",8175,C
+849,José Chen,2024-11-04,2024-03-07,46,77763.0,Germany,josé24@hotmail.com,1719070677,154.35,Phone,No,-18.890399,-161.545155,,"P420,P349,P666",3,Yes,"{""ref"": 1132, ""promo"": ""B""}",1132,B
+78,Mikhail D'Amico,2025-09-05,2024-11-07,,59524.0,United Kingdom,,3565126944,39.8,,No,-87.956344,-11.282169,,"P479,P672",3,,"{""ref"": 7522, ""promo"": ""B""}",7522,B
+609,Mikhail Chen,2025-11-16,2024-09-09,39,38789.0,United States,mikhail28@example.com,1157509272,165.85,,No,54.68488,-130.626544,spaced out,"P759,P460,P527,P290",1,No,"{""ref"": 9779, ""promo"": null}",9779,
+890,Mikhail O'Reilly,2024-05-18,2024-02-02,,81489.0,Germany,mikhail44@company.co.uk,+17333581368,126.38,Email,No,-20.164904,118.643699,,"P666,P476,P394,P513",1,,"{""ref"": 1877, ""promo"": null}",1877,
+385,José García,2022-08-19,2025-05-31,,83821.0,Brazil,josé84@company.co.uk,+442042985144,248.98,Email,No,16.505489,72.948158,Great service!,"P698,P977",4,,"{""ref"": 1227, ""promo"": ""A""}",1227,A
+725,Anne-Marie Nguyen,2024-02-22,2025-08-06,62,21000.0,France,annemarie57@gmail.com,4190669545,247.19,Phone,Yes,50.74759,-24.331955,,P604,4,Yes,"{""ref"": 4379, ""promo"": ""A""}",4379,A
+928,Alice Smith,2022-06-16,2024-04-29,34,78987.0,Brazil,alice40@example.com,0495176993,96.66,,No,83.992,-20.361923,,P457,3,,"{""ref"": 2067, ""promo"": ""A""}",2067,A
+667,李 Chen,2023-03-04,2024-06-17,,51678.0,Spain,李99@mail.org,+443523561188,112.53,Email,,-59.723342,136.558878,spaced out,"P242,P777,P168,P675",1,,"{""ref"": 2687, ""promo"": ""A""}",2687,A
+176,Mikhail Khan,2021-04-21,2024-08-20,68,,Brazil,mikhail17@company.co.uk,3682963533,135.72,Email,Yes,-32.624549,45.320896,,"P764,P566,P523,P520",3,Yes,"{""ref"": 3880, ""promo"": null}",3880,
+750,Anne-Marie Lopez,2022-02-27,,27,,Brazil,annemarie20@example.com,+442063703559,19.59,,Yes,-80.792963,-36.794361,,"P255,P686,P515,P996",2,No,"{""ref"": 1890, ""promo"": ""B""}",1890,B
+920,Bob O'Reilly,2025-09-28,,,59860.0,Brazil,bob28@gmail.com,+14718976217,214.28,Email,Yes,18.584176,-98.186021,,P135,3,,"{""ref"": 3185, ""promo"": ""A""}",3185,A
+430,Diana Smith,2021-01-07,2024-01-11,,55066.0,France,diana3@gmail.com,8222240053,107.9,,Yes,63.713154,-21.906066,Great service!,P779,1,No,"{""ref"": 5194, ""promo"": ""C""}",5194,C
+201,Diana Nguyen,2021-05-11,2024-06-22,,,Spain,diana49@mail.org,4347769587,245.24,Email,Yes,32.993168,-19.475026,spaced out,"P778,P535",1,Yes,"{""ref"": 7522, ""promo"": ""B""}",7522,B
+274,Zoë Smith,2023-04-17,2024-05-07,,,United Kingdom,zoë17@hotmail.com,6084937830,47.69,Email,No,46.109399,-54.874251,,"P375,P355,P731",5,No,"{""ref"": 1023, ""promo"": ""A""}",1023,A
+875,Élodie Johnson,2024-10-28,2024-05-16,65,45521.0,United Kingdom,élodie58@example.com,+16143840397,81.53,,No,-14.091729,-165.627888,,P364,5,Yes,"{""ref"": 7427, ""promo"": ""B""}",7427,B
+684,Sara Smith,2021-06-18,2025-05-19,,81169.0,United States,sara18@company.co.uk,+445266848031,-50.18,Email,Yes,-80.896841,-26.596354,,"P446,P349",5,No,"{""ref"": 4607, ""promo"": ""A""}",4607,A
+937,O'Neil O'Reilly,2025-06-26,2024-06-19,,77000.0,France,oneil59@gmail.com,5030060451,15.41,,No,85.762175,163.679888,Great service!,"P604,P753",4,No,"{""ref"": 3725, ""promo"": ""B""}",3725,B
+916,José Brown,2023-04-13,2025-09-27,,53591.0,Brazil,josé35@example.com,+12538341065,76.96,,Yes,83.980519,160.094657,spaced out,"P882,P260,P830,P891",4,,"{""ref"": 1807, ""promo"": ""B""}",1807,B
+400,Élodie García,2022-08-02,2024-01-06,17,32740.0,France,élodie20@hotmail.com,9760396702,232.87,Email,Yes,16.858942,-176.352774,Loved it 😊,"P361,P613,P871,P181",3,,"{""ref"": 1266, ""promo"": ""B""}",1266,B
+398,Diana Brown,2022-07-20,2024-09-30,53,6204.0,Brazil,diana36@hotmail.com,1781678066,62.47,Email,No,-68.2155,-29.178796,,"P970,P769",4,Yes,"{""ref"": 2874, ""promo"": null}",2874,
+323,José D'Amico,2024-12-16,2024-07-05,,50009.0,Brazil,josé18@company.co.uk,,137.97,Phone,,,,,"P182,P865,P144,P861",4,Yes,"{""ref"": 3230, ""promo"": ""B""}",3230,B
+153,Mikhail D'Amico,2024-07-24,2023-12-19,34,86225.0,Australia,mikhail76@gmail.com,+444488694611,63.65,Phone,Yes,16.25309,-83.497089,Great service!,"P935,P603",5,,"{""ref"": 7829, ""promo"": ""C""}",7829,C
+852,李 Johnson,2025-07-31,2025-01-19,57,85000.0,Spain,,7432111549,52.4,Phone,,-3.131778,-102.228681,,"P962,P736,P918,P773",2,No,"{""ref"": 5797, ""promo"": ""A""}",5797,A
+285,李 Brown,2024-06-10,2024-10-03,,27204.0,United States,李29@hotmail.com,0426322399,34.79,,No,-23.843804,-155.457969,Great service!,"P233,P632,P648",1,Yes,"{""ref"": 4893, ""promo"": null}",4893,
+837,Charlie García,2021-06-24,2025-05-21,,25706.0,United States,charlie20@mail.org,,248.7,Email,,-24.749643,116.639155,,"P595,P321,P875,P521",2,No,"{""ref"": 4580, ""promo"": ""C""}",4580,C
+899,Anne-Marie Chen,2022-09-13,2025-02-06,,60057.0,Brazil,annemarie89@company.co.uk,+442530815808,205.63,Email,No,-83.087842,-47.429961,Loved it 😊,"P922,P390",5,,"{""ref"": 3528, ""promo"": null}",3528,
+392,Sara Chen Sr,2023-09-08,2024-04-17,,13000.0,Spain,sara74@hotmail.com,2247119360,129.2,,No,77.715669,-37.074585,spaced out,"P387,P509,P213,P801",5,No,"{""ref"": 7404, ""promo"": ""C""}",7404,C
+92,Élodie Brown,2021-01-21,2025-01-13,28,89000.0,Germany,élodie43@company.co.uk,5438404608,125.4,Email,No,9.343231,21.93767,Loved it 😊,"P346,P686,P256,P536",5,No,"{""ref"": 4387, ""promo"": ""B""}",4387,B
+861,Anne-Marie D'Amico Sr,2024-03-25,2024-06-29,,81018.0,France,annemarie83@company.co.uk,+448444002748,209.35,Phone,Yes,30.046941,-23.257324,Great service!,"P416,P651,P873",1,,"{""ref"": 9585, ""promo"": ""A""}",9585,A
+537,Mikhail Nguyen,2022-05-30,2025-05-21,,29058.0,United Kingdom,mikhail18@company.co.uk,5149724903,189.53,Email,Yes,3.860824,-155.354861,spaced out,P699,4,Yes,"{""ref"": 3437, ""promo"": ""A""}",3437,A
+935,Sara Brown,2024-03-19,2025-05-17,78,54788.0,United States,sara32@example.com,+19545519241,216.53,Email,Yes,,,,P786,4,Yes,"{""ref"": 2921, ""promo"": ""C""}",2921,C
+777,José Nguyen,2021-08-30,2024-11-05,42,67173.0,United States,josé8@company.co.uk,+16993994510,53.44,Email,No,-45.565735,-69.690438,,"P696,P628",2,No,"{""ref"": 9304, ""promo"": ""C""}",9304,C
+251,Élodie Brown,2024-08-19,,,51879.0,France,élodie63@company.co.uk,1910090040,-79.95,Email,No,-85.384428,-57.150782,Loved it 😊,"P859,P997,P481,P177",1,Yes,"{""ref"": 5948, ""promo"": ""B""}",5948,B
+790,Mikhail O'Reilly,2021-05-26,,42,,Spain,mikhail28@company.co.uk,,179.53,Email,,45.230206,142.918304,Loved it 😊,"P681,P214,P770",5,No,"{""ref"": 8819, ""promo"": ""B""}",8819,B
+673,李 Chen,2025-02-12,2024-05-27,,63589.0,France,李85@mail.org,+449990323887,-25.44,,Yes,-82.931505,-82.080502,spaced out,P306,,,"{""ref"": 8706, ""promo"": ""B""}",8706,B
+63,Zoë Khan,2023-03-22,2024-01-31,,29054.0,France,zoë38@example.com,0493538758,290.64,Email,No,79.463666,-41.00305,,"P796,P443",3,No,"{""ref"": 6428, ""promo"": ""C""}",6428,C
+19,Bob O'Reilly,2022-02-16,2025-09-01,63,71184.0,Germany,bob42@mail.org,4612004711,193.23,,No,54.660974,-112.834779,,"P770,P201,P953,P601",3,No,"{""ref"": 8264, ""promo"": null}",8264,
+696,José Lopez,2025-11-05,2025-10-26,,50692.0,Australia,josé48@company.co.uk,0462762236,154.99,Email,No,78.197947,68.071555,spaced out,"P750,P581,P955",2,No,"{""ref"": 9420, ""promo"": ""A""}",9420,A
+287,Mikhail Lopez,2023-08-21,,80,10000.0,United Kingdom,mikhail24@gmail.com,6999699648,44.85,,No,25.348737,-102.226254,,"P648,P902",2,No,"{""ref"": 6412, ""promo"": ""A""}",6412,A
+289,José Lopez,2024-06-06,2025-09-19,,97268.0,Spain,josé70@hotmail.com,0440027300,131.89,,No,87.062207,-93.895162,,"P615,P306,P176,P183",1,Yes,"{""ref"": 2084, ""promo"": null}",2084,
+862,Anne-Marie O'Reilly,2022-04-22,2024-06-20,,61232.0,Australia,annemarie16@hotmail.com,5579707907,181.51,,No,-43.397231,-160.982393,Great service!,P172,1,No,"{""ref"": 8712, ""promo"": ""B""}",8712,B
+908,Diana Lopez,2021-11-03,2025-07-18,,59767.0,United States,diana76@company.co.uk,0479898224,144.56,Email,Yes,-57.750495,140.810433,Great service!,P407,4,No,"{""ref"": 9630, ""promo"": ""C""}",9630,C
+550,Unknown,2023-03-19,,47,111413.0,France,,5623277004,29.53,Phone,Yes,-61.134227,62.51235,,"P863,P751",4,Yes,"{""ref"": 6114, ""promo"": ""B""}",6114,B
+268,O'Neil Khan,2021-07-27,2024-10-26,73,74224.0,Germany,oneil42@hotmail.com,+10912172214,250.27,,Yes,-40.65108,-151.409027,,"P584,P771",2,Yes,"{""ref"": 2082, ""promo"": ""A""}",2082,A
+23,Zoë Smith,2022-03-18,2025-08-08,78,39943.0,United Kingdom,zoë99@hotmail.com,+446226838851,107.1,Phone,No,3.382312,73.086825,,"P396,P217,P514,P121",4,,"{""ref"": 6928, ""promo"": ""A""}",6928,A
+306,Unknown,2021-10-16,2025-09-01,,84901.0,Spain,,0713806713,59.46,Email,No,22.439442,-42.50173,,"P407,P304,P920,P510",5,No,"{""ref"": 6716, ""promo"": ""C""}",6716,C
+296,李 Brown,2023-03-06,2024-03-18,,59617.0,Germany,李62@mail.org,5934015364,166.34,Phone,No,-70.247484,17.265416,,"P734,P319,P937",1,No,"{""ref"": 7983, ""promo"": null}",7983,
+189,O'Neil Smith,2025-08-11,2024-05-22,37,,United States,oneil85@hotmail.com,+447441975466,9.65,Email,Yes,40.21562,-1.484735,,P694,5,No,"{""ref"": 1698, ""promo"": ""C""}",1698,C
+616,Zoë Khan,2021-04-27,2024-02-05,23,17403.0,Brazil,zoë39@mail.org,,46.04,Phone,No,-8.281816,94.480905,,"P857,P467,P384",3,Yes,"{""ref"": 2651, ""promo"": ""B""}",2651,B
+816,Zoë García Jr,2025-11-28,2024-04-02,67,91321.0,United Kingdom,zoë33@example.com,+442802386562,-84.14,Email,,-28.575999,-20.093974,Great service!,P815,4,,"{""ref"": 3519, ""promo"": null}",3519,
+259,Zoë Lopez,2024-02-08,2024-06-20,,71011.0,Brazil,zoë23@gmail.com,9527536749,118.43,Phone,Yes,55.078659,18.081555,,P168,4,,"{""ref"": 5539, ""promo"": null}",5539,
+228,Anne-Marie Johnson,2024-11-24,2024-01-06,,46000.0,Brazil,annemarie30@mail.org,9328963406,66.27,,No,84.851117,-114.848297,,P176,5,,"{""ref"": 2094, ""promo"": ""A""}",2094,A
+108,Diana Smith,2025-03-30,2024-09-09,,102000.0,United States,diana91@mail.org,+442324876329,190.53,Phone,,52.050823,-0.560808,,"P528,P104,P671",1,,"{""ref"": 6929, ""promo"": ""B""}",6929,B
+735,Sara Smith,2021-05-13,2023-12-15,69,41793.0,United States,sara58@example.com,0515567409,293.2,,No,66.944351,27.71338,Loved it 😊,P124,1,Yes,"{""ref"": 1545, ""promo"": ""C""}",1545,C
+334,李 O'Reilly,2022-04-02,2024-06-25,13,48349.0,United Kingdom,李72@example.com,7250583334,-7.58,Phone,No,67.091445,123.096084,spaced out,"P515,P128,P482,P836",4,,"{""ref"": 5400, ""promo"": null}",5400,
+772,Zoë D'Amico,2022-11-25,2024-11-24,,46713.0,Spain,zoë70@gmail.com,,-5.43,Email,,17.873872,4.934828,,"P415,P980,P182",4,Yes,"{""ref"": 2684, ""promo"": null}",2684,
+956,Charlie García,2021-04-06,2024-11-07,18,72872.0,United States,charlie76@company.co.uk,4500419511,185.59,,No,-69.749437,84.931346,,P497,4,Yes,"{""ref"": 9822, ""promo"": ""B""}",9822,B
+81,Mikhail Nguyen,2021-10-18,2024-03-09,,60000.0,Brazil,mikhail41@company.co.uk,7284639208,127.81,,,84.474456,8.315224,,P815,,No,"{""ref"": 2650, ""promo"": ""C""}",2650,C
+590,O'Neil García,2023-01-01,,62,69191.0,Germany,oneil6@company.co.uk,+448384784830,-48.0,,No,-51.905538,178.427199,Great service!,"P998,P368,P735",,No,"{""ref"": 2928, ""promo"": null}",2928,
+1000,Charlie O'Reilly,2025-05-29,2025-05-19,25,55000.0,United States,charlie79@hotmail.com,0493067642,215.45,,No,,,,P727,3,No,"{""ref"": 1587, ""promo"": ""A""}",1587,A
+838,李 D'Amico,2025-11-15,,20,,France,李28@gmail.com,9805564419,5.35,Phone,Yes,,,Great service!,"P113,P815,P284",1,No,"{""ref"": 7536, ""promo"": ""A""}",7536,A
+31,O'Neil Chen,2020-12-30,2024-09-15,35,98748.0,United Kingdom,oneil71@example.com,0429922995,57.34,Email,,76.444851,135.842167,,"P885,P685",5,Yes,"{""ref"": 5949, ""promo"": null}",5949,
+11,Mikhail Smith,2024-10-20,2024-05-04,,86000.0,United Kingdom,mikhail49@company.co.uk,3149190586,-147.49,,No,-64.63364,108.790913,spaced out,"P824,P256,P545,P280",5,No,"{""ref"": 8616, ""promo"": null}",8616,
+380,Alice Lopez,2022-06-21,2024-04-09,,83000.0,Germany,,8557800244,256.85,Email,Yes,70.61445,-113.281135,,"P699,P138,P908,P493",4,Yes,"{""ref"": 7527, ""promo"": null}",7527,
+453,Mikhail Khan,2023-10-24,2024-08-23,,90000.0,France,mikhail20@hotmail.com,6537932219,127.09,,Yes,-36.350602,-142.068628,,"P787,P349,P531,P151",5,Yes,"{""ref"": 2353, ""promo"": ""C""}",2353,C
+336,Zoë Johnson,2021-05-11,2025-05-16,30,59312.0,Brazil,zoë88@gmail.com,1785221158,261.78,Phone,No,-11.366874,82.622962,,"P543,P617",4,Yes,"{""ref"": 2842, ""promo"": null}",2842,
+158,Élodie García,2021-02-13,2025-10-08,,60460.0,Australia,élodie74@gmail.com,+442015720185,147.81,Email,No,-59.097729,-81.969362,,"P804,P710,P276",1,No,"{""ref"": 7260, ""promo"": ""C""}",7260,C
+522,Charlie Chen,2022-07-23,2024-08-29,30,36953.0,United Kingdom,charlie81@company.co.uk,+13267531805,39.68,Email,No,,28.216091,,"P402,P516,P905",4,Yes,"{""ref"": 1349, ""promo"": ""A""}",1349,A
+826,Anne-Marie Chen Jr,2023-07-29,2024-11-23,,60197.0,United States,annemarie45@example.com,8079266094,93.95,,No,,48.499664,,"P455,P900,P430,P628",1,,"{""ref"": 7516, ""promo"": ""C""}",7516,C
+258,Élodie D'Amico Sr,2025-09-06,2024-11-15,36,62634.0,United Kingdom,élodie10@company.co.uk,2054647548,13.28,,Yes,37.628327,-141.524308,,"P445,P193,P808,P601",1,Yes,"{""ref"": 5394, ""promo"": ""C""}",5394,C
+331,José Nguyen,2021-12-31,2025-06-27,81,106352.0,Brazil,josé7@hotmail.com,3220414474,217.68,Phone,No,-68.699486,-32.43424,spaced out,"P817,P110",2,Yes,"{""ref"": 4405, ""promo"": ""A""}",4405,A
+596,Zoë Brown,2021-06-01,2025-02-05,76,98854.0,United States,zoë79@hotmail.com,0498885010,188.32,Phone,No,60.867895,109.011937,Loved it 😊,"P144,P265",2,,"{""ref"": 4888, ""promo"": ""B""}",4888,B
+5,李 Smith,2023-09-25,2024-05-12,,24692.0,United States,李9@mail.org,0439909169,237.25,,No,-54.058719,5.124398,,"P568,P423,P869",5,Yes,"{""ref"": 2200, ""promo"": ""B""}",2200,B
+776,李 Smith,2022-11-26,2023-12-10,,52562.0,United Kingdom,李37@company.co.uk,,224.96,,No,44.974788,148.694928,,"P821,P253",5,No,"{""ref"": 6408, ""promo"": null}",6408,
+199,José Chen,2021-10-08,2024-04-08,33,64852.0,Australia,josé67@mail.org,6522036849,205.89,Email,Yes,-77.876892,29.581366,Loved it 😊,"P395,P365",3,No,"{""ref"": 2572, ""promo"": ""B""}",2572,B
+117,Élodie Smith,2025-03-14,2025-09-13,39,29724.0,United States,élodie6@gmail.com,+19393250124,67.85,Phone,Yes,-29.41123,-131.610716,,P641,5,Yes,"{""ref"": 2616, ""promo"": ""B""}",2616,B
+280,Anne-Marie Johnson,2024-06-19,2025-05-06,,59848.0,United Kingdom,annemarie44@gmail.com,+10001529113,187.08,,Yes,88.588443,126.512985,Great service!,"P461,P420",3,Yes,"{""ref"": 5273, ""promo"": ""B""}",5273,B
+205,Sara Chen,2021-10-23,2025-11-19,,42702.0,United States,sara56@example.com,9592248395,116.35,Email,Yes,70.937857,-97.216342,,P425,,Yes,"{""ref"": 4074, ""promo"": ""B""}",4074,B
+432,李 O'Reilly,2022-05-03,,76,88102.0,United Kingdom,李51@company.co.uk,0496298532,195.8,,No,34.655838,-131.603353,,"P586,P183,P260",4,No,"{""ref"": 9962, ""promo"": ""B""}",9962,B
+175,José Brown,2021-12-25,2024-08-08,,48031.0,Germany,josé98@company.co.uk,+14614768342,220.46,Email,Yes,-78.235859,-66.495478,,"P586,P648,P805,P902",5,No,"{""ref"": 1162, ""promo"": ""B""}",1162,B
+743,李 D'Amico,2024-07-01,2024-01-11,,56324.0,Australia,李32@gmail.com,+442179316250,187.26,Email,Yes,-21.021234,-102.1202,,"P807,P577",4,,"{""ref"": 4941, ""promo"": ""C""}",4941,C
+442,Diana O'Reilly,2024-03-25,2025-01-21,,92247.0,United States,diana73@company.co.uk,2570333295,142.19,Phone,No,-25.593465,53.214281,,"P331,P147,P386,P120",2,,"{""ref"": 2485, ""promo"": null}",2485,
+203,Anne-Marie Nguyen,2025-10-22,2025-06-25,,77708.0,United States,annemarie65@company.co.uk,8921963945,139.5,Phone,Yes,27.812019,-81.62657,,"P398,P539,P195,P327",5,,"{""ref"": 5007, ""promo"": null}",5007,
+389,Bob O'Reilly,2024-10-23,2025-11-17,,59074.0,United Kingdom,bob48@hotmail.com,7528646120,85.66,Email,Yes,84.875884,-60.715077,,"P422,P995,P240",1,Yes,"{""ref"": 4772, ""promo"": ""C""}",4772,C
+941,Alice D'Amico,2022-05-01,2024-08-08,,57000.0,Spain,alice3@hotmail.com,0455121698,217.62,Phone,Yes,47.924185,-70.525931,,"P938,P336,P742,P236",3,Yes,"{""ref"": 6233, ""promo"": ""B""}",6233,B
+120,Élodie D'Amico,2022-02-19,2025-06-25,64,69000.0,France,élodie47@example.com,5616556503,71.68,Phone,Yes,78.901282,-114.756096,,P651,5,,"{""ref"": 7900, ""promo"": ""C""}",7900,C
+178,José Lopez,2024-01-16,2025-05-19,55,47067.0,United States,josé17@mail.org,4825311060,232.75,Phone,No,-3.622388,45.901967,,"P749,P746,P896,P466",2,,"{""ref"": 5018, ""promo"": null}",5018,
+276,Bob García,2023-07-14,2024-12-11,35,90327.0,Australia,bob71@mail.org,8414846019,131.34,Phone,,3.772436,44.490848,,"P641,P103,P252,P120",5,Yes,"{""ref"": 1023, ""promo"": null}",1023,
+950,O'Neil Khan,2021-11-21,,27,45000.0,Germany,oneil80@gmail.com,+445616038495,287.84,Email,Yes,5.167318,-167.624331,,"P827,P513,P173",5,No,"{""ref"": 2145, ""promo"": ""C""}",2145,C
+14,Élodie Johnson,2025-07-02,2025-04-09,45,48020.0,Germany,élodie19@gmail.com,0447174648,105.15,,No,-34.023182,-62.934004,,"P790,P956",,,"{""ref"": 1659, ""promo"": ""B""}",1659,B
+249,Mikhail D'Amico,2024-02-03,2024-04-29,63,38825.0,Australia,mikhail53@example.com,0466281372,40.69,Email,Yes,-47.242056,-45.629355,Loved it 😊,"P143,P143,P324,P876",5,Yes,"{""ref"": 6291, ""promo"": null}",6291,
+930,Anne-Marie Johnson,2025-11-01,2025-01-21,22,56696.0,Australia,annemarie29@gmail.com,6094461501,78.1,Phone,No,-26.374825,-66.372042,,"P980,P485,P543",1,Yes,"{""ref"": 1341, ""promo"": ""C""}",1341,C
+990,Zoë García,2021-06-29,2024-02-07,,33000.0,Australia,zoë19@example.com,0495920851,275.62,,Yes,-11.20229,-68.26648,Great service!,"P806,P396,P691,P387",3,,"{""ref"": 2023, ""promo"": ""B""}",2023,B
+536,José García,2023-05-22,,,72492.0,Germany,josé7@company.co.uk,+445857837568,157.76,Email,,77.887891,15.931428,Loved it 😊,P553,4,No,"{""ref"": 7355, ""promo"": ""A""}",7355,A
+482,Alice Smith,2021-02-23,2024-07-02,47,97102.0,Australia,alice5@gmail.com,0411034956,148.45,,No,-0.19878,-175.642878,,P799,4,Yes,"{""ref"": 7582, ""promo"": null}",7582,
+911,Zoë Chen,2023-12-09,2024-02-14,66,58000.0,United Kingdom,zoë31@hotmail.com,+448540262180,151.66,,No,-12.088814,12.79529,spaced out,P663,1,No,"{""ref"": 6801, ""promo"": null}",6801,
+552,李 García Sr,2025-10-14,2025-10-15,,84000.0,Spain,李70@hotmail.com,8108015337,193.48,Email,,2.688003,-121.909392,,"P623,P885",3,,"{""ref"": 8069, ""promo"": ""C""}",8069,C
+581,Zoë D'Amico,2023-05-03,2024-07-30,,10934.0,United States,zoë96@hotmail.com,0497585861,147.97,,Yes,-82.983722,60.065061,,P475,2,No,"{""ref"": 8161, ""promo"": ""B""}",8161,B
+878,Zoë Chen,2025-12-02,2025-08-24,45,99963.0,United States,zoë9@company.co.uk,9220925139,184.17,Phone,Yes,-38.662956,47.077351,,"P731,P685",3,Yes,"{""ref"": 3073, ""promo"": ""B""}",3073,B
+130,Élodie Brown,2022-03-01,2025-05-25,32,,United States,élodie84@company.co.uk,9749956412,79.2,Phone,Yes,-70.086287,124.722825,,"P546,P962",3,No,"{""ref"": 3427, ""promo"": null}",3427,
+91,Élodie D'Amico,2025-06-02,2024-04-03,,91941.0,Spain,,1477053833,146.59,Email,,,3.655386,Great service!,"P274,P161,P390",4,,"{""ref"": 1136, ""promo"": ""A""}",1136,A
+319,Charlie Nguyen,2022-08-07,,65,69866.0,Germany,charlie74@mail.org,+10232001867,24.33,,Yes,-26.030778,102.165042,,"P293,P481,P492",2,,"{""ref"": 5740, ""promo"": ""C""}",5740,C
+127,O'Neil O'Reilly,2023-06-30,2025-02-18,49,88593.0,Germany,oneil57@gmail.com,+444276170758,147.08,Phone,No,21.613096,12.045993,,"P954,P272",5,No,"{""ref"": 1067, ""promo"": ""B""}",1067,B
+741,李 Khan,2024-11-14,2024-02-15,41,-3306.0,Germany,李88@mail.org,9191636950,174.57,Email,No,31.005124,-6.739938,,P457,,No,"{""ref"": 1876, ""promo"": null}",1876,
+164,O'Neil O'Reilly,2025-11-21,2025-07-19,55,72000.0,Brazil,oneil88@hotmail.com,0462110225,134.79,,Yes,41.862977,-102.621464,Great service!,"P591,P396,P388,P597",5,No,"{""ref"": 5087, ""promo"": ""C""}",5087,C
+112,Élodie Lopez,2025-07-26,2023-12-07,,61000.0,Australia,élodie37@gmail.com,+442380468275,53.52,Email,No,-16.128571,173.656302,spaced out,"P692,P451,P771,P761",5,,"{""ref"": 8295, ""promo"": null}",8295,
+720,O'Neil Lopez,2024-01-13,2024-09-22,55,104029.0,Germany,oneil79@mail.org,9810997526,119.97,Phone,Yes,21.451092,-112.809622,,"P216,P397",4,No,"{""ref"": 1883, ""promo"": null}",1883,
+780,Zoë O'Reilly,2025-10-14,,,,Germany,zoë59@mail.org,6223801370,168.33,Phone,No,77.895529,-172.750374,,"P497,P730,P496",1,No,"{""ref"": 9115, ""promo"": ""B""}",9115,B
+848,李 Johnson,2025-07-22,,48,50173.0,Australia,李92@gmail.com,+449889676218,200.13,Email,Yes,52.908324,158.757236,,"P550,P143,P803,P566",,,"{""ref"": 6886, ""promo"": null}",6886,
+427,Charlie O'Reilly,2024-05-31,2024-09-10,,91000.0,United States,charlie36@company.co.uk,3517465642,47.54,Phone,No,47.123674,-40.845418,,"P168,P681",4,,"{""ref"": 6486, ""promo"": ""C""}",6486,C
+904,O'Neil García,2024-12-03,2025-09-30,,73163.0,United States,oneil91@mail.org,0491047164,81.81,,,10.383964,-160.340291,,"P516,P452,P579",4,Yes,"{""ref"": 6645, ""promo"": ""B""}",6645,B
+957,Alice Khan,2024-03-09,,52,26062.0,Australia,alice40@company.co.uk,0463620916,47.95,Phone,No,77.521006,-171.128014,,"P169,P739",4,No,"{""ref"": 9634, ""promo"": null}",9634,
+344,Bob García,2022-07-16,2025-03-13,21,71660.0,Australia,bob17@mail.org,0488941321,117.15,Email,Yes,19.534909,-54.177706,,P590,2,Yes,"{""ref"": 7763, ""promo"": ""C""}",7763,C
+519,José O'Reilly,2023-08-28,2025-02-12,,36071.0,France,josé65@gmail.com,8123927884,147.5,,No,-77.849542,6.732358,spaced out,"P585,P500",3,Yes,"{""ref"": 5963, ""promo"": ""B""}",5963,B
+73,Unknown,2021-11-25,2025-09-21,41,,France,,9190158144,198.01,Email,No,-26.835298,-137.855874,Loved it 😊,"P864,P500",2,Yes,"{""ref"": 7113, ""promo"": ""A""}",7113,A
+3,Anne-Marie Smith,2020-12-16,2025-06-24,,73564.0,United States,annemarie68@gmail.com,4303911718,82.93,Email,Yes,-35.236396,8.912315,,"P652,P873",3,No,"{""ref"": 9479, ""promo"": null}",9479,
+946,Unknown,2021-11-11,2025-09-08,55,58815.0,United States,header@example.com,+446142809702,-6.57,Phone,No,-34.157649,-114.565105,,"P737,P179,P176",4,Yes,"{""ref"": 3216, ""promo"": ""C""}",3216,C
+424,Alice Johnson,2022-04-15,2025-08-08,,66343.0,United States,alice39@example.com,+449403664016,157.42,,Yes,6.009593,133.188897,,"P696,P610,P474",2,,"{""ref"": 8195, ""promo"": ""B""}",8195,B
+580,José Smith,2023-11-15,2025-11-25,,42580.0,Spain,josé8@company.co.uk,6859315262,166.56,Phone,Yes,-74.09071,71.621578,,"P103,P750",3,Yes,"{""ref"": 6824, ""promo"": ""B""}",6824,B
+13,Zoë Lopez,2021-04-02,2025-07-26,55,,United Kingdom,zoë57@example.com,+441167190229,52.86,,No,65.358617,44.387326,Loved it 😊,"P561,P553,P404,P980",1,,"{""ref"": 2625, ""promo"": ""B""}",2625,B
+513,Diana Brown,2021-06-12,2025-04-08,,75425.0,United States,diana69@example.com,3505160232,174.69,,No,12.914277,119.818936,,P923,1,Yes,"{""ref"": 3488, ""promo"": ""B""}",3488,B
+754,李 Lopez,2024-06-07,,35,48000.0,United States,李26@company.co.uk,+13739491258,102.51,Email,No,-59.420327,-134.300011,Loved it 😊,"P458,P794,P809,P299",3,,"{""ref"": 5586, ""promo"": ""C""}",5586,C
+705,李 Nguyen,2021-08-13,2025-04-05,,83447.0,Australia,李40@company.co.uk,+17283101850,121.0,Email,No,-77.509065,-147.644333,spaced out,P766,1,Yes,"{""ref"": 7888, ""promo"": null}",7888,
+464,Alice D'Amico,2021-04-03,2024-12-23,,30479.0,Spain,alice30@gmail.com,8880485142,209.15,,Yes,49.318448,98.251733,,"P904,P839",3,Yes,"{""ref"": 8234, ""promo"": null}",8234,
+109,Mikhail Nguyen,2021-06-15,2024-01-16,48,38467.0,Brazil,mikhail4@company.co.uk,+449956353153,241.85,Phone,No,-12.301282,-134.071091,,P546,4,Yes,"{""ref"": 3234, ""promo"": null}",3234,
+527,李 Brown,2025-07-12,2025-07-16,66,68514.0,Australia,李15@company.co.uk,9916764032,151.26,Phone,,36.205127,64.840279,spaced out,"P907,P646",4,Yes,"{""ref"": 3864, ""promo"": null}",3864,
+377,Élodie Khan,2025-06-21,,,75384.0,United Kingdom,élodie40@gmail.com,+448212156495,-45.16,,,59.29104,-78.652369,,P884,2,,"{""ref"": 2315, ""promo"": ""B""}",2315,B
+182,Bob D'Amico,2021-09-11,2024-10-26,31,84608.0,Spain,bob22@gmail.com,0400401041,102.88,Email,Yes,80.051764,-11.735456,,"P426,P982",4,,"{""ref"": 8320, ""promo"": ""A""}",8320,A
+364,Unknown,2021-09-30,,,34836.0,United States,,0418104502,211.19,,Yes,-5.189778,115.789283,,"P243,P550,P180,P322",5,No,"{""ref"": 4424, ""promo"": ""C""}",4424,C
+969,Charlie O'Reilly,2024-01-04,2025-05-01,10,40966.0,Spain,charlie58@company.co.uk,+13226073478,49.74,Email,Yes,46.196379,29.676628,Loved it 😊,P895,2,No,"{""ref"": 4576, ""promo"": ""B""}",4576,B
+828,Diana Smith,2021-07-31,2024-03-24,46,29567.0,France,diana49@gmail.com,0448467640,132.76,,No,34.424399,-119.676046,spaced out,"P484,P170",4,Yes,"{""ref"": 1880, ""promo"": null}",1880,
+782,Diana D'Amico,2023-11-22,2024-07-04,57,35665.0,United Kingdom,diana1@gmail.com,5846420181,200.57,Email,No,68.355432,-162.280471,spaced out,P714,,,"{""ref"": 2836, ""promo"": null}",2836,
+309,O'Neil Lopez,2023-08-14,2024-01-26,,72695.0,Brazil,oneil15@gmail.com,0489480186,163.06,,No,-66.942766,-58.223698,Loved it 😊,"P619,P482,P548,P111",,No,"{""ref"": 8771, ""promo"": ""C""}",8771,C
+771,Diana Chen,2022-12-11,,60,101742.0,Spain,diana98@hotmail.com,+11567814082,174.97,Email,No,-2.128018,-132.054435,,"P560,P181",2,,"{""ref"": 4549, ""promo"": ""A""}",4549,A
+305,Charlie O'Reilly,2025-04-27,2024-02-25,,,Australia,charlie52@company.co.uk,+444915795546,214.86,Email,Yes,-42.291643,-172.459814,Great service!,P145,5,Yes,"{""ref"": 1634, ""promo"": ""B""}",1634,B
+799,Alice Lopez,2024-08-14,2025-04-01,,61821.0,United Kingdom,alice20@company.co.uk,7287407519,125.86,Phone,No,-4.414371,125.675287,Great service!,"P421,P523",1,,"{""ref"": 7096, ""promo"": null}",7096,
+366,Diana Brown,2024-03-29,2025-05-23,,81015.0,United Kingdom,diana59@gmail.com,0969067649,16373.87,Email,No,-71.885254,-93.645319,,"P872,P459,P214",3,,"{""ref"": 8433, ""promo"": ""B""}",8433,B
+43,Bob Brown,2022-08-01,2024-08-28,47,58179.0,France,bob50@example.com,+445412126788,52.26,,Yes,-65.908078,63.204601,,"P897,P186,P842,P672",2,,"{""ref"": 7237, ""promo"": ""B""}",7237,B
+376,Élodie O'Reilly,2023-07-28,,27,77736.0,Germany,élodie31@example.com,+448225127267,85.16,,No,-37.400719,147.877258,,"P976,P233",4,No,"{""ref"": 9942, ""promo"": null}",9942,
+864,李 Chen,2023-10-29,,89,50070.0,Spain,李94@example.com,0461588445,31.82,Phone,Yes,21.094961,169.134791,,P650,3,Yes,"{""ref"": 7748, ""promo"": ""B""}",7748,B
+547,José García,2020-12-19,,,53000.0,Australia,josé56@hotmail.com,9346389012,109.96,,No,-26.203509,2.028295,spaced out,"P221,P171,P468,P519",2,Yes,"{""ref"": 8624, ""promo"": ""A""}",8624,A
+457,Bob Lopez,2024-03-11,2024-12-03,44,67511.0,Spain,bob53@hotmail.com,0162762922,169.78,Email,No,-4.989275,136.856426,Loved it 😊,"P759,P506,P187,P504",5,,"{""ref"": 9810, ""promo"": ""A""}",9810,A
+789,Élodie Chen,2025-10-12,2025-04-12,57,79100.0,Australia,élodie42@mail.org,0088943830,-3.42,Phone,Yes,-54.24631,102.019399,,P631,3,Yes,"{""ref"": 9327, ""promo"": ""A""}",9327,A
+695,Charlie D'Amico Jr,2025-02-01,2024-11-19,74,66837.0,France,charlie8@example.com,+444164508629,-2.8,Phone,Yes,-30.54876,23.123454,,"P844,P665,P600",1,No,"{""ref"": 6964, ""promo"": ""C""}",6964,C
+295,Zoë Brown,2025-10-01,2024-12-17,31,69795.0,United States,zoë95@mail.org,3891562415,1.69,Email,No,-87.818261,-93.167475,,"P703,P326,P989,P811",3,Yes,"{""ref"": 4662, ""promo"": ""A""}",4662,A
+573,Alice Johnson,2023-12-09,2025-10-07,,86788.0,France,alice76@hotmail.com,+18671708049,135.25,,Yes,23.830438,-123.668382,,"P185,P257,P705,P325",3,,"{""ref"": 6783, ""promo"": ""B""}",6783,B
+888,Mikhail García,2025-10-21,,,50291.0,Spain,mikhail75@gmail.com,9438563375,95.55,Phone,No,-53.363723,96.862008,,"P991,P102,P215,P674",1,Yes,"{""ref"": 4776, ""promo"": ""B""}",4776,B
+572,Élodie D'Amico,2022-08-17,2024-09-18,50,67414.0,Spain,élodie74@company.co.uk,+448190041589,157.05,,Yes,73.481128,93.137516,Loved it 😊,"P423,P867,P100",4,No,"{""ref"": 9497, ""promo"": ""A""}",9497,A
+618,Sara Brown,2025-04-01,2025-03-27,27,67390.0,United States,sara7@company.co.uk,0038180364,-1.33,Email,Yes,,,,"P177,P823,P358",,No,"{""ref"": 9483, ""promo"": ""C""}",9483,C
+493,Sara D'Amico,2025-02-27,2025-01-30,83,49480.0,United States,sara46@example.com,3830775582,-88.34,,Yes,55.958145,120.897334,,"P866,P504,P102",4,Yes,"{""ref"": 2346, ""promo"": ""A""}",2346,A
+774,Zoë Smith,2021-02-03,2025-07-07,23,65819.0,Australia,zoë89@example.com,0401155769,59.46,Phone,No,9.095703,-33.348411,spaced out,"P925,P354,P260",5,No,"{""ref"": 9109, ""promo"": ""B""}",9109,B
+458,Zoë Khan,2022-12-02,2024-09-14,,76762.0,United States,zoë91@example.com,+445789391295,34.25,Phone,,19.395382,-73.691468,,"P140,P157,P993,P767",2,Yes,"{""ref"": 5419, ""promo"": ""B""}",5419,B
+945,Bob O'Reilly,2022-11-06,,,64000.0,France,bob93@mail.org,1405085013,275.87,,No,3.374612,-161.580418,,P287,3,,"{""ref"": 5373, ""promo"": ""B""}",5373,B
+487,Alice D'Amico,2022-06-16,,,85187.0,United States,alice82@company.co.uk,+449962083479,-65.23,Phone,Yes,11.533325,-50.911754,spaced out,"P232,P878,P235,P664",2,Yes,"{""ref"": 1763, ""promo"": null}",1763,
+341,李 Khan,2023-05-24,2025-07-15,,82000.0,Spain,李20@example.com,6967897609,178.95,,No,,,,"P548,P767",3,,"{""ref"": 9690, ""promo"": null}",9690,
+56,李 Chen Sr,2024-12-14,2025-10-28,34,104136.0,Spain,李3@company.co.uk,+445985642059,152.4,,Yes,28.835528,-79.223797,Loved it 😊,"P202,P353",1,No,"{""ref"": 7363, ""promo"": ""C""}",7363,C
+804,李 Brown,2023-09-02,,35,83328.0,United Kingdom,李98@mail.org,8054009231,102.18,,No,,-81.504594,spaced out,"P695,P127",2,No,"{""ref"": 3606, ""promo"": null}",3606,
+895,O'Neil Lopez,2025-10-05,2024-07-13,,40565.0,United Kingdom,oneil80@example.com,0415283119,244.7,,Yes,-9.97677,87.253177,Great service!,P481,4,No,"{""ref"": 7387, ""promo"": ""A""}",7387,A
+345,Zoë O'Reilly,2024-07-20,2025-09-28,,39000.0,Spain,zoë94@company.co.uk,9635957086,136.05,Phone,Yes,4.210364,-138.683206,,"P365,P812",,,"{""ref"": 7078, ""promo"": ""A""}",7078,A
+217,Bob Khan,,2024-10-12,69,43826.0,Germany,bob38@company.co.uk,+448761124912,175.86,,No,38.535648,108.62211,spaced out,P569,3,Yes,"{""ref"": 5838, ""promo"": null}",5838,
+481,José Chen,2022-02-19,2025-01-16,67,55227.0,United Kingdom,josé92@example.com,7403767687,177.58,,Yes,29.988086,-121.428092,,"P711,P555,P459",4,No,"{""ref"": 4407, ""promo"": ""A""}",4407,A
+41,José O'Reilly,2024-11-21,2025-09-17,,,Brazil,josé8@mail.org,7008860084,34.33,,Yes,79.282545,163.414288,,"P346,P296",4,Yes,"{""ref"": 7112, ""promo"": null}",7112,
+420,李 Chen,2025-04-14,2023-12-30,32,10517.0,United Kingdom,李29@hotmail.com,8694276748,179.83,,Yes,14.484168,-129.889188,Loved it 😊,P480,1,No,"{""ref"": 9861, ""promo"": ""B""}",9861,B
+514,Mikhail García,2025-07-10,2025-07-21,,50768.0,Spain,mikhail89@example.com,+19715755716,131.47,Email,Yes,8.79456,-76.452218,Great service!,"P223,P862,P520,P237",5,,"{""ref"": 6974, ""promo"": null}",6974,
+691,Élodie Nguyen,2023-02-11,,,79000.0,Australia,élodie24@gmail.com,0486455526,39.82,,,-15.965285,-93.408629,,P472,1,,"{""ref"": 7528, ""promo"": null}",7528,
+403,Diana Lopez,2025-01-25,2024-09-13,33,12953.0,United States,diana30@gmail.com,0419489629,76.1,Email,,-67.859407,21.111263,spaced out,"P646,P234,P104,P187",1,No,"{""ref"": 7692, ""promo"": null}",7692,
+729,Charlie Lopez Jr,2023-06-01,2024-03-22,,51000.0,Spain,charlie82@company.co.uk,0408806831,154.27,,No,-21.988942,-157.666765,,"P314,P347",4,No,"{""ref"": 6672, ""promo"": ""A""}",6672,A
+179,Mikhail Smith,2022-05-28,2024-04-01,,144501.0,United States,mikhail81@gmail.com,7224029901,246.37,Email,Yes,-47.020114,-140.229319,,P297,2,No,"{""ref"": 6978, ""promo"": ""A""}",6978,A
+177,Charlie Lopez,2023-10-13,2024-03-07,,82240.0,France,charlie86@example.com,0461371576,126.58,,No,79.032186,107.561965,,"P414,P958,P914",5,Yes,"{""ref"": 1254, ""promo"": ""A""}",1254,A
+566,李 Lopez,2024-05-25,2024-05-10,,13086.0,United Kingdom,李64@company.co.uk,0456283723,169.58,Phone,Yes,-50.379961,-53.812608,Loved it 😊,"P944,P885,P850,P815",5,Yes,"{""ref"": 3335, ""promo"": ""B""}",3335,B
+59,李 O'Reilly,2025-05-26,,8,34390.0,United Kingdom,李39@hotmail.com,+442050614973,99.79,,No,-18.269148,41.706035,,"P600,P776,P371,P193",4,Yes,"{""ref"": 4056, ""promo"": null}",4056,
+898,Anne-Marie Smith,2025-06-15,,40,37981.0,Australia,annemarie44@hotmail.com,+11542401504,263.9,,Yes,-32.136644,36.197566,Loved it 😊,"P639,P835,P866",2,No,"{""ref"": 5273, ""promo"": ""C""}",5273,C
+497,Bob D'Amico,2021-09-20,2024-04-12,23,32854.0,United States,bob18@mail.org,3513901430,174.35,Email,No,43.541339,125.433136,,"P421,P591",1,,"{""ref"": 5391, ""promo"": ""A""}",5391,A
+17,李 O'Reilly Jr,2024-01-09,2024-06-04,,80547.0,Spain,李13@company.co.uk,0455623869,126.96,,No,-33.415923,3.085449,,"P337,P572",4,Yes,"{""ref"": 9955, ""promo"": ""B""}",9955,B
+936,Diana Nguyen,2021-03-12,,,35383.0,Brazil,diana93@mail.org,0410907195,56.6,Phone,Yes,-51.562286,-31.988039,,"P696,P977,P807",5,No,"{""ref"": 4484, ""promo"": null}",4484,
+718,Diana O'Reilly,2024-07-14,2024-09-19,,31166.0,France,diana74@example.com,,210.99,,No,-66.022214,47.662652,Loved it 😊,"P132,P295",2,Yes,"{""ref"": 8924, ""promo"": null}",8924,
+460,Sara García,2024-02-03,2025-01-24,56,37484.0,Australia,sara43@gmail.com,0465834834,171.07,,,70.2387,-76.532545,,"P321,P544,P501,P949",4,No,"{""ref"": 6978, ""promo"": null}",6978,
+703,O'Neil Brown,2024-09-02,2024-12-23,33,9354.0,France,oneil34@gmail.com,0481135373,34.33,Email,No,8.666136,-117.127013,,"P571,P580,P813,P162",1,No,"{""ref"": 2460, ""promo"": ""B""}",2460,B
+263,Élodie O'Reilly,2022-10-26,2025-11-24,,91193.0,Spain,élodie32@company.co.uk,9016204787,66.12,,,22.294678,-17.363636,spaced out,"P869,P357,P636,P517",1,No,"{""ref"": 2202, ""promo"": ""C""}",2202,C
+934,李 García,2022-04-19,2024-05-20,23,97728.0,Australia,李14@company.co.uk,+443447937223,168.45,,No,-52.02542,122.983923,,"P274,P454",3,,"{""ref"": 4228, ""promo"": ""A""}",4228,A
+840,Sara Chen,2025-02-26,,,,United States,sara33@gmail.com,0409757885,-104.37,,Yes,-63.510615,-72.728195,Great service!,"P328,P902,P704",4,,"{""ref"": 2227, ""promo"": null}",2227,
+758,Alice Nguyen,2022-04-27,,0,34000.0,Spain,alice63@mail.org,+443142175624,78.78,Phone,No,-72.283646,164.419356,,"P331,P839,P926,P139",4,No,"{""ref"": 1524, ""promo"": ""C""}",1524,C
+827,李 Khan,2021-12-06,,,65000.0,United States,李55@mail.org,6359114202,40.53,,,-22.130292,-38.404559,,"P102,P832,P889",2,No,"{""ref"": 5280, ""promo"": ""B""}",5280,B
+50,李 Nguyen,2020-12-22,,62,77156.0,France,李90@hotmail.com,7129387005,-9.02,Phone,No,-84.509955,-166.554652,,P420,2,,"{""ref"": 3340, ""promo"": ""A""}",3340,A
+716,Bob García,2023-05-30,2025-08-17,,95463.0,Germany,bob15@hotmail.com,9876209383,-79.02,Email,Yes,67.251335,178.404804,,P821,3,No,"{""ref"": 5284, ""promo"": ""C""}",5284,C
+437,José Chen,2024-11-13,,79,37953.0,United States,josé37@gmail.com,5069626168,106.95,,Yes,-16.720832,-156.236456,Great service!,"P748,P472",5,,"{""ref"": 9893, ""promo"": ""C""}",9893,C
+30,Alice O'Reilly,2022-10-09,2025-02-13,32,21233.0,Spain,alice70@example.com,2583132370,125.49,Email,No,26.131102,-117.228086,,"P507,P834,P836",5,Yes,"{""ref"": 3053, ""promo"": ""C""}",3053,C
+976,José Chen Sr,2021-02-02,2024-07-22,,48470.0,United States,josé50@hotmail.com,9990604186,180.53,,No,,,,"P984,P189",4,Yes,"{""ref"": 4594, ""promo"": ""C""}",4594,C
+419,Zoë Chen,2025-01-23,2025-11-19,12,46433.0,United Kingdom,zoë44@mail.org,6029442031,56.98,Email,No,-79.623435,-56.718728,Great service!,"P295,P964,P419,P257",5,,"{""ref"": 8533, ""promo"": null}",8533,
+685,Zoë Brown,2021-10-08,2024-12-13,46,,United States,zoë78@company.co.uk,7377049909,63.39,,No,57.114956,154.943431,,"P724,P494",3,Yes,"{""ref"": 6621, ""promo"": null}",6621,
+795,Élodie Johnson,2021-04-24,2025-08-01,,7838.0,France,élodie22@company.co.uk,+11657555748,132.84,,,-68.40847,-67.656944,Great service!,"P503,P160,P992",5,,"{""ref"": 5650, ""promo"": ""A""}",5650,A
+625,李 Johnson,2024-01-28,2025-06-28,,45384.0,United Kingdom,李48@mail.org,5288050750,117.52,,No,75.733137,-165.578717,,"P466,P285",4,Yes,"{""ref"": 5673, ""promo"": ""C""}",5673,C
+666,Sara D'Amico,2022-12-22,2025-05-14,28,46111.0,Germany,sara11@company.co.uk,7469017631,136.35,Phone,No,-18.853323,-114.559608,Great service!,"P783,P454,P331",2,No,"{""ref"": 1197, ""promo"": null}",1197,
+509,Anne-Marie O'Reilly,2025-03-19,2025-03-02,,58210.0,United States,annemarie28@mail.org,+17574142487,-1.43,Phone,Yes,36.876782,114.166131,Loved it 😊,P282,4,,"{""ref"": 8365, ""promo"": ""B""}",8365,B
+204,Unknown,2023-02-19,,,76255.0,United States,,7931269789,112.07,,Yes,-14.449083,49.869341,,P374,5,No,"{""ref"": 6128, ""promo"": ""B""}",6128,B
+372,Alice D'Amico,2022-12-15,2024-03-02,51,72847.0,United States,alice74@mail.org,0212372055,13436.65,,No,66.816807,95.78332,,"P345,P707,P213,P726",5,,"{""ref"": 2474, ""promo"": ""A""}",2474,A
+33,Bob D'Amico,2023-11-14,2024-11-26,86,64615.0,Brazil,bob97@hotmail.com,+10257872982,140.79,Email,No,-28.974638,-54.284553,,"P586,P935,P117",5,Yes,"{""ref"": 1436, ""promo"": null}",1436,
+526,Sara Khan,2025-03-19,2025-06-08,,85000.0,United States,sara59@hotmail.com,9812130088,141.72,,No,80.412071,-141.87391,,"P230,P301,P790,P323",1,No,"{""ref"": 8638, ""promo"": ""B""}",8638,B
+634,Diana D'Amico,2022-08-16,2024-01-07,,55610.0,United Kingdom,diana13@example.com,+14917443687,173.49,Phone,Yes,-78.090266,-173.104025,,"P290,P995,P181,P466",1,,"{""ref"": 6325, ""promo"": ""C""}",6325,C
+559,Charlie Khan,2025-03-28,,50,54134.0,United States,charlie69@company.co.uk,6118926055,123.06,Email,Yes,-14.531101,-173.475345,Loved it 😊,"P618,P871,P361,P969",4,No,"{""ref"": 2466, ""promo"": ""C""}",2466,C
+157,Mikhail O'Reilly,2024-09-04,2025-02-02,,17245.0,Australia,mikhail89@gmail.com,3746052330,12.15,Email,,-64.915907,120.574885,,P661,3,No,"{""ref"": 7407, ""promo"": ""A""}",7407,A
+948,Bob Nguyen Sr,2022-05-01,2025-05-04,,70105.0,France,bob40@mail.org,0479934965,177.27,Phone,No,-70.881511,99.315812,,P799,1,No,"{""ref"": 4215, ""promo"": ""A""}",4215,A
+708,Sara Khan,2023-06-25,2024-08-01,,75966.0,United States,sara97@mail.org,,204.65,,No,32.333973,160.532872,spaced out,"P133,P430,P846",2,Yes,"{""ref"": 7696, ""promo"": ""B""}",7696,B
+335,O'Neil D'Amico,2021-06-13,2025-05-12,47,46682.0,United States,oneil44@example.com,0459481526,26.41,,Yes,-65.973605,-150.983455,,P973,3,No,"{""ref"": 4925, ""promo"": ""C""}",4925,C
+383,Alice O'Reilly,2021-09-01,2024-08-10,,72527.0,France,alice62@gmail.com,8027414857,135.17,Email,Yes,3.140343,-25.046132,,"P561,P290",4,No,"{""ref"": 8022, ""promo"": ""C""}",8022,C
+630,Charlie Chen,2022-07-09,2025-11-14,43,7897.0,United Kingdom,charlie83@example.com,1599875175,257.98,Email,Yes,61.052471,-122.15535,,P576,3,Yes,"{""ref"": 4621, ""promo"": ""A""}",4621,A
+373,李 Smith,2023-10-07,2024-07-14,49,87742.0,United States,李71@company.co.uk,+10998433611,152.79,Phone,No,30.731816,21.758627,spaced out,"P437,P613,P244",1,No,"{""ref"": 5256, ""promo"": ""A""}",5256,A
+655,李 García,2024-12-12,2024-09-06,33,107192.0,United States,李84@gmail.com,0423057824,164.52,Phone,Yes,-44.485539,27.947432,,"P860,P589",2,Yes,"{""ref"": 4368, ""promo"": ""A""}",4368,A
+973,Anne-Marie O'Reilly,2023-12-12,2024-04-30,67,106000.0,Brazil,annemarie26@gmail.com,+12450632705,187.45,,No,-52.941242,-53.106823,spaced out,"P406,P490,P649,P525",3,No,"{""ref"": 2967, ""promo"": ""C""}",2967,C
+530,Diana Smith,2025-02-06,2024-06-27,,59411.0,Australia,diana38@mail.org,+11970842874,106.05,,No,-73.327413,89.418366,spaced out,P260,1,,"{""ref"": 1319, ""promo"": ""A""}",1319,A
+4,Diana Johnson,2024-08-18,2025-10-31,,16877.0,United States,diana56@example.com,1065133387,75.02,Phone,No,20.133521,-129.78221,,P767,2,No,"{""ref"": 7658, ""promo"": null}",7658,
+448,Zoë Lopez,2022-10-22,2025-05-19,88,77703.0,United Kingdom,zoë29@hotmail.com,+443011220084,132.42,Phone,No,61.080929,-178.624828,Loved it 😊,"P969,P562,P791,P690",5,,"{""ref"": 7643, ""promo"": null}",7643,
+831,Sara Nguyen Sr,2025-11-23,2025-01-26,75,56906.0,United States,sara99@company.co.uk,0252541105,88.19,Email,Yes,80.600346,-129.168337,,"P760,P619,P126,P904",1,,"{""ref"": 6129, ""promo"": null}",6129,
+131,Bob O'Reilly,2023-06-05,,35,35530.0,France,bob63@hotmail.com,,84.46,,No,-48.734749,80.010925,Loved it 😊,"P716,P973,P962",4,No,"{""ref"": 6902, ""promo"": null}",6902,
+641,Anne-Marie Johnson,2024-11-29,2025-04-24,,55237.0,United States,annemarie13@hotmail.com,9062798958,145.92,Phone,Yes,-62.914991,168.507497,Great service!,"P560,P214",3,,"{""ref"": 4971, ""promo"": ""C""}",4971,C
+803,李 García,2021-01-10,2024-06-28,,86434.0,Germany,李86@company.co.uk,0413847513,189.78,Phone,Yes,40.566888,-139.467432,spaced out,P483,3,Yes,"{""ref"": 6665, ""promo"": ""C""}",6665,C
+639,O'Neil Johnson,2021-07-05,2025-11-23,,96816.0,Australia,oneil40@example.com,+445663393508,71.68,Phone,,-10.296335,-86.022531,,P340,3,,"{""ref"": 9635, ""promo"": ""C""}",9635,C
+343,Unknown,2024-07-20,2024-11-02,,46773.0,Spain,,0255128276,183.54,,No,-54.342426,23.518892,spaced out,"P457,P388,P523,P773",3,Yes,"{""ref"": 4627, ""promo"": ""C""}",4627,C
+854,Élodie Khan,2024-05-16,2024-01-03,20,51339.0,France,élodie48@hotmail.com,9166770952,-8.93,,Yes,-67.779024,-105.847187,Great service!,"P811,P293,P720",,Yes,"{""ref"": 9844, ""promo"": ""C""}",9844,C
+42,Diana Nguyen,2025-06-20,2024-11-11,47,54413.0,United Kingdom,diana89@mail.org,8902503926,177.12,,,-87.217809,154.194683,spaced out,"P873,P857,P243,P909",3,Yes,"{""ref"": 2600, ""promo"": null}",2600,
+322,José Brown,2025-04-05,2024-07-21,,78059.0,Brazil,josé76@gmail.com,5421854570,90.17,Email,Yes,89.340181,-47.408569,spaced out,"P950,P100,P827,P688",1,,"{""ref"": 7542, ""promo"": ""B""}",7542,B
+223,李 D'Amico,2025-08-26,,,18285.0,United States,李72@gmail.com,+19793164772,151.94,,Yes,43.687174,-26.8224,,P738,4,No,"{""ref"": 5241, ""promo"": ""B""}",5241,B
+329,Anne-Marie García,2024-11-15,2025-01-21,,55158.0,United Kingdom,annemarie98@mail.org,+12116673290,62.65,,No,-74.051923,-100.579697,,"P977,P679,P981",4,Yes,"{""ref"": 3744, ""promo"": null}",3744,
+989,Charlie Lopez,2022-02-12,2024-05-08,,44060.0,United States,charlie91@mail.org,4791302792,137.33,Email,Yes,73.835302,-42.179978,,"P590,P712",4,,"{""ref"": 9396, ""promo"": ""B""}",9396,B
+663,Zoë Brown,2023-12-27,2024-11-28,36,63924.0,Germany,zoë39@mail.org,9919456446,73.08,Email,Yes,,,spaced out,"P410,P993",5,No,"{""ref"": 9118, ""promo"": ""C""}",9118,C
+114,Sara Chen,2022-10-31,2025-08-30,44,62483.0,Brazil,sara78@mail.org,6565045547,180.11,,No,12.890284,-79.207526,,"P242,P955,P701,P712",5,Yes,"{""ref"": 2083, ""promo"": null}",2083,
+49,Mikhail O'Reilly,2025-02-06,2025-07-10,,54079.0,Germany,mikhail94@gmail.com,1863637454,81.17,,,-6.192357,15.352068,Great service!,P741,2,No,"{""ref"": 8479, ""promo"": ""A""}",8479,A
+290,Zoë García,2025-07-06,2024-02-27,,44664.0,Australia,zoë92@company.co.uk,+442925081776,95.8,Phone,Yes,,34.589042,,P299,,Yes,"{""ref"": 6863, ""promo"": ""B""}",6863,B
+77,Zoë O'Reilly,2020-12-04,2024-10-13,,54663.0,France,zoë24@mail.org,7991366210,144.87,Email,No,-13.640038,146.287579,,P998,4,,"{""ref"": 3135, ""promo"": ""A""}",3135,A
+207,李 D'Amico,2023-12-06,2025-04-27,45,71418.0,Australia,李99@example.com,6520375830,165.58,Email,No,46.984318,45.439316,,"P507,P144,P812,P821",1,,"{""ref"": 8713, ""promo"": null}",8713,
+645,Charlie Lopez,2023-07-01,2024-05-23,57,32000.0,Brazil,charlie40@example.com,8360943868,54.04,,No,-56.766158,-56.841256,spaced out,"P269,P684,P588,P911",2,No,"{""ref"": 3338, ""promo"": ""C""}",3338,C
+286,李 D'Amico,2023-01-04,2025-10-20,35,61416.0,Spain,李23@hotmail.com,+448826917768,162.38,Email,Yes,83.847989,-24.300764,Great service!,P347,4,No,"{""ref"": 6613, ""promo"": ""C""}",6613,C
+879,Diana Khan Jr,2023-02-24,2025-02-16,47,-10976.0,Spain,diana26@gmail.com,+16064490359,55.25,,,-32.75287,152.871045,Loved it 😊,"P391,P835",1,,"{""ref"": 8436, ""promo"": ""A""}",8436,A
+387,Zoë Johnson,2022-04-07,,72,55602.0,United Kingdom,zoë34@mail.org,,-129.86,Phone,No,43.846905,2.255781,,P269,3,No,"{""ref"": 1533, ""promo"": ""C""}",1533,C
+226,José Smith,2021-01-12,2024-06-13,33,55684.0,France,josé1@example.com,8591779323,190.69,Phone,Yes,-40.170996,33.246118,,"P331,P356",4,,"{""ref"": 9518, ""promo"": ""C""}",9518,C
+121,Unknown,2023-04-16,2025-08-24,79,56108.0,Germany,,0496391919,213.42,Phone,No,-64.840972,106.296232,,"P543,P779,P652",5,No,"{""ref"": 9971, ""promo"": ""B""}",9971,B
+447,Bob Smith,2024-02-27,2024-11-05,27,88025.0,Spain,bob57@mail.org,1291465022,120.02,Email,Yes,-81.566656,-80.578959,,"P978,P998,P240,P482",1,No,"{""ref"": 1396, ""promo"": ""B""}",1396,B
+525,Bob Nguyen,2025-03-23,,16,31293.0,Spain,bob18@example.com,9893546463,-185.5,Email,,-33.676669,-82.405349,spaced out,"P597,P105,P967",2,No,"{""ref"": 2622, ""promo"": null}",2622,
+477,Unknown,2024-05-31,2024-05-09,63,98335.0,Germany,,3591765047,6.08,,Yes,-81.003775,123.713879,,"P381,P391",4,,"{""ref"": 8104, ""promo"": null}",8104,
+388,Zoë Smith,2025-01-15,2025-03-27,58,44433.0,France,zoë29@company.co.uk,3933324362,135.57,Phone,No,-44.209515,-49.732886,,"P192,P265,P693",5,No,"{""ref"": 6129, ""promo"": ""B""}",6129,B
+912,Sara Smith,2024-07-28,2024-06-27,,326.0,Brazil,sara16@example.com,1831633253,80.33,Email,No,69.736416,141.816064,spaced out,"P804,P617,P933,P488",2,Yes,"{""ref"": 1380, ""promo"": null}",1380,
+222,Alice D'Amico,2023-03-11,,59,60950.0,Spain,alice20@hotmail.com,+443598488402,129.6,,No,-54.082359,64.882167,,"P288,P428",3,Yes,"{""ref"": 1379, ""promo"": ""B""}",1379,B
+269,Élodie D'Amico,2022-03-25,2023-12-09,,34631.0,United States,élodie78@company.co.uk,+440055955017,68.06,Email,Yes,-77.503708,6.861525,Loved it 😊,"P888,P848,P919,P140",5,No,"{""ref"": 1729, ""promo"": ""C""}",1729,C
+172,Élodie Johnson,2025-03-21,2024-05-09,43,32973.0,France,élodie43@gmail.com,9043830341,204.25,Email,Yes,76.391315,169.580968,,P465,3,No,"{""ref"": 6830, ""promo"": ""B""}",6830,B
+791,李 Lopez,2024-08-11,2023-12-21,,69251.0,United States,李32@mail.org,0476028749,110.1,Email,Yes,-28.936681,-157.524722,Great service!,"P811,P131,P354",2,,"{""ref"": 9367, ""promo"": ""B""}",9367,B
+892,José D'Amico,2025-11-29,2025-01-24,24,74887.0,United Kingdom,josé3@mail.org,+17842139136,72.81,Phone,No,42.93829,-157.03396,,"P235,P866,P895,P551",2,No,"{""ref"": 5217, ""promo"": ""A""}",5217,A
+701,Mikhail O'Reilly,2024-10-22,2024-08-14,,77380.0,Brazil,mikhail93@hotmail.com,+445031049791,142.7,Email,Yes,,62.900353,,P776,3,No,"{""ref"": 7439, ""promo"": null}",7439,
+558,Alice Khan,2021-02-24,2024-12-22,,37616.0,Spain,alice64@mail.org,6932380043,87.35,Email,Yes,34.573256,-105.749239,,"P200,P502,P336",,Yes,"{""ref"": 8493, ""promo"": ""C""}",8493,C
+784,Unknown,2022-10-13,2024-04-15,,111245.0,United States,,5081464702,120.05,Email,Yes,,-46.968051,,"P273,P443,P430",2,Yes,"{""ref"": 2528, ""promo"": null}",2528,
+817,Sara Chen,2022-03-31,2024-08-24,,111051.0,United Kingdom,sara90@gmail.com,+12729294286,142.19,Email,Yes,-3.018226,175.28254,,"P730,P431,P459",2,No,"{""ref"": 6889, ""promo"": ""C""}",6889,C
+965,Élodie D'Amico,2022-04-06,2025-05-29,,47929.0,Brazil,élodie57@example.com,+441031887277,-22.49,,No,-76.145547,61.475409,,"P109,P438",3,No,"{""ref"": 9765, ""promo"": ""C""}",9765,C
+783,Alice Chen,2021-10-03,2024-12-05,,54313.0,Australia,alice96@mail.org,0204871036,54.09,Email,No,-65.137447,129.280233,,"P217,P802,P696,P548",,Yes,"{""ref"": 7032, ""promo"": ""C""}",7032,C
+124,Alice Khan,2022-01-18,2023-12-16,35,9046.0,United Kingdom,alice21@company.co.uk,+440417765612,39.35,,No,-6.717639,-71.503965,Great service!,"P745,P554",3,Yes,"{""ref"": 2347, ""promo"": ""A""}",2347,A
+511,Alice Nguyen,2025-08-16,2025-10-03,50,70524.0,Brazil,alice43@company.co.uk,1842933598,159.36,Phone,,9.487274,-37.240674,,"P810,P592,P906,P588",5,Yes,"{""ref"": 3765, ""promo"": ""B""}",3765,B
+181,Charlie Brown,,2025-04-28,39,65855.0,France,charlie83@company.co.uk,3077046117,244.04,Email,Yes,-50.7143,161.986026,Great service!,"P391,P234,P961,P512",5,Yes,"{""ref"": 6527, ""promo"": ""A""}",6527,A
+162,Mikhail Brown,2022-07-05,2024-07-06,45,64669.0,United Kingdom,mikhail22@mail.org,+440682778816,59.57,,No,-45.83716,-39.853579,Great service!,"P272,P790,P882,P636",2,,"{""ref"": 6788, ""promo"": ""A""}",6788,A
+722,Mikhail Khan,2021-09-11,2024-07-31,18,58652.0,Germany,mikhail96@company.co.uk,1721135980,41.42,,No,15.401471,14.894792,Great service!,P149,,No,"{""ref"": 6355, ""promo"": ""B""}",6355,B
+266,O'Neil Johnson Sr,2021-05-15,2025-03-13,58,46062.0,United Kingdom,oneil3@company.co.uk,+446094412833,10.42,,Yes,17.00574,-1.163931,,"P406,P183,P348",1,Yes,"{""ref"": 1932, ""promo"": null}",1932,
+885,Charlie O'Reilly,2021-08-17,2025-02-17,25,67963.0,Brazil,charlie41@gmail.com,8938533584,40.66,Phone,Yes,73.58877,93.744024,Loved it 😊,"P880,P760,P763",4,,"{""ref"": 6270, ""promo"": ""A""}",6270,A
+118,Sara Chen,2023-06-16,2025-04-27,40,85157.0,United States,sara59@mail.org,8646317520,73.85,Phone,No,-44.164682,65.34098,,P859,,Yes,"{""ref"": 4281, ""promo"": null}",4281,
+900,Diana Chen,2025-11-15,2024-03-15,59,58601.0,France,diana9@example.com,+19729410367,147.04,Phone,Yes,0.350173,147.574857,,P172,1,No,"{""ref"": 8938, ""promo"": ""A""}",8938,A
+983,Sara Khan,2021-11-26,2024-01-18,49,,Germany,sara14@gmail.com,+444146554512,25.04,Phone,Yes,-56.105546,-70.655383,,P457,,No,"{""ref"": 4273, ""promo"": ""B""}",4273,B
+781,Charlie Smith,,,74,23000.0,Germany,charlie35@company.co.uk,1513320967,220.74,Email,Yes,77.713273,178.90179,,"P195,P753,P962",4,Yes,"{""ref"": 4913, ""promo"": ""B""}",4913,B
+637,Diana Lopez,2025-09-22,2024-09-16,27,84636.0,United States,diana14@gmail.com,+445488558755,189.53,,No,80.489063,138.547842,,"P359,P454,P565,P824",5,,"{""ref"": 9949, ""promo"": ""B""}",9949,B
+688,Bob Smith,2021-07-28,2024-06-14,58,93216.0,France,bob48@gmail.com,3665475878,145.05,,No,46.828967,-124.596034,spaced out,"P701,P862",1,No,"{""ref"": 9119, ""promo"": null}",9119,
+553,Zoë García,2022-09-26,2025-01-05,29,28537.0,Australia,zoë89@example.com,0788216511,102.64,,No,3.460423,38.790966,,"P252,P161,P923",4,,"{""ref"": 7319, ""promo"": ""C""}",7319,C
+489,Anne-Marie Chen,2023-07-15,2025-05-06,,54226.5,United Kingdom,annemarie76@example.com,0490380351,87.44,,No,81.082651,29.384025,,"P175,P703,P828",1,Yes,"{""ref"": 4823, ""promo"": ""C""}",4823,C
+577,Élodie Chen,2023-09-04,2025-01-09,,81363.0,Australia,élodie99@hotmail.com,+448967016562,32.65,Email,No,79.032326,49.094741,,"P311,P188",2,No,"{""ref"": 6573, ""promo"": ""B""}",6573,B
+241,José Lopez,2023-01-08,2024-01-19,53,72392.0,Brazil,josé98@mail.org,+11100051553,132.03,,No,-0.508542,42.425006,,"P446,P820,P279,P396",2,No,"{""ref"": 7802, ""promo"": ""A""}",7802,A
+135,Élodie Khan,2023-01-03,2024-11-28,,78144.0,Brazil,élodie34@mail.org,+446228277288,158.48,,No,37.302954,-125.085945,,P223,1,Yes,"{""ref"": 5995, ""promo"": ""C""}",5995,C
+156,Mikhail Lopez,2023-06-03,2024-01-27,36,62855.0,United States,mikhail82@company.co.uk,0491566863,132.02,Phone,No,-13.461569,-171.911049,,"P489,P690,P854",,No,"{""ref"": 7941, ""promo"": ""C""}",7941,C
+354,Anne-Marie Nguyen,2023-10-05,2025-09-08,87,49341.0,United Kingdom,annemarie65@hotmail.com,+18835279187,211.88,,No,49.610133,167.211595,,P532,2,Yes,"{""ref"": 9818, ""promo"": ""A""}",9818,A
+140,O'Neil Brown Sr,2021-12-22,2025-08-11,,51000.0,United Kingdom,oneil30@mail.org,+18948706056,253.52,,No,-49.571132,-17.121774,Great service!,"P148,P384",4,No,"{""ref"": 6483, ""promo"": ""A""}",6483,A
+953,Mikhail Chen,2024-10-29,2025-02-19,,111051.0,Brazil,mikhail84@example.com,+16936240885,143.62,Phone,Yes,66.239927,118.146913,,"P601,P114",3,Yes,"{""ref"": 1617, ""promo"": ""B""}",1617,B
+506,Anne-Marie Brown,2024-01-05,2024-06-18,,,United Kingdom,annemarie53@example.com,+448688786020,31.99,Phone,No,-29.590118,172.269169,,"P673,P510,P524",2,,"{""ref"": 8732, ""promo"": null}",8732,
+61,Charlie O'Reilly,2025-05-11,2024-12-15,,60255.0,Spain,charlie96@company.co.uk,4471324754,41.48,,No,-77.297625,51.27094,spaced out,P627,4,No,"{""ref"": 9589, ""promo"": ""A""}",9589,A
+353,Zoë Chen,2022-08-16,2024-02-04,,58054.0,Australia,zoë96@hotmail.com,+10505243838,105.56,,No,-71.014734,56.440838,Great service!,P561,4,No,"{""ref"": 4998, ""promo"": ""B""}",4998,B
+613,Alice Johnson,2023-11-22,,,80000.0,United States,alice65@example.com,0486659481,158.57,Phone,No,-33.502411,13.688174,,"P721,P204,P526",1,Yes,"{""ref"": 4135, ""promo"": ""B""}",4135,B
+166,Charlie Brown,2021-10-03,2024-04-13,,59125.0,Brazil,charlie39@company.co.uk,+12368485571,261.66,Email,Yes,33.912431,-23.462158,,"P146,P679,P162",4,No,"{""ref"": 9723, ""promo"": ""A""}",9723,A
+933,Anne-Marie Smith,2021-12-04,2024-06-07,30,84327.0,United States,annemarie53@example.com,+448854553637,57.67,,No,31.83701,-156.925904,,"P382,P388",5,Yes,"{""ref"": 8010, ""promo"": ""B""}",8010,B
+732,Sara Khan,2021-03-31,2024-09-08,19,46853.0,United States,sara77@hotmail.com,+17844988380,134.22,Phone,Yes,56.470202,158.581423,Loved it 😊,"P556,P162",3,Yes,"{""ref"": 6130, ""promo"": ""C""}",6130,C
+301,Alice Khan,2022-09-07,,72,44857.0,Spain,alice64@gmail.com,9883220125,179.37,Email,Yes,24.600543,41.016091,,"P721,P930,P802,P576",3,,"{""ref"": 4450, ""promo"": ""C""}",4450,C
+215,Charlie D'Amico,2021-02-21,2025-05-04,24,,France,charlie80@example.com,8736826911,263.81,Email,Yes,54.105606,-107.945912,spaced out,"P528,P713",3,,"{""ref"": 9775, ""promo"": null}",9775,
+408,O'Neil Smith,2023-11-19,2024-06-06,,85813.0,France,oneil94@hotmail.com,,210.14,Email,Yes,-22.58048,-119.930327,,"P106,P321,P497,P629",4,No,"{""ref"": 1680, ""promo"": null}",1680,
+541,Élodie Chen,2021-05-05,2025-03-21,,40833.0,Australia,élodie79@mail.org,0442680928,76.04,,Yes,-10.094498,-172.111202,Great service!,P449,4,Yes,"{""ref"": 6483, ""promo"": null}",6483,
+298,Zoë Johnson,,,55,55676.0,United Kingdom,,7083682144,256.94,,Yes,-22.340109,-37.98854,Loved it 😊,"P559,P752,P907,P551",1,No,"{""ref"": 7001, ""promo"": ""B""}",7001,B
+395,Diana Chen,2023-07-11,2025-02-05,,22157.0,Germany,diana54@company.co.uk,+448154185899,-24.25,Phone,Yes,73.36998,77.051752,,"P141,P814,P565",3,No,"{""ref"": 6952, ""promo"": null}",6952,
+132,Charlie Khan,2025-06-09,2024-10-03,18,81740.0,Australia,charlie30@gmail.com,0842891077,228.45,Phone,Yes,34.91072,15.3808,,"P745,P220",3,,"{""ref"": 8233, ""promo"": null}",8233,
+315,José Nguyen,2022-02-19,2024-08-27,58,60000.0,United States,josé23@example.com,0448860080,144.71,,Yes,16.262584,3.009797,,"P691,P709",1,Yes,"{""ref"": 8309, ""promo"": ""B""}",8309,B
+932,Anne-Marie Johnson,2021-07-01,,49,112329.0,United Kingdom,annemarie26@hotmail.com,6568668058,-0.95,,No,87.001338,-93.02354,spaced out,"P952,P481,P985,P154",5,,"{""ref"": 6456, ""promo"": null}",6456,
+756,Diana D'Amico,2023-03-14,2025-07-05,,84445.0,United States,diana51@hotmail.com,6367828168,-48.45,,Yes,-76.183549,-178.49252,,"P598,P702",2,Yes,"{""ref"": 3815, ""promo"": ""C""}",3815,C
+749,O'Neil Brown,2021-10-04,2025-03-21,,31474.0,France,oneil23@mail.org,3092152725,111.08,,Yes,-60.593983,-113.594742,Great service!,P274,3,Yes,"{""ref"": 8623, ""promo"": null}",8623,
+417,Zoë García,2024-11-03,2024-09-03,,71000.0,Australia,zoë13@company.co.uk,8645786555,-5.67,,Yes,7.453369,-124.507784,Great service!,P495,4,,"{""ref"": 3175, ""promo"": ""C""}",3175,C
+579,O'Neil Khan,2021-01-08,2024-06-07,,25821.0,Australia,oneil60@mail.org,5587745263,187.85,Phone,No,56.689151,100.089088,,"P418,P402,P865",1,Yes,"{""ref"": 8633, ""promo"": ""B""}",8633,B
+39,Sara Khan,2022-02-24,2025-04-20,26,,Australia,sara86@company.co.uk,4628733427,113.83,Email,Yes,70.56838,47.209905,Loved it 😊,"P762,P180,P560",2,Yes,"{""ref"": 5398, ""promo"": null}",5398,
+471,O'Neil García,2022-07-22,2025-08-11,69,-44590.0,United States,oneil81@example.com,1297557261,89.98,Phone,No,22.034455,101.275868,Loved it 😊,P501,1,No,"{""ref"": 1212, ""promo"": null}",1212,
+250,Mikhail D'Amico Jr,2023-02-28,,,101050.0,Australia,mikhail69@gmail.com,0458623945,200.79,,Yes,21.508262,-13.142144,,"P289,P215",2,No,"{""ref"": 5892, ""promo"": ""B""}",5892,B
+520,Unknown,2025-01-09,2024-10-26,,,United States,,0402669141,-46.06,Phone,Yes,42.819297,73.639594,,P950,2,,"{""ref"": 6166, ""promo"": null}",6166,
+54,O'Neil Nguyen,,2023-12-23,,40186.0,United States,oneil67@company.co.uk,+19182619906,110.82,,No,-85.436866,166.553429,,"P176,P307",1,No,"{""ref"": 8365, ""promo"": null}",8365,
+137,Anne-Marie Smith,2024-11-29,2024-04-18,25,,Australia,annemarie4@mail.org,+18242241246,124.46,Email,Yes,16.429578,-36.359027,spaced out,"P522,P431",1,No,"{""ref"": 4925, ""promo"": ""B""}",4925,B
+678,Anne-Marie Nguyen,2025-08-20,2024-07-03,17,52478.0,Brazil,annemarie56@hotmail.com,0862868564,23.24,Email,No,,46.310936,,"P657,P549,P281",4,No,"{""ref"": 4497, ""promo"": null}",4497,
+881,Sara García,2024-08-28,2024-03-21,15,67491.0,Germany,sara4@company.co.uk,0427653480,194.59,Email,No,10.659264,5.30719,spaced out,"P841,P439,P856",1,,"{""ref"": 6966, ""promo"": ""C""}",6966,C
+36,Alice D'Amico,,2024-12-24,29,-106644.0,Australia,alice73@hotmail.com,+448516122753,157.91,Email,No,27.353027,-99.263049,Great service!,"P769,P468,P809",2,No,"{""ref"": 9233, ""promo"": ""C""}",9233,C
+692,Élodie García,2023-12-30,2024-09-14,28,84000.0,France,élodie86@example.com,0475193784,161.25,Phone,Yes,31.156584,116.766161,,"P642,P761,P120",2,Yes,"{""ref"": 4233, ""promo"": ""C""}",4233,C
+379,Élodie Smith,2023-04-05,2024-04-08,39,52420.0,Spain,élodie13@mail.org,0455011375,184.0,Email,Yes,-36.497195,-72.02912,,P582,2,No,"{""ref"": 2834, ""promo"": null}",2834,
+659,Zoë Nguyen,2024-01-14,2024-04-07,62,48420.0,Germany,zoë43@gmail.com,8467901752,87.09,Email,No,-7.357676,-70.817079,,"P998,P265,P314",5,,"{""ref"": 1864, ""promo"": ""B""}",1864,B
+105,Charlie Brown,2021-04-04,,,53774.0,Germany,charlie24@gmail.com,+17465421406,166.12,Email,No,,,Loved it 😊,"P282,P760,P603,P211",1,No,"{""ref"": 5243, ""promo"": ""A""}",5243,A
+769,Élodie Nguyen,2025-06-19,2023-12-22,66,99861.0,United States,élodie56@mail.org,3094621470,174.32,,No,-85.464163,-52.260532,,"P956,P955",3,No,"{""ref"": 9899, ""promo"": ""A""}",9899,A
+53,Anne-Marie Brown Jr,2024-12-26,2025-08-06,,75847.0,Spain,annemarie54@hotmail.com,1951802380,-42.01,Email,No,,,,P477,5,No,"{""ref"": 8600, ""promo"": ""C""}",8600,C
+378,Alice D'Amico,2022-02-15,2025-09-27,56,69000.0,Germany,alice13@gmail.com,3412301604,267.05,Phone,No,-72.623795,-92.918222,,P159,1,,"{""ref"": 8319, ""promo"": ""A""}",8319,A
+730,Sara Nguyen,2021-09-05,,,61964.0,United Kingdom,sara33@hotmail.com,2094207937,-50.3,Email,Yes,-60.853859,56.916799,spaced out,"P779,P967",1,,"{""ref"": 6966, ""promo"": ""C""}",6966,C
+619,Bob D'Amico,2023-06-04,,18,32567.0,Australia,bob6@gmail.com,4131355579,72.89,Email,,-50.632236,-114.178399,Loved it 😊,"P533,P873,P981",4,No,"{""ref"": 2257, ""promo"": null}",2257,
+980,Bob O'Reilly,2022-06-18,2025-06-24,33,39870.0,Germany,bob57@example.com,+443800750682,206.15,Phone,No,-9.365102,-34.030197,,"P807,P195,P780",4,Yes,"{""ref"": 8353, ""promo"": ""A""}",8353,A
+247,Mikhail Khan,2025-03-12,2024-11-19,,77529.0,Spain,mikhail44@mail.org,9399337970,96.19,,No,57.210159,-136.72474,,"P168,P560,P498",2,Yes,"{""ref"": 1967, ""promo"": null}",1967,
+961,Élodie Brown,2021-09-14,2024-08-06,49,81904.0,Brazil,élodie50@company.co.uk,+11391938707,66.53,Email,No,-13.158949,-11.151022,,"P665,P865",3,Yes,"{""ref"": 5799, ""promo"": null}",5799,
+426,Anne-Marie Johnson,2020-12-03,2024-11-02,,69427.0,Brazil,annemarie86@hotmail.com,6509962183,117.66,,Yes,-2.986662,130.877108,,P242,3,No,"{""ref"": 1525, ""promo"": ""B""}",1525,B
+944,Anne-Marie Brown,2024-05-31,,67,18472.0,Australia,annemarie88@example.com,+447103027596,160.26,,No,-4.601715,-59.840425,Loved it 😊,"P988,P633,P406",3,,"{""ref"": 5530, ""promo"": ""C""}",5530,C
+29,李 Chen,2024-11-15,2025-09-09,39,45842.0,Australia,李94@example.com,+11658202970,127.97,Email,No,31.961585,-174.028382,,"P480,P554,P881",3,,"{""ref"": 5566, ""promo"": ""B""}",5566,B
+665,Anne-Marie Brown,2022-02-09,2024-12-12,19,42263.0,Germany,annemarie50@example.com,1611339563,96.92,Email,No,-15.628947,63.296253,,P707,4,,"{""ref"": 8389, ""promo"": ""C""}",8389,C
+245,José Nguyen,2022-08-07,2024-12-14,48,68000.0,Australia,josé8@mail.org,7015959194,145.71,,No,12.062927,85.841715,,"P659,P862,P294",4,No,"{""ref"": 8563, ""promo"": ""C""}",8563,C
+104,Diana Chen,2025-09-26,2024-07-13,,53123.0,Australia,diana61@mail.org,2860476580,-64.15,Email,No,21.285859,-47.19109,,"P770,P698,P500",5,No,"{""ref"": 9518, ""promo"": ""C""}",9518,C
+277,Bob García,2022-01-07,2024-03-26,,52272.0,Brazil,bob10@gmail.com,+13768118723,130.68,,No,50.765056,75.148091,,"P195,P448",,,"{""ref"": 9796, ""promo"": ""B""}",9796,B
+394,O'Neil Khan,2024-03-29,2025-01-21,44,107529.0,United States,oneil38@mail.org,6890472386,115.15,Email,No,88.707031,-132.663917,spaced out,"P593,P859,P374",3,,"{""ref"": 1262, ""promo"": ""A""}",1262,A
+111,Bob Smith,,2025-07-14,,74074.0,Australia,bob90@mail.org,+19508501657,67.95,Phone,Yes,-56.417936,-77.365739,Loved it 😊,"P442,P344",5,,"{""ref"": 4437, ""promo"": ""B""}",4437,B
+160,Alice Johnson,2023-11-19,2025-10-16,14,66400.0,Germany,alice5@hotmail.com,9839542961,198.62,,No,18.093035,59.413203,,"P648,P308",2,,"{""ref"": 7097, ""promo"": ""B""}",7097,B
+113,Charlie García,2023-03-17,2024-08-23,,37310.0,United States,charlie48@hotmail.com,2578284106,73.86,Email,Yes,-59.240234,60.711559,spaced out,"P585,P396,P872",5,,"{""ref"": 8243, ""promo"": ""C""}",8243,C
+582,O'Neil García,2024-09-27,,,76978.0,United Kingdom,oneil93@company.co.uk,+446560076228,95.84,Email,No,69.861274,-62.895377,Loved it 😊,"P985,P650,P268,P592",4,Yes,"{""ref"": 4530, ""promo"": ""B""}",4530,B
+972,李 D'Amico,2021-12-01,2025-01-16,44,21212.0,France,李4@hotmail.com,0470000822,172.96,Email,Yes,-85.210494,84.682267,spaced out,"P884,P150,P641,P684",4,Yes,"{""ref"": 1254, ""promo"": ""A""}",1254,A
+330,Diana D'Amico,2021-06-14,,,-97836.0,United Kingdom,diana22@gmail.com,+15818970591,170.46,,No,89.702552,155.920799,,"P682,P867,P574",1,No,"{""ref"": 9466, ""promo"": ""A""}",9466,A
+844,Diana Chen,2022-04-10,2024-08-21,,83000.0,Spain,diana57@mail.org,+10535760367,139.44,Email,No,-81.070936,-87.457431,spaced out,P950,4,No,"{""ref"": 2054, ""promo"": ""C""}",2054,C
+670,Diana Lopez,2022-06-01,,,41674.0,Spain,diana95@example.com,+440194127066,265.44,,Yes,41.669364,116.809746,,"P100,P784",2,,"{""ref"": 9996, ""promo"": ""A""}",9996,A
+168,Mikhail Khan,2024-09-07,2025-06-26,,41821.0,United Kingdom,mikhail21@hotmail.com,1637618209,-100.2,Email,Yes,75.116444,-130.745293,,"P246,P742,P714",1,,"{""ref"": 6544, ""promo"": ""A""}",6544,A
+857,Diana Smith,2021-04-17,2025-03-26,58,26680.0,Spain,diana85@mail.org,9059509428,92.04,,No,56.834169,35.032456,Great service!,"P289,P578,P393,P225",1,Yes,"{""ref"": 8545, ""promo"": ""A""}",8545,A
+155,Alice Brown,2025-11-26,2025-11-06,47,86373.0,France,alice42@gmail.com,5739769156,76.41,Phone,Yes,66.324236,-4.524769,Loved it 😊,"P990,P632",1,No,"{""ref"": 9158, ""promo"": ""A""}",9158,A
+970,Mikhail Brown,2021-11-29,2024-12-16,51,47625.0,Germany,mikhail46@example.com,9230781412,80.19,,Yes,-56.835243,-159.47914,,"P359,P829,P937",3,,"{""ref"": 8177, ""promo"": ""A""}",8177,A
+25,Anne-Marie Smith,2022-04-08,,29,59337.0,Spain,annemarie57@mail.org,6659051518,124.82,Email,No,,,,"P417,P771,P815",1,Yes,"{""ref"": 7171, ""promo"": ""C""}",7171,C
+877,Mikhail O'Reilly,2024-08-07,2024-06-17,,52044.0,United States,mikhail46@example.com,0467624285,57.51,Email,,47.98727,167.858747,,P305,2,Yes,"{""ref"": 8418, ""promo"": null}",8418,
+444,Charlie O'Reilly,2021-11-23,2024-03-28,,80178.0,Australia,charlie60@company.co.uk,6474370194,42.12,Phone,No,58.056263,109.425063,,"P530,P828,P538,P448",4,,"{""ref"": 7849, ""promo"": ""A""}",7849,A
+151,Diana Smith,2023-06-08,2025-10-23,,88983.0,France,diana29@mail.org,0171302321,33.51,Phone,Yes,-37.233409,142.680895,,"P838,P302",3,,"{""ref"": 8344, ""promo"": ""B""}",8344,B
+554,Alice Lopez,2024-03-28,2025-08-31,,25559.0,United States,alice12@hotmail.com,+15257959900,74.82,Email,,-50.480294,165.550609,,"P409,P516,P108",,No,"{""ref"": 5957, ""promo"": ""B""}",5957,B
+95,Alice O'Reilly,2024-10-15,2025-06-18,,77938.0,Spain,alice43@mail.org,,-240.19,,No,-18.622299,43.951212,Great service!,"P343,P322,P702,P775",,No,"{""ref"": 9967, ""promo"": ""C""}",9967,C
+218,O'Neil García,2021-08-26,2024-11-26,45,86238.0,United Kingdom,,8867925298,77.18,Email,Yes,-75.579328,142.133996,,"P114,P784,P166,P450",5,,"{""ref"": 2959, ""promo"": ""B""}",2959,B
+382,Sara Brown,2023-09-30,2024-03-13,16,36816.0,Brazil,sara75@company.co.uk,0455128177,139.07,,Yes,-73.105689,147.465655,spaced out,"P258,P485,P974",5,No,"{""ref"": 3634, ""promo"": ""B""}",3634,B
+24,Bob Nguyen,2025-06-24,2025-09-15,60,66438.0,Spain,bob10@hotmail.com,0497995527,114.04,Email,No,83.240513,-89.358374,,"P562,P138,P158,P477",1,,"{""ref"": 9307, ""promo"": null}",9307,
+293,Charlie Johnson,2022-03-23,2023-12-30,,54380.0,Brazil,charlie35@hotmail.com,0402205093,26.39,Email,Yes,58.956821,84.101177,,"P720,P445,P966",1,Yes,"{""ref"": 6681, ""promo"": null}",6681,
+174,Zoë Brown,2021-12-08,2024-09-06,,62403.0,France,zoë48@gmail.com,0903802146,83.02,,,-48.598409,-136.595921,,"P757,P647,P937,P576",4,No,"{""ref"": 4268, ""promo"": null}",4268,
+101,O'Neil O'Reilly,2022-07-26,2024-02-11,,34118.0,Germany,oneil73@example.com,1909862405,7570.81,,No,0.615109,68.542138,Great service!,"P542,P819",4,No,"{""ref"": 8130, ""promo"": ""B""}",8130,B
+26,Mikhail Lopez,2023-01-26,2024-07-23,,55190.0,France,mikhail22@company.co.uk,3794738347,144.12,,No,-63.918923,-3.797006,,"P265,P936,P304,P920",5,Yes,"{""ref"": 2680, ""promo"": ""A""}",2680,A
+994,Diana Johnson,,2024-09-01,45,33000.0,Brazil,diana74@gmail.com,9208653749,257.52,Phone,No,17.287847,-141.317801,,"P850,P834,P440,P362",4,,"{""ref"": 2736, ""promo"": ""B""}",2736,B
+664,Unknown,2023-04-15,2024-01-01,43,88976.0,United States,header@example.com,,93.1,Phone,Yes,56.640781,40.259167,spaced out,"P431,P963,P281,P599",2,No,"{""ref"": 7547, ""promo"": null}",7547,
+490,Anne-Marie Nguyen,2021-10-18,,50,109411.0,Germany,annemarie85@mail.org,8018323530,-5.14,Email,,3.005709,93.159451,,"P519,P754,P607,P614",3,Yes,"{""ref"": 4584, ""promo"": null}",4584,
+871,李 Smith,2021-04-12,2025-01-24,,69016.0,Australia,李47@gmail.com,8516765599,50.92,,No,85.04305,6.483755,Great service!,"P241,P302",5,Yes,"{""ref"": 2706, ""promo"": ""C""}",2706,C
+355,Élodie Nguyen,2023-04-21,2025-08-11,47,24043.0,Spain,élodie20@company.co.uk,0462959125,193.54,Email,No,13.966806,48.44967,,"P743,P751,P109,P882",5,Yes,"{""ref"": 8291, ""promo"": ""C""}",8291,C
+660,Diana Lopez,2025-12-01,2025-07-24,,64000.0,United Kingdom,diana78@company.co.uk,,155.94,,No,,,,"P293,P559,P247,P633",5,No,"{""ref"": 4580, ""promo"": ""A""}",4580,A
+74,Anne-Marie O'Reilly,2022-07-30,2024-12-15,,70323.0,Germany,annemarie71@company.co.uk,1397552314,74.9,Email,No,21.279251,-143.595837,spaced out,"P538,P272,P104",4,Yes,"{""ref"": 6889, ""promo"": ""B""}",6889,B
+560,Diana García,2022-05-18,2024-10-08,,125519.0,Australia,diana61@example.com,7368385095,31.04,Phone,Yes,67.907387,23.116762,,"P799,P469,P133,P656",3,Yes,"{""ref"": 4941, ""promo"": ""C""}",4941,C
+985,李 Nguyen,2024-06-23,2024-08-23,,37554.0,Brazil,李94@mail.org,+15091633923,80.98,Phone,Yes,28.047738,13.419243,,"P601,P864,P904",5,No,"{""ref"": 5801, ""promo"": ""A""}",5801,A
+119,李 Chen,2022-08-29,2024-08-02,,96039.0,United States,李64@gmail.com,4991187734,-77.73,Email,Yes,-27.203712,154.630492,,"P560,P422,P973,P485",3,,"{""ref"": 3689, ""promo"": null}",3689,
+115,李 García,2021-12-09,2024-05-14,30,74000.0,United States,李39@company.co.uk,7301471959,58.94,Phone,No,1.369868,-92.732496,Great service!,"P266,P695,P159",3,No,"{""ref"": 1866, ""promo"": ""C""}",1866,C
+521,Mikhail Khan,2023-03-13,,,36762.0,United States,mikhail72@gmail.com,+13251790447,0.28,Email,Yes,-53.040071,-6.105709,,"P639,P317,P170,P122",4,Yes,"{""ref"": 6156, ""promo"": null}",6156,
+6,Charlie Brown,2023-11-07,2024-02-02,,46390.0,France,charlie34@mail.org,+16400524278,128.87,Email,Yes,19.358073,-118.611315,spaced out,"P540,P230",1,Yes,"{""ref"": 4441, ""promo"": ""B""}",4441,B
+476,Diana Nguyen,2024-07-08,2024-03-19,,55249.0,Australia,diana66@hotmail.com,8893343751,91.4,Email,Yes,55.253788,-14.520647,spaced out,"P279,P391,P355",2,,"{""ref"": 6402, ""promo"": ""C""}",6402,C
+672,Alice O'Reilly,2025-02-26,2025-02-27,88,55353.0,Brazil,alice2@gmail.com,0400738854,144.8,,Yes,61.958219,-5.752594,,"P939,P687",1,No,"{""ref"": 2758, ""promo"": ""C""}",2758,C
+602,Bob O'Reilly,2023-09-09,2024-12-03,74,66329.0,United Kingdom,bob61@gmail.com,+15687069057,185.63,Phone,Yes,85.208871,-12.596574,Loved it 😊,"P346,P473",2,Yes,"{""ref"": 7071, ""promo"": ""C""}",7071,C
+70,Sara García,2025-03-06,2025-01-06,40,102156.0,United States,sara19@gmail.com,4420438057,109.59,,No,81.109286,26.43764,,P490,3,,"{""ref"": 1881, ""promo"": ""A""}",1881,A
+15,Mikhail Chen,2022-08-22,2024-12-26,79,93906.0,United States,mikhail42@gmail.com,+18760385977,114.24,,No,-68.473036,76.768123,Loved it 😊,"P418,P664",2,Yes,"{""ref"": 8560, ""promo"": ""A""}",8560,A
+633,Anne-Marie Chen,2024-12-02,,,68961.0,United States,annemarie20@hotmail.com,0457895915,61.52,,Yes,23.68136,31.930763,Great service!,"P602,P930,P650",,Yes,"{""ref"": 4312, ""promo"": ""C""}",4312,C
+370,Bob Smith,2021-01-15,2025-08-11,,67082.0,Germany,bob17@hotmail.com,5239412094,99.29,Email,Yes,-49.10768,121.334805,Loved it 😊,"P530,P756",2,No,"{""ref"": 7700, ""promo"": ""A""}",7700,A
+79,Mikhail Johnson,2021-12-31,2024-03-14,,39319.0,Spain,mikhail52@mail.org,+12770384309,161.55,,No,83.191059,-45.046591,,P382,5,No,"{""ref"": 9482, ""promo"": ""A""}",9482,A
+480,Sara Johnson,2021-02-25,2024-03-17,80,70647.0,United Kingdom,sara54@hotmail.com,4439468963,121.53,Phone,No,46.315837,-121.798283,,P588,,Yes,"{""ref"": 8315, ""promo"": ""C""}",8315,C
+907,José Johnson Jr,2022-10-19,2025-04-20,16,55984.0,Brazil,josé26@hotmail.com,1143107539,81.27,Email,No,79.186387,-56.510383,,"P838,P398,P237,P706",3,,"{""ref"": 7249, ""promo"": ""A""}",7249,A
+55,Bob Lopez,2023-05-22,2025-01-25,,81643.0,United States,bob58@mail.org,1003236519,23.98,Phone,,-61.841332,-89.912557,,P967,5,Yes,"{""ref"": 3752, ""promo"": null}",3752,
+468,Alice Smith,2025-06-20,2025-11-23,19,19000.0,Australia,alice15@mail.org,5456972965,53.72,,No,-78.174925,-97.835269,,P804,2,No,"{""ref"": 4940, ""promo"": ""C""}",4940,C
+267,李 O'Reilly,2024-01-19,2024-10-23,,100977.0,United States,李64@gmail.com,0072024559,254.22,Phone,Yes,34.638507,176.852158,Loved it 😊,"P500,P943",5,,"{""ref"": 2174, ""promo"": ""C""}",2174,C
+870,Unknown,2024-10-03,2025-01-27,,8054.0,United States,,2501699329,94.38,,No,75.696459,-175.67891,,"P104,P659,P508,P277",3,Yes,"{""ref"": 4682, ""promo"": ""B""}",4682,B
+954,Charlie O'Reilly,2022-07-21,2024-06-04,28,43000.0,United Kingdom,charlie36@company.co.uk,+13290102915,135.83,Phone,No,-69.768535,-162.248765,,P946,2,No,"{""ref"": 7073, ""promo"": ""B""}",7073,B
+515,Charlie Smith,2023-06-24,2024-01-27,24,26183.0,Spain,charlie5@gmail.com,6103927888,-1.79,,,41.885829,-34.370141,Loved it 😊,P517,3,Yes,"{""ref"": 9641, ""promo"": ""C""}",9641,C
+538,Bob Chen,2024-03-09,2024-10-27,,77083.0,Germany,bob20@mail.org,6446853045,103.25,Email,Yes,15.200804,13.7995,spaced out,"P106,P611,P610,P598",2,No,"{""ref"": 3242, ""promo"": null}",3242,
+986,Sara Nguyen,2023-07-11,2024-01-31,,89503.0,France,sara13@company.co.uk,3591335315,211.54,,Yes,23.172123,-84.203507,spaced out,P889,1,,"{""ref"": 5156, ""promo"": ""A""}",5156,A
+504,Bob Johnson,2022-09-10,2024-12-08,,73362.0,United Kingdom,bob78@mail.org,6066992613,191.01,,No,38.578794,-13.782188,,"P579,P141,P875",4,No,"{""ref"": 7164, ""promo"": ""B""}",7164,B
+621,李 O'Reilly Jr,2021-04-13,2024-01-12,82,65000.0,United States,李82@gmail.com,2055553544,217.44,,No,-23.869669,-148.673801,,"P918,P208",,,"{""ref"": 1149, ""promo"": ""C""}",1149,C
+167,Anne-Marie D'Amico,2022-07-08,2025-11-23,49,45938.0,France,annemarie36@hotmail.com,3810595518,170.59,Email,,-41.013875,32.48304,spaced out,"P848,P386",5,Yes,"{""ref"": 7258, ""promo"": ""C""}",7258,C
+707,Unknown,2023-03-29,,46,41671.0,Brazil,,0419817473,138.32,,Yes,35.609901,144.09508,,"P770,P993,P470",5,,"{""ref"": 5147, ""promo"": ""C""}",5147,C
+332,Sara O'Reilly,2021-11-25,2025-03-28,,50694.0,Germany,sara92@mail.org,6919832102,207.1,Phone,No,12.937009,31.59697,Great service!,"P696,P867",1,Yes,"{""ref"": 5062, ""promo"": ""C""}",5062,C
+738,Mikhail García,2022-08-01,2024-04-23,83,,France,mikhail44@mail.org,0424887807,9.12,,Yes,-75.489227,158.244692,,"P563,P643",2,Yes,"{""ref"": 2827, ""promo"": ""A""}",2827,A
+248,Mikhail Smith,2023-03-20,2024-03-23,31,55673.0,Germany,mikhail39@example.com,6157276829,121.25,Phone,No,-31.574551,-48.073847,,"P430,P117",3,No,"{""ref"": 6165, ""promo"": null}",6165,
+374,Diana Brown,2023-08-14,2025-02-15,,85026.0,United States,diana70@gmail.com,8794026208,42.04,Email,No,-7.135511,131.242899,spaced out,"P521,P419",4,Yes,"{""ref"": 1137, ""promo"": ""C""}",1137,C
+647,Anne-Marie Lopez,2021-01-18,2025-05-21,12,66751.0,France,annemarie21@gmail.com,2002391523,-32.98,Phone,,,,Great service!,"P181,P271",5,No,"{""ref"": 8928, ""promo"": ""B""}",8928,B
+473,Zoë O'Reilly,2025-07-19,2024-07-15,,,Spain,zoë30@mail.org,8453156309,55.13,,No,75.147452,-75.418378,,"P471,P907,P693",1,,"{""ref"": 3880, ""promo"": ""A""}",3880,A
+500,Zoë Smith,2023-03-19,2024-03-24,36,45062.0,France,zoë65@company.co.uk,2645649674,233.79,Phone,No,16.31481,57.965132,,"P915,P916,P682",4,,"{""ref"": 1253, ""promo"": ""B""}",1253,B
+653,José Lopez,2024-12-16,2023-12-16,,61937.0,United Kingdom,josé37@mail.org,0483565239,140.62,Email,Yes,-36.65563,157.793662,spaced out,"P950,P340",2,Yes,"{""ref"": 2709, ""promo"": null}",2709,
+847,Diana Lopez,2025-02-05,2023-12-27,,81240.0,United Kingdom,diana23@example.com,8046886989,175.43,Email,,-28.467172,-23.870041,,"P549,P924,P576",2,No,"{""ref"": 9798, ""promo"": ""A""}",9798,A
+564,Zoë Khan Sr,2022-03-10,2025-05-08,33,81210.0,Germany,zoë88@company.co.uk,9070378088,-59.75,Phone,Yes,84.251846,-156.036698,Great service!,"P379,P616",4,No,"{""ref"": 5988, ""promo"": null}",5988,
+823,Bob Lopez,2023-10-10,2025-05-23,37,51832.0,Australia,bob9@hotmail.com,7402845958,36.59,Phone,,-60.428368,101.938115,,"P135,P607",5,,"{""ref"": 4961, ""promo"": ""C""}",4961,C
+308,Sara Johnson,2024-06-27,2024-03-30,48,43912.0,Brazil,sara14@company.co.uk,+444077943325,194.23,Email,No,86.394659,36.677372,,"P926,P115,P168,P828",2,Yes,"{""ref"": 4511, ""promo"": null}",4511,
+811,Alice D'Amico,2023-06-29,2025-04-06,88,2096.0,France,alice82@company.co.uk,0451660323,188.64,Email,No,2.317454,-64.492365,Great service!,"P915,P761,P930,P178",5,,"{""ref"": 4645, ""promo"": ""B""}",4645,B
+617,Diana Smith,2023-12-15,2023-12-13,,52504.0,Australia,diana33@gmail.com,2342678703,272.33,Phone,Yes,-1.867597,52.108289,,P911,5,No,"{""ref"": 6788, ""promo"": ""C""}",6788,C
+567,Alice Nguyen,2024-10-24,2024-05-31,,55386.0,Brazil,alice83@example.com,+449680645544,71.62,Phone,No,40.092795,56.422614,,"P396,P130,P430,P311",5,No,"{""ref"": 9558, ""promo"": ""C""}",9558,C
+502,José García,2022-01-19,,,76261.0,Brazil,josé2@hotmail.com,+17717030568,-0.25,Email,Yes,77.192699,-36.619216,,"P359,P653,P928,P337",2,No,"{""ref"": 8343, ""promo"": null}",8343,
+235,Unknown,2023-10-07,2025-06-09,,65969.0,United States,,+19081441529,99.28,,No,-41.44507,-159.448732,,"P219,P784,P667,P167",4,No,"{""ref"": 7623, ""promo"": ""A""}",7623,A
+736,Anne-Marie Smith,2022-09-20,,,87647.0,Spain,annemarie57@example.com,0499246625,74.88,,No,7.250201,-151.459098,,P619,4,Yes,"{""ref"": 3898, ""promo"": ""C""}",3898,C
+431,Zoë Johnson,2023-11-19,2025-03-28,52,-13509.0,United States,zoë75@mail.org,+19536773498,172.47,,Yes,-86.559103,-8.336351,,"P804,P281,P492",5,Yes,"{""ref"": 5382, ""promo"": null}",5382,
+644,Mikhail Nguyen,2024-02-27,2024-02-19,32,36277.0,France,mikhail63@company.co.uk,+444302970813,259.79,Email,No,-17.566873,138.45128,spaced out,"P418,P787",3,Yes,"{""ref"": 2424, ""promo"": ""C""}",2424,C
+192,O'Neil Nguyen Jr,2024-01-25,2023-12-13,,74598.0,Spain,oneil75@company.co.uk,+15643502385,91.26,Phone,No,53.536684,57.04266,Great service!,"P172,P526,P712",4,No,"{""ref"": 5432, ""promo"": ""A""}",5432,A
+152,O'Neil Johnson,2023-10-21,2025-06-26,,68153.0,Brazil,oneil72@mail.org,2300857666,19.91,Phone,Yes,-14.143581,141.361816,,"P679,P266,P298,P881",3,,"{""ref"": 9005, ""promo"": ""C""}",9005,C
+436,Bob Khan,2025-02-10,2024-12-30,42,89722.0,France,bob70@company.co.uk,1713219402,176.66,Phone,Yes,62.265859,40.897481,,"P971,P747,P406,P424",5,No,"{""ref"": 8145, ""promo"": null}",8145,
+257,Charlie Johnson,2022-09-21,2025-03-08,,125278.5,United States,charlie2@gmail.com,2537337773,41.4,Phone,Yes,-57.393117,65.202427,,P589,2,,"{""ref"": 7774, ""promo"": ""C""}",7774,C
+787,Mikhail Chen,2025-02-14,2025-11-15,,52896.0,Germany,mikhail15@example.com,8431556769,215.58,Email,Yes,13.510903,-105.545558,,"P271,P370",,,"{""ref"": 1660, ""promo"": ""C""}",1660,C
+683,José Smith,2022-02-27,,,71075.0,United States,josé37@example.com,1717400345,196.12,,No,-41.13144,145.527585,,"P590,P400",1,No,"{""ref"": 3213, ""promo"": ""B""}",3213,B
+796,李 Smith,2023-10-17,2024-01-27,,69333.0,United Kingdom,李50@mail.org,4606834260,144.99,Email,No,-65.285994,162.859231,,"P486,P843,P151,P659",1,,"{""ref"": 8639, ""promo"": ""C""}",8639,C
+542,李 Lopez,2025-07-03,2024-04-20,,60634.0,Australia,李35@gmail.com,0419848087,-3357.39,,No,-79.888306,-3.205537,,"P274,P140,P591",4,Yes,"{""ref"": 1953, ""promo"": ""C""}",1953,C
+570,Alice García,2021-11-19,2024-10-05,,77612.0,United States,alice79@gmail.com,5810457346,183.12,Phone,No,54.540373,6.482904,Great service!,"P233,P613,P686",4,Yes,"{""ref"": 2439, ""promo"": ""B""}",2439,B
+583,Alice García,2022-08-20,2024-10-18,,67903.0,France,alice72@gmail.com,+445124210637,-157.54,Phone,Yes,-77.893935,-145.829543,,P805,3,,"{""ref"": 7099, ""promo"": ""C""}",7099,C
+384,O'Neil D'Amico,2025-07-17,2024-10-18,55,43648.0,Germany,oneil51@mail.org,3405089273,-26.45,,Yes,49.298338,36.692435,Great service!,"P296,P798,P771",5,,"{""ref"": 8591, ""promo"": null}",8591,
+146,José D'Amico,2021-09-03,2024-10-21,41,-6274.0,United Kingdom,josé72@gmail.com,,207.32,Email,No,-17.862649,21.470519,,"P309,P500,P165,P647",4,,"{""ref"": 5991, ""promo"": ""A""}",5991,A
+822,Mikhail Johnson,2021-02-14,2025-06-03,35,8110.0,Germany,mikhail89@company.co.uk,6048909859,113.11,Email,No,-70.775873,163.225037,Loved it 😊,"P894,P591,P499",5,No,"{""ref"": 2335, ""promo"": null}",2335,
+906,Mikhail Brown,2025-02-01,2024-05-21,,52565.0,United States,mikhail11@example.com,3153942811,100.29,Email,No,-36.385308,100.817311,,"P714,P559",4,,"{""ref"": 3246, ""promo"": ""A""}",3246,A
+534,O'Neil Brown,2021-02-20,2024-05-20,,40405.0,Germany,oneil68@mail.org,+15221336896,64.76,Phone,Yes,-41.254861,-90.878483,Loved it 😊,P803,1,,"{""ref"": 2914, ""promo"": ""B""}",2914,B
+216,李 Chen,2023-05-27,2024-12-25,49,94983.0,France,李53@gmail.com,+441509688327,193.97,Phone,No,-84.314494,157.036409,,P311,4,No,"{""ref"": 3897, ""promo"": null}",3897,
+779,Diana Lopez,2025-07-07,2025-04-08,41,27662.0,United States,diana68@company.co.uk,3112659746,64.34,,Yes,-17.943689,112.271805,Great service!,"P281,P820,P350",5,,"{""ref"": 2505, ""promo"": ""A""}",2505,A
+921,Bob Chen,2021-10-25,2023-12-30,,70492.0,United States,bob62@gmail.com,6862378577,142.13,Phone,,20.041498,-46.449463,,"P488,P838,P860,P589",4,,"{""ref"": 1185, ""promo"": ""A""}",1185,A
+918,Mikhail Chen,2023-04-25,2024-08-20,48,106416.0,Brazil,mikhail93@hotmail.com,+446868998420,81.46,Phone,Yes,41.968868,178.351745,,"P196,P198,P379",4,Yes,"{""ref"": 2559, ""promo"": ""B""}",2559,B
+197,Élodie Khan Jr,,2025-01-16,,114081.0,Germany,élodie73@mail.org,0418097887,95.38,,No,46.985022,14.855968,spaced out,"P566,P422",4,Yes,"{""ref"": 2305, ""promo"": ""C""}",2305,C
+863,Zoë O'Reilly,2022-05-30,,62,69077.0,Australia,zoë20@company.co.uk,3742822022,144.89,,Yes,11.594986,36.209951,,"P260,P831,P163",3,,"{""ref"": 8558, ""promo"": null}",8558,
+496,Diana Nguyen,2022-05-06,2024-04-04,38,43107.0,Australia,diana67@hotmail.com,+440170396101,122.73,Phone,No,85.154069,-98.594881,,"P686,P909,P761,P376",5,No,"{""ref"": 9667, ""promo"": ""C""}",9667,C
+592,Zoë Johnson,2021-06-19,2025-11-06,,33000.0,United Kingdom,zoë11@mail.org,+448204810930,238.53,Phone,Yes,79.504558,-119.751468,,"P309,P700,P930,P638",3,,"{""ref"": 6364, ""promo"": ""B""}",6364,B
+18,José Khan,2022-01-19,2025-08-15,,54508.0,France,josé37@hotmail.com,0442104709,148.57,,Yes,-16.131074,91.99841,spaced out,"P950,P268,P363",3,,"{""ref"": 6549, ""promo"": ""A""}",6549,A
+794,O'Neil Chen,2023-11-22,2024-10-05,33,71119.0,United Kingdom,oneil35@example.com,6702178295,53.95,,No,80.104332,65.714572,Loved it 😊,"P838,P520,P313,P882",5,,"{""ref"": 1507, ""promo"": ""C""}",1507,C
+28,Zoë Nguyen,2025-11-29,2024-06-14,,112006.5,Spain,zoë31@gmail.com,+15852772217,295.24,Email,Yes,-73.747841,120.708898,,"P137,P871,P762",3,Yes,"{""ref"": 3039, ""promo"": ""C""}",3039,C
+278,Sara García,2022-01-07,2024-10-07,89,40350.0,France,sara86@example.com,+12333247073,13.5,,,-74.224306,157.304816,,"P257,P804,P164,P953",,Yes,"{""ref"": 9733, ""promo"": ""B""}",9733,B
+632,Mikhail Lopez,2022-10-05,2024-11-29,,49595.0,Brazil,mikhail84@mail.org,+447012493164,29.59,Email,No,54.26024,-38.846312,,P376,5,No,"{""ref"": 7373, ""promo"": ""C""}",7373,C
+396,李 Smith,2021-12-18,2025-11-05,16,20470.0,Germany,李74@example.com,+448865385906,191.6,Email,Yes,58.282269,163.821784,,"P124,P859,P964,P422",3,,"{""ref"": 3261, ""promo"": ""B""}",3261,B
+229,Charlie O'Reilly,2021-05-25,2025-03-23,39,89318.0,United States,charlie67@example.com,7418972154,163.49,,Yes,-9.845054,5.334247,,"P330,P635,P205",3,No,"{""ref"": 9102, ""promo"": null}",9102,
+321,Zoë Smith,2024-10-30,2024-04-30,,76207.0,France,zoë79@gmail.com,5719760932,110.32,,No,-31.152309,-126.400302,,"P115,P409,P180,P666",5,Yes,"{""ref"": 3280, ""promo"": ""A""}",3280,A
+148,Charlie D'Amico,2021-10-23,2024-10-26,51,83391.0,United States,charlie10@gmail.com,4380701765,-221.72,Phone,Yes,-85.122721,-100.090022,,"P572,P169,P184,P661",4,Yes,"{""ref"": 3643, ""promo"": ""B""}",3643,B
+739,O'Neil Johnson,2022-09-19,2024-10-19,40,97227.0,Germany,oneil2@mail.org,9105639670,301.72,,No,59.157523,102.049042,spaced out,"P966,P967,P579,P156",1,,"{""ref"": 2401, ""promo"": ""C""}",2401,C
+971,Bob Brown,2023-08-05,,,67414.0,Australia,,0403585872,221.41,Email,Yes,-31.187,-54.138816,,"P498,P413",5,No,"{""ref"": 3660, ""promo"": ""A""}",3660,A
+495,O'Neil Johnson,2025-04-22,2025-02-11,13,67991.0,United Kingdom,oneil94@company.co.uk,5739523285,79.67,,No,-66.983976,95.59683,,"P470,P613,P200,P769",5,Yes,"{""ref"": 2926, ""promo"": ""B""}",2926,B
+599,Bob Nguyen,2024-03-26,2025-10-11,33,56229.0,Brazil,bob7@example.com,+447644943632,114.08,,No,-74.778232,38.464904,,"P143,P162",4,No,"{""ref"": 5096, ""promo"": null}",5096,
+450,Mikhail Nguyen,2023-12-12,,67,48094.0,France,mikhail60@gmail.com,3716115866,189.95,,Yes,52.007845,141.073972,Loved it 😊,"P263,P523",3,Yes,"{""ref"": 6453, ""promo"": ""B""}",6453,B
+968,Anne-Marie Chen,2021-07-16,2024-08-04,34,73797.0,France,annemarie52@gmail.com,+16264658899,174.42,,No,,,,"P803,P143",2,,"{""ref"": 1725, ""promo"": ""A""}",1725,A
+107,Anne-Marie García,2021-05-15,2025-10-20,,24000.0,Spain,annemarie84@gmail.com,2020417929,68.27,Phone,No,-68.442816,140.589821,,"P930,P955,P855",5,,"{""ref"": 3250, ""promo"": ""C""}",3250,C
+351,Élodie Johnson Sr,2024-09-11,2024-10-17,41,100616.0,France,élodie66@gmail.com,1380049832,145.85,Email,No,68.324734,133.408233,,P828,4,,"{""ref"": 9183, ""promo"": null}",9183,
+524,Diana Nguyen,2022-03-14,2025-06-20,,27510.0,France,diana50@company.co.uk,+19773173946,186.38,Email,No,-87.280077,167.405533,spaced out,"P978,P437,P777,P349",4,,"{""ref"": 8425, ""promo"": ""A""}",8425,A
+651,O'Neil Nguyen,2024-11-14,2025-11-21,40,62334.0,United States,oneil6@company.co.uk,4711706485,29.58,,No,-68.632363,173.004562,,"P904,P912",5,Yes,"{""ref"": 6044, ""promo"": ""C""}",6044,C
+390,José Johnson,2025-02-20,2024-06-21,33,24842.0,Brazil,josé33@example.com,0487706769,113.35,,No,19.940413,-78.954042,Great service!,"P448,P578",3,Yes,"{""ref"": 9515, ""promo"": ""C""}",9515,C
+449,Mikhail Johnson,2021-02-22,2024-03-29,,38321.0,Australia,mikhail84@gmail.com,+17580803889,67.35,Phone,Yes,-25.157895,-82.658417,,"P165,P456",2,Yes,"{""ref"": 4128, ""promo"": ""A""}",4128,A
+94,Bob O'Reilly,2021-01-22,2024-10-14,60,86460.0,Brazil,bob6@hotmail.com,0468034764,-20.7,Email,Yes,-19.396072,-22.509028,,"P192,P839,P612,P215",5,No,"{""ref"": 7440, ""promo"": null}",7440,
+260,Alice D'Amico,2025-04-25,2025-10-08,,-63130.0,Australia,alice93@example.com,0494853208,85.65,,No,81.252602,36.580255,Great service!,"P193,P684",4,Yes,"{""ref"": 2567, ""promo"": ""B""}",2567,B
+555,Anne-Marie Brown,2022-07-21,2024-05-22,,112211.0,United Kingdom,annemarie38@mail.org,0490888196,-6.88,Phone,,7.362901,70.714731,Great service!,"P171,P786",2,Yes,"{""ref"": 8246, ""promo"": ""B""}",8246,B
+909,José Nguyen,2025-09-29,2025-07-24,46,51428.0,Spain,josé17@example.com,2563773125,142.27,Email,No,-39.271499,-113.651497,,P164,2,Yes,"{""ref"": 4213, ""promo"": null}",4213,
+171,Charlie García,2022-10-30,2023-12-21,70,18475.0,United States,charlie10@gmail.com,7284765704,154.37,Email,Yes,-57.496438,24.460283,,"P796,P996,P565,P667",3,,"{""ref"": 4724, ""promo"": null}",4724,
+255,Alice Chen,2021-12-29,,28,52983.0,United Kingdom,alice92@gmail.com,+440548739610,-15.44,,No,-38.722878,-69.375613,,"P813,P678,P497",3,,"{""ref"": 2927, ""promo"": null}",2927,
+603,Sara Khan,2021-01-14,2025-02-02,,55088.0,Spain,sara4@hotmail.com,1548805109,103.53,Phone,Yes,-77.21372,-104.114483,Loved it 😊,P423,2,No,"{""ref"": 1867, ""promo"": ""A""}",1867,A
+253,Sara Smith,2023-11-11,2024-05-17,60,74097.0,Australia,sara56@gmail.com,7782058295,167.58,Email,No,81.994265,-173.43627,,P943,1,,"{""ref"": 2700, ""promo"": ""A""}",2700,A
+307,Sara D'Amico,2024-10-10,2025-05-11,72,53729.0,United States,sara61@gmail.com,6661459011,226.26,Email,Yes,10.908768,25.902766,,"P656,P886",3,,"{""ref"": 1049, ""promo"": ""C""}",1049,C
+548,José Khan,2024-02-24,2025-01-30,44,54255.0,Germany,josé14@hotmail.com,+448287806615,51.89,,Yes,9.606814,1.12769,,"P825,P953,P403",5,,"{""ref"": 9556, ""promo"": ""B""}",9556,B
+814,Charlie O'Reilly,2023-09-03,2025-09-25,34,68000.0,France,charlie1@gmail.com,8076648784,133.44,,Yes,-12.503552,-137.109358,Loved it 😊,"P458,P721",2,Yes,"{""ref"": 6936, ""promo"": ""B""}",6936,B
+974,Anne-Marie García,2021-03-28,2025-03-08,57,81251.0,Brazil,annemarie29@company.co.uk,2334501541,153.41,,No,83.291865,46.204962,Great service!,P119,1,,"{""ref"": 7245, ""promo"": ""B""}",7245,B
+429,O'Neil Chen,2023-01-15,,39,67138.0,Brazil,oneil22@gmail.com,0471096856,161.69,Email,Yes,13.235211,164.176972,Loved it 😊,"P928,P838",2,Yes,"{""ref"": 7623, ""promo"": ""A""}",7623,A
+187,李 Brown,2024-07-06,2024-05-07,63,104896.0,Australia,李13@example.com,+445923426834,70.98,Email,Yes,69.974654,164.034539,,P241,3,No,"{""ref"": 6803, ""promo"": null}",6803,
+270,李 Khan,2023-04-06,2025-04-10,,65844.0,United Kingdom,李58@hotmail.com,8860849079,-4.47,Phone,Yes,68.414236,54.315853,spaced out,"P658,P771",,No,"{""ref"": 1338, ""promo"": ""A""}",1338,A
+631,Anne-Marie Lopez,2023-01-11,2025-11-27,21,49394.0,Brazil,annemarie55@example.com,2043845046,74.41,Email,No,19.49751,-78.82209,,P535,4,No,"{""ref"": 5201, ""promo"": ""A""}",5201,A
+163,李 O'Reilly,2022-02-11,2024-07-26,,26207.0,Germany,李46@gmail.com,+15265016731,41.93,Email,Yes,11.952835,-8.621855,,"P581,P504",5,Yes,"{""ref"": 2780, ""promo"": null}",2780,
+414,李 O'Reilly,2023-04-20,2023-12-17,,57790.0,Australia,李65@example.com,+17402740675,90.4,Email,Yes,-61.195511,-171.593245,Great service!,P350,3,,"{""ref"": 7611, ""promo"": ""C""}",7611,C
+792,Mikhail Nguyen,2022-05-14,2025-06-27,28,35251.0,United Kingdom,mikhail23@gmail.com,+441156230678,117.2,Phone,Yes,-45.262832,-65.900656,,"P674,P100",2,Yes,"{""ref"": 4302, ""promo"": null}",4302,
+807,Alice Nguyen,2024-11-29,2024-02-26,46,60000.0,United States,alice74@hotmail.com,0831300161,5.13,Email,Yes,-28.063509,7.395781,,"P171,P926,P856",2,Yes,"{""ref"": 7189, ""promo"": ""A""}",7189,A
+99,Mikhail García Jr,2022-05-04,2024-09-07,,83878.0,United States,mikhail44@mail.org,0160166299,41.14,,No,-55.387977,-165.287298,,"P681,P234,P195,P932",,,"{""ref"": 8625, ""promo"": null}",8625,
+7,José Lopez,2022-06-10,2025-06-04,,52000.0,Germany,josé61@hotmail.com,3036541458,71.86,Phone,Yes,-68.033118,-1.736312,,P211,4,,"{""ref"": 9379, ""promo"": ""A""}",9379,A
+819,Anne-Marie García,2022-08-19,2024-05-16,25,92587.0,United States,annemarie64@example.com,7529255568,173.18,Email,Yes,-29.28049,117.90853,,"P899,P316",3,,"{""ref"": 5676, ""promo"": null}",5676,
+687,Charlie Khan,2023-03-04,2024-02-07,,50629.0,United Kingdom,charlie30@gmail.com,+443185596707,36.92,Phone,Yes,5.389306,-121.907751,Great service!,P160,3,No,"{""ref"": 1739, ""promo"": ""B""}",1739,B
+872,Mikhail Smith,2022-02-09,2024-09-18,,25828.0,France,mikhail25@mail.org,0403473175,167.41,Phone,Yes,-2.970345,-25.506183,Loved it 😊,"P272,P585",3,Yes,"{""ref"": 4564, ""promo"": ""C""}",4564,C
+612,O'Neil Brown,2025-09-08,2024-12-24,66,,Brazil,oneil77@gmail.com,8179157829,69.16,Email,Yes,,,,P766,3,,"{""ref"": 2849, ""promo"": ""C""}",2849,C
+230,Mikhail Johnson,2021-11-11,2025-03-20,34,88719.0,France,mikhail67@company.co.uk,+19191135996,-19.18,,No,-60.565703,-39.210647,Great service!,"P932,P924,P743,P862",,Yes,"{""ref"": 6389, ""promo"": ""A""}",6389,A
+265,José Smith,2022-06-26,2024-04-12,,56754.0,Australia,josé57@example.com,0464630040,123.5,Email,Yes,19.276926,16.811069,,"P100,P167",1,No,"{""ref"": 8672, ""promo"": ""B""}",8672,B
+369,Unknown,2022-11-10,2025-10-28,,68108.0,Australia,,+10173259007,25.68,,Yes,33.538895,-154.929187,,"P653,P932",1,,"{""ref"": 7387, ""promo"": null}",7387,
+713,Élodie Khan,2025-11-04,,59,93000.0,France,élodie91@example.com,+14584089227,213.62,Email,No,82.373696,23.668182,Loved it 😊,"P547,P764,P456",5,Yes,"{""ref"": 4690, ""promo"": null}",4690,
+882,Élodie Lopez,2025-02-16,2023-12-26,,57391.0,Australia,élodie96@mail.org,+13204103728,151.46,,Yes,18.578351,-151.302574,,"P465,P217,P259",4,,"{""ref"": 7985, ""promo"": ""B""}",7985,B
+865,Charlie Johnson,2021-04-07,2024-04-21,26,64789.0,United States,charlie6@company.co.uk,9958936742,160.5,,,-55.435794,60.006835,,"P614,P881",2,Yes,"{""ref"": 6735, ""promo"": ""B""}",6735,B
+917,Diana Nguyen,2022-02-09,2024-01-02,,13000.0,France,diana36@gmail.com,,123.64,,No,-87.444606,-87.25248,,"P620,P909,P620,P610",5,,"{""ref"": 5989, ""promo"": ""C""}",5989,C
+404,Anne-Marie D'Amico,2025-01-23,2025-11-26,,91642.0,United States,annemarie64@hotmail.com,0361920259,50.71,,No,27.412497,124.417571,Great service!,"P405,P849",3,No,"{""ref"": 5695, ""promo"": ""A""}",5695,A
+748,Alice Johnson,2023-06-19,2024-06-28,,63638.0,Brazil,alice85@mail.org,0414365972,70.87,,Yes,47.464608,8.424494,Great service!,"P357,P224,P986",5,No,"{""ref"": 1227, ""promo"": ""A""}",1227,A
+611,Élodie Brown,2025-01-03,2025-03-21,47,15000.0,Brazil,élodie38@hotmail.com,0454700603,113.55,,No,-34.836576,116.057236,spaced out,"P176,P365",1,No,"{""ref"": 3710, ""promo"": ""C""}",3710,C
+190,O'Neil Chen,2023-12-01,2024-10-29,88,47059.0,Germany,oneil49@company.co.uk,0484259959,137.9,Email,No,63.217245,-1.74725,,"P795,P587,P431,P878",2,Yes,"{""ref"": 3850, ""promo"": null}",3850,
+333,李 D'Amico,2021-06-05,2024-11-22,32,32000.0,United Kingdom,李20@gmail.com,+14944407663,131.27,,No,,-36.229397,,"P564,P294",1,Yes,"{""ref"": 5841, ""promo"": ""B""}",5841,B
+304,José O'Reilly,2025-03-14,2024-12-09,,26321.0,United Kingdom,josé16@hotmail.com,8564230412,42.27,Email,No,-27.053419,98.875271,,"P161,P270,P713",1,No,"{""ref"": 7982, ""promo"": ""A""}",7982,A
+261,Diana Nguyen,2024-12-12,2024-03-28,40,61014.0,United Kingdom,diana87@company.co.uk,+17896793521,63.84,Phone,No,19.976578,-32.029751,,"P354,P832,P397",1,,"{""ref"": 4998, ""promo"": ""A""}",4998,A
+145,Diana Chen,2024-03-16,2024-05-18,,46414.0,Australia,diana4@hotmail.com,+14888143111,62.97,Email,Yes,49.594971,-16.816019,,"P822,P718",5,Yes,"{""ref"": 1139, ""promo"": ""C""}",1139,C
+628,Charlie Chen,2021-05-07,,65,46843.0,Australia,charlie18@hotmail.com,4595282767,231.07,Email,No,58.959549,-118.544989,Loved it 😊,"P298,P848,P906,P236",4,,"{""ref"": 4065, ""promo"": ""A""}",4065,A
+699,O'Neil Smith,2021-11-14,2024-02-11,65,98080.0,Brazil,oneil68@gmail.com,+443613959459,178.85,,Yes,-12.768774,-80.66783,spaced out,P189,5,No,"{""ref"": 3255, ""promo"": null}",3255,
+284,Anne-Marie García,2025-03-27,,39,59374.0,United Kingdom,annemarie18@company.co.uk,+440119875617,185.42,Email,Yes,19.125529,95.331528,Loved it 😊,P930,4,Yes,"{""ref"": 3095, ""promo"": ""A""}",3095,A
+873,Sara Nguyen,2024-08-28,2025-09-27,32,75833.0,Germany,sara39@gmail.com,2068299458,121.81,,No,48.374484,-157.699253,,P874,4,,"{""ref"": 3883, ""promo"": ""C""}",3883,C
+12,Zoë García,2025-06-08,2024-11-09,43,64614.0,United Kingdom,zoë93@company.co.uk,7701436349,168.93,,No,-89.006019,113.566114,,"P357,P336,P223",2,No,"{""ref"": 4545, ""promo"": null}",4545,
+949,Alice O'Reilly,2023-02-06,,,77005.0,France,alice49@mail.org,2721264543,144.59,,No,60.178463,27.847224,,"P744,P976,P290,P495",1,,"{""ref"": 4808, ""promo"": ""B""}",4808,B
+595,Zoë Brown,2023-03-08,2025-06-13,69,46725.0,United Kingdom,zoë37@example.com,+17005455834,93.19,,Yes,-86.553924,100.476931,,"P308,P481",4,No,"{""ref"": 9339, ""promo"": ""A""}",9339,A
+694,Élodie Smith,2021-03-20,,22,82323.0,Spain,élodie5@hotmail.com,+16694602124,266.37,Email,Yes,65.898278,-75.801772,spaced out,"P506,P895",5,,"{""ref"": 5316, ""promo"": ""C""}",5316,C
+532,Élodie Johnson,2023-06-24,2025-02-08,15,155608.5,United States,élodie16@example.com,+19699613152,230.52,Email,,24.783884,-92.872051,Great service!,"P615,P957,P661",3,No,"{""ref"": 6731, ""promo"": ""C""}",6731,C
+470,Diana D'Amico,2024-08-16,2024-02-15,,60522.0,Germany,diana43@mail.org,+16291187228,138.46,Phone,No,83.298303,-152.782185,,P968,5,,"{""ref"": 9530, ""promo"": ""C""}",9530,C
+128,Bob Nguyen,2020-12-11,2024-04-07,33,64546.0,France,bob42@mail.org,5018961642,139.86,Phone,Yes,-62.698522,-67.780056,,"P762,P870,P769",3,,"{""ref"": 3151, ""promo"": ""C""}",3151,C
+753,Unknown,2022-01-12,2025-10-06,42,26581.0,Australia,,0441805141,-87.05,Email,,80.27476,123.179536,,"P169,P439,P538",2,No,"{""ref"": 7671, ""promo"": ""B""}",7671,B
+58,Charlie D'Amico,2025-03-17,2024-04-30,,71095.0,United States,charlie86@example.com,+15410067626,181.97,,No,-4.648711,-144.779702,Loved it 😊,"P562,P175",,Yes,"{""ref"": 2215, ""promo"": ""C""}",2215,C
+34,Mikhail Khan,2022-08-25,2025-07-04,,73048.0,Germany,mikhail94@gmail.com,7865278585,143.76,Email,No,69.675556,100.755197,Loved it 😊,"P671,P405,P330",2,,"{""ref"": 9011, ""promo"": ""C""}",9011,C
+238,Sara García,2022-01-09,2025-08-02,10,82000.0,Brazil,sara30@gmail.com,+13695727908,147.72,Email,Yes,-8.146826,5.61457,,"P458,P573",2,Yes,"{""ref"": 9283, ""promo"": ""A""}",9283,A
+942,Bob Brown,2025-03-22,2024-07-08,31,45111.0,Australia,bob46@example.com,6931057197,192.04,,No,-9.661255,81.72667,,"P754,P896,P265,P745",3,No,"{""ref"": 5656, ""promo"": ""A""}",5656,A
+283,Élodie Johnson,2023-09-25,2024-11-15,45,56307.0,United States,élodie40@company.co.uk,0480315388,122.25,Email,No,25.374974,116.093003,Great service!,"P138,P396,P803",2,No,"{""ref"": 4423, ""promo"": ""C""}",4423,C
+587,Élodie Brown,2023-10-01,2025-09-13,49,139834.5,Australia,élodie64@hotmail.com,8965394503,150.94,Email,No,11.411163,44.861057,spaced out,"P644,P321",5,No,"{""ref"": 4056, ""promo"": ""A""}",4056,A
+363,Diana D'Amico,2022-12-27,2025-11-02,,51170.0,Australia,diana3@mail.org,0421779055,147.08,Phone,No,,,spaced out,P872,,No,"{""ref"": 3073, ""promo"": null}",3073,
+244,José Johnson,,2024-03-10,74,67565.0,United States,josé12@gmail.com,1658373792,59.66,,Yes,89.894471,-162.643666,,"P302,P369",1,,"{""ref"": 2241, ""promo"": ""B""}",2241,B
+604,Anne-Marie García,2024-06-11,2024-08-16,,55580.0,Germany,annemarie73@company.co.uk,6817697505,-3.89,Phone,Yes,-41.65881,-143.647882,,P802,1,No,"{""ref"": 9981, ""promo"": ""B""}",9981,B
+93,Mikhail Nguyen,2021-12-19,2024-01-31,,84289.0,Brazil,mikhail82@example.com,+19949993933,171.63,,,36.734358,-103.332902,,"P585,P240,P267,P297",3,No,"{""ref"": 4646, ""promo"": ""B""}",4646,B
+211,O'Neil D'Amico,2025-02-03,2025-05-08,,-596.0,Germany,oneil32@gmail.com,+445469681579,-6.71,Email,No,35.09674,129.644063,,P761,,No,"{""ref"": 2521, ""promo"": ""C""}",2521,C
+338,Alice Nguyen,2023-12-25,2025-11-05,,57496.0,United Kingdom,alice20@company.co.uk,0492045735,103.71,Email,No,-42.892977,-91.087632,Great service!,"P146,P623,P291,P498",5,No,"{""ref"": 4275, ""promo"": null}",4275,
+926,Anne-Marie Chen,2025-04-24,2024-10-10,39,65238.0,Brazil,annemarie51@mail.org,0443858009,32.67,Email,Yes,66.236333,29.918073,spaced out,P434,1,Yes,"{""ref"": 9244, ""promo"": null}",9244,
+669,Anne-Marie Smith,2021-12-28,2025-02-06,,77318.0,Brazil,annemarie35@mail.org,7652822619,18.45,Email,Yes,45.431619,11.265847,,"P294,P787,P972",4,No,"{""ref"": 7705, ""promo"": null}",7705,
+302,José O'Reilly,2025-07-31,2025-05-10,26,60800.0,Germany,josé20@mail.org,5014374830,5972.66,,No,-62.96958,85.476157,,P723,,,"{""ref"": 3486, ""promo"": ""A""}",3486,A
+86,Sara Nguyen,2024-07-14,,31,26994.0,United States,sara82@example.com,,266.52,,No,77.891127,131.783,,"P261,P611",1,Yes,"{""ref"": 6824, ""promo"": ""B""}",6824,B
+191,Unknown,2025-04-12,2025-11-02,,46728.0,Spain,header@example.com,0569815287,80.84,,No,32.042907,23.663507,,P549,,No,"{""ref"": 9474, ""promo"": ""C""}",9474,C
+40,Zoë Smith,2021-08-26,2024-12-27,45,60325.0,Brazil,zoë46@example.com,+17535560932,236.28,Email,No,13.842699,-2.69363,,"P611,P663",4,,"{""ref"": 9037, ""promo"": null}",9037,
+501,José Johnson,2022-02-03,2025-08-22,,39793.0,Spain,josé44@hotmail.com,+16908875480,53.56,,Yes,50.513709,30.158201,,"P798,P959",4,No,"{""ref"": 6345, ""promo"": ""A""}",6345,A
+624,O'Neil García,,2025-07-14,,73370.0,United States,oneil63@gmail.com,+10522144267,218.32,Phone,Yes,45.047838,-125.262516,,"P893,P534,P222",3,,"{""ref"": 6096, ""promo"": ""C""}",6096,C
+508,李 Khan,2021-04-17,2024-12-18,,32707.0,Spain,李55@gmail.com,0423267148,89.03,Phone,No,51.517017,84.399816,,"P608,P723,P967,P594",1,,"{""ref"": 3141, ""promo"": ""A""}",3141,A
+635,Anne-Marie D'Amico,2024-04-17,2024-07-02,41,92396.0,United Kingdom,annemarie75@mail.org,9007132044,62.49,,No,-27.884926,-169.162606,,P851,1,Yes,"{""ref"": 6171, ""promo"": null}",6171,
+517,Anne-Marie Brown,2025-06-13,2024-11-23,,46292.0,United States,annemarie68@example.com,+447730316787,132.8,Email,Yes,30.866247,47.621575,,P972,,Yes,"{""ref"": 6521, ""promo"": ""C""}",6521,C
+724,Charlie D'Amico,2023-11-08,2025-04-01,43,59939.0,United Kingdom,charlie58@company.co.uk,+15717532279,72.86,,Yes,34.075874,-89.167706,,"P639,P575,P635",5,,"{""ref"": 2889, ""promo"": null}",2889,
+902,Anne-Marie Nguyen,2025-09-08,2025-09-15,,69000.0,Spain,annemarie60@company.co.uk,+11494116328,112.41,Email,No,35.489926,-150.039696,,P543,4,Yes,"{""ref"": 3554, ""promo"": ""C""}",3554,C
+234,Zoë Smith,2025-04-01,2025-05-17,,51000.0,United States,zoë52@mail.org,+447252145264,286.14,Phone,No,61.950681,110.041255,,"P120,P720,P162",2,Yes,"{""ref"": 9669, ""promo"": ""A""}",9669,A
+677,Bob Lopez,2025-01-07,2024-08-16,20,74309.0,Spain,bob68@gmail.com,0422941232,156.05,,Yes,-14.905185,-122.318784,,P613,5,,"{""ref"": 3690, ""promo"": ""C""}",3690,C
+106,Bob Khan,2025-10-25,2025-03-05,44,56802.0,Spain,bob62@gmail.com,4601585174,43.56,Phone,Yes,5.871108,-92.710619,,"P598,P186,P747",,,"{""ref"": 4907, ""promo"": null}",4907,
+342,李 Brown,2024-10-03,2025-08-06,,61674.0,United States,李46@gmail.com,9747000268,161.28,,Yes,78.628043,-161.187163,,"P416,P191,P529,P935",1,Yes,"{""ref"": 6416, ""promo"": ""A""}",6416,A
+947,Diana Chen,2023-09-27,2024-12-14,9,61187.0,United Kingdom,diana24@example.com,7413311519,100.07,Email,Yes,-66.008834,153.988464,,"P188,P476",5,Yes,"{""ref"": 4380, ""promo"": ""C""}",4380,C
+254,Anne-Marie O'Reilly,2021-07-03,2024-10-24,,78973.0,Brazil,annemarie64@hotmail.com,+444381300041,142.5,,No,-46.173187,153.732436,spaced out,"P110,P814,P711,P407",5,,"{""ref"": 8838, ""promo"": ""A""}",8838,A
+409,李 Smith,2022-12-11,,,54000.0,United States,李8@hotmail.com,0445237597,95.36,Email,Yes,-62.197245,-170.838806,,P236,4,Yes,"{""ref"": 6270, ""promo"": ""C""}",6270,C
+423,Diana Nguyen,2022-03-16,2025-03-29,33,57351.0,Spain,diana31@gmail.com,1555057052,331.55,Phone,Yes,-49.005048,167.050385,,"P145,P418,P476",1,Yes,"{""ref"": 2046, ""promo"": ""C""}",2046,C
+209,Bob O'Reilly,2022-08-10,2024-11-14,,105023.0,United Kingdom,bob23@example.com,9558720962,116.79,Email,No,-78.442391,29.509705,,P625,1,Yes,"{""ref"": 9471, ""promo"": ""B""}",9471,B
+788,José Johnson,2022-01-29,2025-04-10,,10000.0,Australia,,4236374373,123.75,Email,No,-13.056025,52.278687,Loved it 😊,"P980,P790,P593",2,No,"{""ref"": 3037, ""promo"": ""A""}",3037,A
+83,Élodie Brown,2021-07-30,2025-07-07,53,64583.0,France,élodie57@example.com,2023413261,295.18,,Yes,-40.071387,-112.276382,,P368,4,Yes,"{""ref"": 4757, ""promo"": ""B""}",4757,B
+498,Mikhail Smith,2022-02-22,2024-05-07,,16854.0,Spain,mikhail65@mail.org,2321425261,65.79,Email,No,-31.446876,76.54368,,"P876,P876,P426,P562",3,,"{""ref"": 4518, ""promo"": ""B""}",4518,B
+940,Diana D'Amico,,2025-09-20,45,31812.0,United Kingdom,diana43@example.com,+444988396838,210.23,Email,No,-79.037002,72.563496,spaced out,"P873,P447",,,"{""ref"": 5694, ""promo"": null}",5694,
+584,Zoë Nguyen,2025-05-03,2024-04-21,16,78919.0,Brazil,zoë77@gmail.com,0408842672,169.0,,No,64.444189,179.146187,Great service!,P196,3,,"{""ref"": 1003, ""promo"": ""C""}",1003,C
+798,Alice García,2023-05-15,2024-01-30,32,85736.0,Australia,alice43@company.co.uk,0445402894,189.79,,No,31.990183,-89.166695,,P341,5,,"{""ref"": 7986, ""promo"": null}",7986,
+88,Charlie O'Reilly,2023-03-14,2024-06-12,,57136.0,Brazil,charlie54@example.com,0401413811,219.03,Phone,No,-15.33249,-81.573454,,"P864,P208,P884,P753",4,Yes,"{""ref"": 3733, ""promo"": ""B""}",3733,B
+65,李 Lopez,2021-04-20,2024-12-22,78,81240.0,United Kingdom,李17@hotmail.com,0648909010,148.56,,Yes,23.209712,135.889925,Great service!,"P530,P777,P203",2,No,"{""ref"": 2718, ""promo"": ""A""}",2718,A
+271,Sara García,2024-06-24,2025-02-10,,69000.0,United Kingdom,sara99@example.com,+18878179415,218.21,Email,Yes,88.945085,58.262108,,P266,5,No,"{""ref"": 8842, ""promo"": ""C""}",8842,C
+606,Zoë Johnson,2025-11-25,2025-07-16,47,29919.0,United Kingdom,zoë60@hotmail.com,+11956964607,36.64,Phone,No,-48.148921,-133.315568,,P462,2,Yes,"{""ref"": 7574, ""promo"": ""B""}",7574,B
+275,Diana García,2021-05-10,2025-04-10,,75000.0,United Kingdom,diana90@gmail.com,1556684732,32.61,Phone,No,88.64703,153.720348,,"P150,P358,P103,P543",1,,"{""ref"": 8516, ""promo"": ""C""}",8516,C
+891,Anne-Marie O'Reilly,2024-06-02,2024-02-20,,95512.0,United Kingdom,annemarie49@mail.org,0450929184,110.92,Email,No,-30.208946,72.29103,spaced out,"P577,P962,P250",3,Yes,"{""ref"": 3057, ""promo"": ""A""}",3057,A
+810,José Lopez,2024-12-09,2025-10-09,65,44449.0,United Kingdom,josé30@gmail.com,+447211271681,166.62,,Yes,57.645597,53.548961,Loved it 😊,"P231,P187,P441",4,Yes,"{""ref"": 2190, ""promo"": ""A""}",2190,A
+914,Bob Lopez,2022-10-15,2025-07-24,48,66091.0,Brazil,bob57@example.com,0415289328,32.78,,No,-39.140952,-79.557015,,"P179,P311",3,,"{""ref"": 5030, ""promo"": ""A""}",5030,A
+154,Charlie O'Reilly,2024-10-23,2025-05-26,18,27000.0,France,charlie38@gmail.com,0437710040,260.38,Email,Yes,9.368493,-22.99445,,"P584,P875,P445,P718",3,No,"{""ref"": 6918, ""promo"": null}",6918,
+614,Anne-Marie Smith,2025-07-29,2024-06-04,85,53027.0,United States,annemarie62@gmail.com,,187.61,Phone,,-54.870027,-3.818687,,"P825,P504,P581,P409",4,No,"{""ref"": 3196, ""promo"": ""A""}",3196,A
+800,Alice Chen,2022-09-10,2025-01-06,77,32011.0,Australia,alice53@company.co.uk,+443386381303,88.52,,Yes,17.607467,60.559595,,"P506,P475,P928,P944",,No,"{""ref"": 7457, ""promo"": ""C""}",7457,C
+411,Unknown,2023-10-28,2025-09-01,14,39853.0,France,,5315790571,197.19,,Yes,-24.373129,-101.55868,,"P694,P319,P539,P438",3,,"{""ref"": 9108, ""promo"": ""C""}",9108,C
+825,Bob D'Amico,2022-11-08,2024-11-29,45,92581.0,Spain,bob85@example.com,3547224055,166.89,Phone,No,-59.614199,127.419438,Great service!,P372,4,Yes,"{""ref"": 3705, ""promo"": ""B""}",3705,B
+518,Unknown,2025-08-06,2025-10-26,47,51005.0,United Kingdom,,8300091435,13.92,,Yes,45.169164,-143.505757,,"P377,P523,P872",2,Yes,"{""ref"": 2634, ""promo"": null}",2634,
+45,Charlie García,2021-11-29,2024-10-18,,63843.0,France,charlie22@mail.org,6561014388,124.66,,,67.927153,86.676702,,"P125,P594,P207",,Yes,"{""ref"": 6110, ""promo"": ""C""}",6110,C
+626,Élodie Khan,2024-05-03,2024-06-27,74,36587.0,Germany,élodie38@company.co.uk,+12104072545,66.58,Email,No,-47.133602,147.036439,Loved it 😊,"P962,P747",2,No,"{""ref"": 3229, ""promo"": ""C""}",3229,C
+391,José Lopez,2022-11-20,2025-07-17,41,23561.0,Spain,josé75@company.co.uk,0182562472,95.26,Email,No,54.465422,25.937512,,"P351,P380",1,Yes,"{""ref"": 7840, ""promo"": null}",7840,
+221,Zoë Nguyen,2025-01-16,2025-06-25,69,45657.0,Germany,zoë58@example.com,+440652740334,118.05,,Yes,9.965439,78.91264,Loved it 😊,"P732,P615",,Yes,"{""ref"": 8859, ""promo"": null}",8859,
+141,Alice Nguyen,2025-07-03,2025-11-04,58,53181.0,United States,alice80@company.co.uk,+10065120704,-95.75,Email,Yes,74.672262,-49.538196,,P732,5,Yes,"{""ref"": 8428, ""promo"": null}",8428,
+350,Élodie García,2021-03-31,2024-12-29,29,43000.0,Spain,élodie25@company.co.uk,+446329563427,56.06,,No,-60.352856,-61.122577,,P508,2,Yes,"{""ref"": 7043, ""promo"": ""B""}",7043,B
+358,O'Neil Smith,2025-01-05,2025-05-08,50,51630.0,Brazil,oneil44@company.co.uk,2406221559,87.71,Email,Yes,-56.839529,141.836296,,P723,3,No,"{""ref"": 1481, ""promo"": ""C""}",1481,C
+723,Unknown,2023-06-26,2025-05-04,42,37000.0,United States,,1017171994,-3.92,Phone,No,24.799346,115.224301,spaced out,P667,,No,"{""ref"": 8224, ""promo"": ""B""}",8224,B
+134,José Brown Jr,2022-12-18,2024-05-24,,66999.0,Brazil,josé12@mail.org,0089434681,29.96,Phone,Yes,1.059962,40.123525,,"P405,P686,P854,P105",5,,"{""ref"": 9737, ""promo"": ""B""}",9737,B
+262,Alice D'Amico,2025-10-22,2024-12-11,,28903.0,United States,alice12@hotmail.com,+18472426423,64.57,Email,No,50.494593,-81.069827,,"P661,P581,P533",2,,"{""ref"": 2262, ""promo"": ""A""}",2262,A
+279,李 Johnson,2025-07-06,2023-12-03,90,72699.0,France,李57@example.com,+13646871912,31.73,Phone,Yes,18.10698,5.644594,,P630,2,Yes,"{""ref"": 9329, ""promo"": ""A""}",9329,A
+80,Bob Johnson,2022-10-14,2025-05-17,,77253.0,Spain,bob89@company.co.uk,7790714163,87.9,Email,Yes,-49.752749,166.760114,,"P789,P866,P940,P450",3,No,"{""ref"": 5408, ""promo"": ""B""}",5408,B
+996,Bob O'Reilly,2023-12-17,2024-12-06,,144453.0,United Kingdom,bob39@example.com,2165389739,121.13,,Yes,-65.565746,171.877746,,"P818,P255,P967",,Yes,"{""ref"": 6255, ""promo"": null}",6255,
+116,Mikhail Brown Jr,2022-12-14,2025-08-28,54,66000.0,France,mikhail19@gmail.com,+445213283389,47.65,Phone,Yes,-38.0465,29.24576,,P938,3,No,"{""ref"": 8240, ""promo"": ""C""}",8240,C
+834,Alice Chen Jr,2022-01-30,,27,89547.0,Australia,alice56@company.co.uk,+14835156095,158.47,Email,No,-77.573351,-59.475945,Loved it 😊,"P217,P207,P442,P225",4,Yes,"{""ref"": 5195, ""promo"": ""B""}",5195,B
+855,Diana Khan,2025-09-01,2025-06-28,88,71000.0,United Kingdom,diana71@gmail.com,0451405018,25.65,Email,Yes,41.060959,36.090508,,"P411,P845,P772",2,,"{""ref"": 4150, ""promo"": ""C""}",4150,C
+719,José Nguyen,2022-10-24,2024-01-22,,34356.0,Spain,josé79@example.com,3978157341,208.07,,Yes,45.62498,134.229392,,"P832,P489",,No,"{""ref"": 3860, ""promo"": ""B""}",3860,B
+381,Unknown,2021-06-06,2025-03-26,,-55779.0,Germany,,0842431983,125.6,Phone,Yes,,-78.544636,,"P715,P928,P928,P176",2,Yes,"{""ref"": 7034, ""promo"": ""A""}",7034,A
+955,Mikhail Khan,2023-01-23,2025-07-12,30,49890.0,France,mikhail36@company.co.uk,+18193834770,65.1,Email,No,79.736901,39.735382,Great service!,P289,,,"{""ref"": 2288, ""promo"": ""C""}",2288,C
+185,Bob O'Reilly,,2025-06-11,,89000.0,Germany,bob88@example.com,1145775847,233.64,,Yes,35.283711,-124.597474,,P376,5,No,"{""ref"": 3320, ""promo"": ""C""}",3320,C
+887,李 Brown,2023-04-25,2025-08-02,16,56377.0,Germany,李75@company.co.uk,+16941351284,84.32,,No,-31.289354,-11.319482,,"P574,P854,P163,P809",2,No,"{""ref"": 2809, ""promo"": ""C""}",2809,C
+359,O'Neil D'Amico,2021-07-08,2025-04-09,33,70000.0,Spain,oneil77@gmail.com,6221173277,285.0,Phone,No,-74.976465,137.669893,spaced out,"P667,P432,P275",3,No,"{""ref"": 6122, ""promo"": ""A""}",6122,A
+37,Mikhail García,2025-03-04,2024-05-19,,79677.0,United Kingdom,mikhail20@hotmail.com,9718707286,212.69,Email,Yes,26.933922,125.720428,Great service!,"P692,P174",1,,"{""ref"": 1987, ""promo"": ""A""}",1987,A
+340,Unknown,2021-02-15,2025-02-23,45,59465.0,France,header@example.com,6397561547,60.22,Phone,No,,,,P179,4,Yes,"{""ref"": 1277, ""promo"": ""A""}",1277,A
+910,Élodie Khan,2025-06-08,2024-05-21,43,48031.0,Australia,élodie36@mail.org,+442739643316,148.76,,,-5.810289,38.122853,,"P256,P782,P811",4,,"{""ref"": 8204, ""promo"": ""B""}",8204,B
+755,Anne-Marie Johnson,2022-08-25,2024-02-03,,33000.0,United Kingdom,annemarie20@hotmail.com,3196025092,62.64,,Yes,88.11096,66.35313,,"P141,P931,P611,P767",3,No,"{""ref"": 9294, ""promo"": null}",9294,
+421,Charlie D'Amico,2022-10-06,2025-06-29,,37015.0,France,charlie91@company.co.uk,0470847795,-82.42,,No,88.89271,136.913314,,P963,3,,"{""ref"": 2061, ""promo"": ""C""}",2061,C
+150,Bob Nguyen,2024-12-12,2025-09-26,,53991.0,France,bob13@mail.org,2525715099,90.01,Email,No,,40.008048,,"P342,P855,P538",,No,"{""ref"": 5859, ""promo"": ""B""}",5859,B
+10,李 Brown,2024-10-05,2024-04-22,42,57108.0,Australia,李87@company.co.uk,0480699016,95.91,Phone,No,-20.038088,-82.314349,,"P870,P951,P531",,Yes,"{""ref"": 4673, ""promo"": ""A""}",4673,A
+46,Diana Lopez,2023-06-19,2025-08-07,,87076.0,United States,diana56@company.co.uk,0437966033,204.3,Email,No,-25.291593,-74.306936,,P368,3,,"{""ref"": 7367, ""promo"": null}",7367,
+96,Anne-Marie Nguyen,2025-08-12,2024-03-25,,17415.0,France,annemarie5@gmail.com,+16814721458,115.56,Phone,No,-7.355564,172.811727,,"P723,P968,P424,P365",2,,"{""ref"": 9132, ""promo"": null}",9132,
+923,Zoë O'Reilly,2024-04-22,2024-12-13,61,51317.0,United Kingdom,zoë41@example.com,+14926622477,236.26,Email,No,13.768003,-56.855004,Great service!,P247,5,,"{""ref"": 8021, ""promo"": ""C""}",8021,C
+549,Bob O'Reilly,2022-11-22,2024-03-14,,52161.0,United States,bob11@hotmail.com,0471232036,193.74,,No,64.57757,89.408107,,"P654,P819,P779,P896",4,Yes,"{""ref"": 4984, ""promo"": ""B""}",4984,B
+561,Mikhail García,2021-09-28,2024-07-22,31,103965.0,United States,mikhail95@company.co.uk,+442752800161,149.77,Email,No,61.79871,-5.365922,Loved it 😊,"P790,P220,P935",2,No,"{""ref"": 5562, ""promo"": null}",5562,
+299,Élodie Nguyen,2024-09-11,,,54766.0,United States,élodie2@gmail.com,8750827681,66.47,,No,33.864247,-22.462875,spaced out,"P595,P238,P488",,,"{""ref"": 2478, ""promo"": null}",2478,
+291,李 Johnson,2023-04-27,2025-09-13,,60076.0,United Kingdom,李10@mail.org,9502648016,154.96,Email,No,-34.874348,44.602501,,"P574,P858",2,Yes,"{""ref"": 1229, ""promo"": ""B""}",1229,B
+416,Anne-Marie Brown,2021-12-30,2025-06-18,35,77423.0,Brazil,annemarie66@mail.org,+448870584168,93.29,Email,No,18.529718,117.61465,,"P578,P865,P688",4,Yes,"{""ref"": 6317, ""promo"": null}",6317,
+314,Zoë Khan,2022-12-12,2024-01-04,57,69992.0,Spain,zoë41@company.co.uk,,67.89,,Yes,57.201359,-103.135908,,"P974,P748",1,Yes,"{""ref"": 7496, ""promo"": ""C""}",7496,C
+422,Alice Lopez,2022-07-05,2024-07-03,,87523.0,Germany,alice86@mail.org,1881298861,276.67,,Yes,21.718886,-107.527641,,P994,4,No,"{""ref"": 3358, ""promo"": null}",3358,
+658,李 Smith,2025-05-12,2025-08-19,,22016.0,France,李81@company.co.uk,5476075121,-106.57,Email,Yes,61.363568,-100.354069,,P639,3,Yes,"{""ref"": 5806, ""promo"": ""A""}",5806,A
+123,O'Neil Smith,2024-02-29,2024-01-15,,111885.0,United Kingdom,oneil12@hotmail.com,0463632123,189.69,,Yes,-19.359881,113.975798,,"P658,P533,P586",2,Yes,"{""ref"": 8786, ""promo"": ""C""}",8786,C
+860,José O'Reilly,2025-02-11,,,114602.0,Spain,josé39@hotmail.com,+16697446970,165.64,,No,-54.632346,-103.77149,,"P605,P658,P564",4,Yes,"{""ref"": 6275, ""promo"": ""C""}",6275,C
+835,Zoë Nguyen,,2024-07-10,55,24425.0,United States,zoë5@mail.org,2408860969,42.39,Email,No,17.364074,113.178211,Loved it 😊,P953,3,Yes,"{""ref"": 1421, ""promo"": ""A""}",1421,A
+362,Zoë Smith,2022-02-01,2024-01-23,65,89684.0,Brazil,zoë57@hotmail.com,+445958281902,327.17,Phone,Yes,39.483652,140.492899,Loved it 😊,"P183,P573,P114,P436",3,Yes,"{""ref"": 2620, ""promo"": ""C""}",2620,C
+337,Charlie Smith,2024-01-03,2024-04-20,,71719.0,Spain,charlie46@hotmail.com,5800027221,40.13,Phone,Yes,56.503856,45.247515,,"P687,P808",4,,"{""ref"": 2422, ""promo"": null}",2422,
+136,O'Neil Smith,2022-08-13,2024-07-20,43,107050.0,Spain,oneil82@company.co.uk,5199663658,227.63,Email,Yes,-13.656479,85.119925,,P759,5,Yes,"{""ref"": 9548, ""promo"": ""B""}",9548,B
+880,Charlie Johnson,2025-05-28,2025-06-17,,59442.0,United Kingdom,charlie72@hotmail.com,+12579535644,64.89,,Yes,74.304144,39.730683,,"P635,P500",2,Yes,"{""ref"": 1272, ""promo"": ""B""}",1272,B
+710,Alice García,2025-08-30,2025-11-05,,56076.0,France,alice11@example.com,3987245819,213.82,Email,Yes,29.710078,20.368234,spaced out,"P807,P663",3,,"{""ref"": 8818, ""promo"": ""B""}",8818,B
+770,Sara Lopez Sr,2025-01-31,2024-12-07,27,68271.0,United States,sara85@mail.org,+443199467099,236.08,Phone,Yes,-42.990762,70.183123,Loved it 😊,P625,4,No,"{""ref"": 9833, ""promo"": ""B""}",9833,B
+652,Bob Nguyen,2025-03-31,2025-02-25,76,97909.0,Brazil,bob20@gmail.com,+447022380453,168.17,Email,No,-84.16018,57.13835,,P732,2,,"{""ref"": 5387, ""promo"": null}",5387,
+368,José Chen,2021-09-02,2023-12-12,,84957.0,Brazil,josé4@mail.org,+444963225174,85.47,Phone,Yes,-5.16831,172.477778,,P136,4,No,"{""ref"": 1823, ""promo"": null}",1823,
+982,Élodie Khan Sr,2024-03-07,2024-10-22,36,77261.0,Spain,élodie79@example.com,6724089628,141.25,Phone,No,-59.625101,168.597706,,"P559,P163,P164,P793",4,Yes,"{""ref"": 1118, ""promo"": ""C""}",1118,C
+925,Zoë D'Amico,2024-10-01,2025-10-05,42,114000.0,Australia,zoë95@company.co.uk,+443971819059,159.44,Phone,No,12.815853,130.835368,Loved it 😊,"P387,P143,P784,P534",1,,"{""ref"": 4856, ""promo"": ""B""}",4856,B
+620,O'Neil Chen,2023-11-04,,,46293.0,United Kingdom,oneil47@gmail.com,+448173418807,186.67,Email,No,76.882281,169.173549,,"P997,P596,P924",5,Yes,"{""ref"": 9836, ""promo"": ""C""}",9836,C
+9,O'Neil Khan,2023-08-07,2025-07-04,20,64921.0,United States,oneil86@mail.org,+449868727743,179.08,Phone,Yes,-74.07135,-109.44617,,"P378,P443",2,No,"{""ref"": 3503, ""promo"": ""B""}",3503,B
+98,José D'Amico,2022-09-20,2023-12-11,,69164.0,United Kingdom,josé57@mail.org,+448235784521,44.81,Email,No,-57.261585,-55.559778,,P418,1,Yes,"{""ref"": 8649, ""promo"": ""A""}",8649,A
+991,Anne-Marie Chen,,2024-03-26,,74607.0,United States,annemarie85@hotmail.com,9957194770,111.96,Email,No,-41.760492,148.394965,Loved it 😊,"P934,P328,P457,P739",2,Yes,"{""ref"": 1180, ""promo"": ""C""}",1180,C
+349,Alice Johnson,2025-09-08,2024-03-14,,111437.0,France,alice80@example.com,+17122276433,121.66,Email,Yes,55.152651,-14.673644,,"P795,P428,P801,P930",2,No,"{""ref"": 1024, ""promo"": ""B""}",1024,B
+510,Mikhail D'Amico,2024-12-16,2024-12-17,34,72516.0,France,mikhail21@mail.org,8042479600,12398.19,,No,-80.69963,1.726415,,"P394,P271",2,No,"{""ref"": 6996, ""promo"": ""C""}",6996,C
+977,Diana Smith,2024-10-23,2025-07-18,22,67145.0,Spain,diana49@example.com,0492558300,52.39,,No,-47.631013,-2.026508,Loved it 😊,"P862,P396,P731",,No,"{""ref"": 5755, ""promo"": ""B""}",5755,B
+704,Zoë D'Amico,2025-05-20,2025-11-23,,127779.0,United States,zoë98@mail.org,+441291842519,19.61,,No,83.75449,-161.849962,,"P325,P809",3,,"{""ref"": 9032, ""promo"": ""A""}",9032,A
+747,Alice García,2021-01-26,2023-12-25,78,82225.0,Brazil,alice13@company.co.uk,+19755708267,165.9,Email,Yes,12.889377,-113.458177,,"P385,P864,P240",4,No,"{""ref"": 1307, ""promo"": ""A""}",1307,A
+22,李 Brown,2023-07-20,2025-08-18,29,60127.0,Germany,李87@mail.org,4024455022,101.23,Email,No,-14.866019,-100.041188,Loved it 😊,"P529,P564,P449,P261",5,,"{""ref"": 2391, ""promo"": ""A""}",2391,A
+483,Sara García,2025-05-26,2025-02-18,,,Australia,sara48@company.co.uk,0491423302,190.59,Email,No,41.19506,-145.65626,,"P738,P647",,Yes,"{""ref"": 2101, ""promo"": ""B""}",2101,B
+987,O'Neil Chen,2022-11-01,2025-07-24,39,46225.0,Spain,oneil85@company.co.uk,2242637836,133.44,,Yes,59.830388,176.984763,,"P588,P455,P725",3,,"{""ref"": 2479, ""promo"": null}",2479,
+406,Unknown,2024-07-17,2024-05-29,,94000.0,United Kingdom,,,100.0,,No,58.036027,128.722442,,"P808,P547,P826",3,,"{""ref"": 7840, ""promo"": ""B""}",7840,B
+785,Charlie Lopez Jr,2023-12-24,,,87000.0,Spain,charlie71@hotmail.com,9691082965,12.03,,Yes,85.780984,52.416928,,"P485,P365,P574,P668",1,,"{""ref"": 5284, ""promo"": ""C""}",5284,C
+938,Diana D'Amico,2024-06-14,,,44249.0,Australia,diana27@gmail.com,9734513599,178.56,Email,Yes,-77.753283,-65.91451,,"P578,P361",,Yes,"{""ref"": 7336, ""promo"": ""C""}",7336,C
+867,Alice García,2025-09-26,,,7947.0,Australia,,0451199065,164.25,,No,-56.560148,-149.412136,,P933,5,,"{""ref"": 3807, ""promo"": null}",3807,
+479,Unknown,2024-05-12,2023-12-09,,71554.0,Brazil,,+441402503857,281.94,Phone,,-76.845319,44.043575,Loved it 😊,"P686,P350,P876",4,No,"{""ref"": 6293, ""promo"": ""C""}",6293,C
+591,Anne-Marie Nguyen,2021-06-01,2025-01-03,,123195.0,United States,,5269901523,72.61,,Yes,-8.142418,62.923069,Great service!,"P351,P466",1,No,"{""ref"": 1480, ""promo"": null}",1480,
+492,Charlie Smith,2024-11-05,2024-02-17,,23720.0,United Kingdom,charlie89@gmail.com,+14033480153,119.03,,No,16.403455,-112.991077,spaced out,"P367,P379,P526",4,Yes,"{""ref"": 8166, ""promo"": null}",8166,
+842,Alice Lopez,2021-07-23,2024-06-09,,67988.0,United Kingdom,alice85@gmail.com,1676089601,252.29,Email,Yes,69.206171,19.437572,spaced out,"P469,P665,P233,P873",1,,"{""ref"": 5924, ""promo"": ""C""}",5924,C
+47,José Brown,2021-05-11,,33,72844.0,Australia,josé63@mail.org,0427422579,16120.38,,Yes,53.693132,53.987015,,"P801,P603,P525,P827",,No,"{""ref"": 5785, ""promo"": ""A""}",5785,A
+365,Zoë Smith,2022-11-13,2024-11-22,8,44804.0,United Kingdom,zoë87@mail.org,8377270289,-223.76,Phone,Yes,-29.662551,-117.445826,,"P926,P361,P362,P170",,,"{""ref"": 8566, ""promo"": ""C""}",8566,C
+297,Alice Smith,2021-03-05,2025-09-04,,-56036.0,Australia,alice66@mail.org,5866059867,117.82,,Yes,-62.99124,-63.116666,,"P850,P702,P532",5,Yes,"{""ref"": 3912, ""promo"": ""B""}",3912,B
+488,Élodie Lopez,2025-03-14,2024-12-09,21,29720.0,Brazil,élodie49@gmail.com,,178.46,,Yes,-55.51327,150.566071,,"P136,P196",4,No,"{""ref"": 4613, ""promo"": null}",4613,
+225,Anne-Marie Brown,2023-05-12,2024-12-04,,86177.0,France,,0422700934,254.71,Email,,-2.399591,134.432366,,"P130,P609",3,,"{""ref"": 6260, ""promo"": ""A""}",6260,A
+751,Diana D'Amico,2025-02-10,,,111324.0,Brazil,diana69@hotmail.com,+10066584843,207.1,Email,Yes,-63.841195,2.050828,Great service!,"P818,P931",5,,"{""ref"": 9134, ""promo"": ""A""}",9134,A
+220,Anne-Marie Khan,2022-09-24,2024-02-13,16,43714.0,United Kingdom,annemarie69@hotmail.com,7127058772,81.29,,No,66.921042,-101.082965,,"P897,P211",3,,"{""ref"": 8731, ""promo"": ""A""}",8731,A
+966,Charlie Johnson,2023-08-22,2024-12-13,,46172.0,Brazil,charlie14@example.com,+17059396701,175.67,Email,Yes,-14.165841,121.982161,,"P369,P495",5,Yes,"{""ref"": 8967, ""promo"": null}",8967,
+851,李 Nguyen,2021-02-06,2023-12-07,,24829.0,United Kingdom,李81@example.com,0993872112,166.87,Phone,No,8.225274,-106.53682,Great service!,P477,3,,"{""ref"": 6724, ""promo"": ""C""}",6724,C
+762,Mikhail García,2025-02-18,2025-05-19,,,Brazil,mikhail74@example.com,0487559875,124.1,,No,-49.561668,-36.240271,,"P150,P925",2,Yes,"{""ref"": 5032, ""promo"": ""B""}",5032,B
+648,Bob O'Reilly,2021-03-01,,,82784.0,Germany,bob31@example.com,+441515474691,128.46,,Yes,-28.087616,83.880039,,"P133,P964",5,Yes,"{""ref"": 9934, ""promo"": ""B""}",9934,B
+202,O'Neil Chen,2025-10-04,2024-05-06,39,23799.0,Australia,oneil22@mail.org,0495298006,-55.9,Phone,,-60.547712,106.131438,Loved it 😊,"P648,P303,P260",3,No,"{""ref"": 7125, ""promo"": ""C""}",7125,C
+563,Mikhail Lopez,2021-11-16,2025-09-16,,58411.0,Spain,mikhail63@hotmail.com,0452377487,219.0,Email,No,72.319325,-106.749813,spaced out,P260,1,,"{""ref"": 3677, ""promo"": ""B""}",3677,B
+623,Mikhail García,2023-04-28,2024-05-02,,77033.0,France,mikhail65@mail.org,4704811301,152.69,Phone,Yes,-45.059589,-85.230955,,"P199,P622,P906",4,Yes,"{""ref"": 1353, ""promo"": ""B""}",1353,B
+64,Élodie Chen,2021-01-23,2024-07-08,,67024.0,Spain,élodie11@company.co.uk,+10743292712,70.18,,Yes,-77.186043,-65.168773,Loved it 😊,"P114,P429,P875",2,No,"{""ref"": 6641, ""promo"": ""C""}",6641,C
+805,José Brown,2023-12-24,2024-07-11,,96315.0,France,josé70@mail.org,0428095728,46.69,Phone,Yes,79.57048,-72.621916,,"P746,P758,P702",1,No,"{""ref"": 5789, ""promo"": ""C""}",5789,C
+605,Mikhail Johnson,2020-12-07,2025-03-14,53,53962.0,Germany,mikhail49@example.com,6207856227,115.06,Email,,-39.893673,107.385551,,P674,,Yes,"{""ref"": 4609, ""promo"": null}",4609,
+246,李 Chen,2025-01-24,2025-01-12,46,53896.0,United States,李26@gmail.com,0443379766,197.13,Phone,No,-31.134031,60.333619,,"P244,P340,P631",1,Yes,"{""ref"": 3598, ""promo"": ""C""}",3598,C
+443,O'Neil García,2021-04-09,2025-06-04,5,64596.0,United Kingdom,oneil46@gmail.com,8048502206,264.04,Phone,No,-77.080355,65.7422,Loved it 😊,"P718,P598,P186,P718",,No,"{""ref"": 6596, ""promo"": null}",6596,
+896,Charlie Nguyen,2021-03-11,2024-10-08,17,53932.0,Spain,charlie47@mail.org,1291823637,-31.2,Email,No,-59.756391,-52.272976,,P257,,No,"{""ref"": 8444, ""promo"": ""C""}",8444,C
+575,José Brown,2021-08-11,2025-04-20,,40380.0,United Kingdom,josé45@hotmail.com,6081641804,90.36,Phone,No,73.410932,2.541473,,"P139,P923,P893",3,Yes,"{""ref"": 5595, ""promo"": ""C""}",5595,C
+1,Alice García,2025-05-07,,,56543.0,United Kingdom,alice1@hotmail.com,1161559407,171.82,,No,-61.916645,-123.841973,,P777,,Yes,"{""ref"": 7227, ""promo"": ""C""}",7227,C
+540,Zoë O'Reilly,2024-08-30,,,26534.0,United Kingdom,zoë42@company.co.uk,8206322801,175.43,Email,Yes,36.982949,-26.06352,,"P615,P693,P431",1,,"{""ref"": 7831, ""promo"": ""A""}",7831,A
+768,Élodie Johnson,2022-03-22,2024-02-04,,97435.0,Australia,élodie30@company.co.uk,+15182511031,-268.62,,No,-60.93759,-10.173658,,"P524,P539,P179",4,Yes,"{""ref"": 2511, ""promo"": ""C""}",2511,C
+763,O'Neil Chen,2021-07-30,2025-01-20,79,58474.0,Spain,oneil36@mail.org,0434190671,160.02,Email,No,-29.845311,83.113324,Loved it 😊,P488,2,No,"{""ref"": 6824, ""promo"": ""C""}",6824,C
+869,José Smith,,2025-04-06,,78777.0,France,josé93@mail.org,7629336983,-45.21,Phone,No,42.683835,-166.78334,,"P177,P780,P613,P126",5,,"{""ref"": 2022, ""promo"": ""C""}",2022,C
+690,Diana Khan Jr,2024-03-10,,13,57584.0,United Kingdom,diana3@company.co.uk,5026134097,86.72,Email,Yes,35.489465,-110.363277,,"P430,P393,P771,P104",2,,"{""ref"": 2866, ""promo"": null}",2866,
+188,李 Chen Jr,2025-10-09,2025-03-29,88,67146.0,Germany,李8@example.com,+14975019803,146.76,Email,Yes,27.943557,18.308653,Great service!,"P738,P804,P305,P217",1,,"{""ref"": 2587, ""promo"": ""B""}",2587,B
+407,Diana Khan,2021-02-26,2024-09-16,,,France,diana77@mail.org,4311326611,183.48,Email,Yes,-23.188964,36.3867,,P708,2,No,"{""ref"": 1296, ""promo"": ""C""}",1296,C
+149,Zoë Johnson,,2024-12-01,50,31773.0,United Kingdom,zoë77@gmail.com,+443353310600,78.04,Phone,,27.494299,-94.254199,,P525,2,,"{""ref"": 4393, ""promo"": null}",4393,
+752,Zoë Nguyen,2025-11-22,2025-01-14,,102000.0,Germany,zoë34@example.com,+15019857547,271.78,Email,No,68.046032,20.834523,,"P622,P268",3,Yes,"{""ref"": 4665, ""promo"": ""B""}",4665,B
+964,Unknown,2021-04-01,2025-07-11,23,37485.0,United Kingdom,,0442689880,29.38,Email,Yes,-67.454778,55.98359,spaced out,"P662,P480,P503,P941",2,Yes,"{""ref"": 3253, ""promo"": null}",3253,
+27,Charlie García,2021-04-06,2025-11-05,26,78000.0,Spain,charlie19@hotmail.com,+442779010432,183.28,Email,No,-23.799036,47.630099,Great service!,"P529,P754",4,,"{""ref"": 9782, ""promo"": ""A""}",9782,A
+462,Alice Johnson,2023-12-14,2025-01-29,,54285.0,United Kingdom,alice97@company.co.uk,+11123590426,40.45,,,-1.284375,-34.455691,,"P213,P808,P152",5,,"{""ref"": 6735, ""promo"": ""C""}",6735,C
+671,Charlie Smith,2023-07-12,2025-11-15,,53786.0,France,charlie81@gmail.com,3967705467,216.04,Email,No,-12.365693,-43.545425,spaced out,"P535,P662,P769",1,Yes,"{""ref"": 9478, ""promo"": null}",9478,
+656,Mikhail Johnson,2025-11-05,2024-11-11,73,87067.0,Spain,mikhail50@example.com,+14715901125,82.31,Email,Yes,57.725309,-8.153857,,"P671,P930",5,No,"{""ref"": 3189, ""promo"": ""A""}",3189,A
+786,Mikhail Johnson,2024-03-16,2024-12-03,33,55522.0,Germany,mikhail88@example.com,8659181980,151.67,Email,No,50.740364,95.709112,,"P324,P115,P851,P786",5,Yes,"{""ref"": 1304, ""promo"": ""A""}",1304,A
+60,O'Neil Chen,2022-10-04,2024-05-27,21,48998.0,Germany,oneil65@mail.org,0421722332,130.46,Email,No,-22.569729,45.30957,,P497,5,No,"{""ref"": 1202, ""promo"": null}",1202,
+715,Zoë Lopez,2023-08-23,2024-03-01,,97585.0,United Kingdom,zoë45@hotmail.com,0476229579,93.59,,No,-33.31468,-145.20786,Loved it 😊,"P191,P876",1,Yes,"{""ref"": 3826, ""promo"": null}",3826,
+327,Zoë Brown Jr,2025-09-04,2024-08-15,,46220.0,Australia,zoë87@mail.org,9104520360,54.54,Email,,-79.460833,-59.674205,,"P769,P444",5,Yes,"{""ref"": 6670, ""promo"": ""B""}",6670,B
+425,李 Lopez,2025-09-16,2024-01-25,38,50208.0,Australia,李33@mail.org,+443446746215,141.53,,Yes,-40.361838,135.752609,,"P165,P552,P103,P444",2,Yes,"{""ref"": 9415, ""promo"": ""A""}",9415,A
+721,Élodie Nguyen,2025-11-12,2024-01-22,38,34631.0,France,élodie30@hotmail.com,2932297254,91.08,Email,No,-67.401038,166.852781,spaced out,"P340,P756,P187",5,Yes,"{""ref"": 8446, ""promo"": ""A""}",8446,A
+478,Anne-Marie Khan,2023-08-19,,,49268.0,Spain,annemarie68@example.com,+441567566505,167.08,Phone,Yes,82.912856,-109.106746,,"P676,P840,P799",3,,"{""ref"": 8126, ""promo"": ""C""}",8126,C
+44,Élodie García,2023-06-26,2025-03-25,,65352.0,Germany,élodie84@mail.org,7526547935,20.34,Phone,No,78.507859,70.570727,,P844,3,,"{""ref"": 2133, ""promo"": null}",2133,
+662,Sara García,2021-11-15,2025-01-14,,51436.0,France,sara44@gmail.com,+442606741514,133.64,,Yes,-14.819941,-138.110945,Loved it 😊,"P776,P239,P564",2,Yes,"{""ref"": 3855, ""promo"": ""C""}",3855,C
+636,Diana Khan,2022-01-28,2024-01-19,51,62293.0,Spain,diana83@hotmail.com,1750499887,140.18,,No,77.976916,-84.421293,,"P270,P105",1,No,"{""ref"": 3788, ""promo"": null}",3788,
+824,Élodie Johnson,2021-10-02,2023-12-24,22,67908.0,United States,élodie37@mail.org,,49.18,Phone,Yes,-67.707715,-154.60717,Loved it 😊,"P796,P525,P102",4,No,"{""ref"": 5024, ""promo"": ""C""}",5024,C
+529,O'Neil O'Reilly,2021-11-10,2025-02-01,48,58445.0,Brazil,oneil41@example.com,7411173670,209.95,,Yes,-56.062691,62.085779,,"P668,P398,P847",,,"{""ref"": 1703, ""promo"": ""C""}",1703,C
+737,Mikhail Johnson,,2025-03-15,52,63476.0,Germany,mikhail21@hotmail.com,5461684446,-6.16,Email,Yes,-64.175498,-125.479612,,"P289,P620",,No,"{""ref"": 3080, ""promo"": ""C""}",3080,C
+484,Anne-Marie D'Amico,2024-03-13,,74,49082.0,Australia,annemarie37@gmail.com,2387351866,114.71,Phone,No,-3.439774,58.476244,spaced out,P617,3,No,"{""ref"": 5383, ""promo"": null}",5383,
+219,O'Neil Khan,2021-03-18,2025-05-09,,64939.0,Brazil,oneil33@hotmail.com,7209484131,286.02,Phone,No,4.752479,83.372228,,"P200,P649,P900,P152",1,No,"{""ref"": 2366, ""promo"": null}",2366,
+742,Alice Lopez,2021-09-10,2024-07-29,38,43000.0,Spain,alice74@example.com,2946403118,87.75,,No,-10.825985,51.824369,,P769,5,,"{""ref"": 1975, ""promo"": ""C""}",1975,C
+821,O'Neil Brown,2024-01-23,2025-11-07,13,71788.0,United States,oneil34@company.co.uk,7985294844,-26.49,,Yes,67.662886,145.90764,,"P883,P300",1,Yes,"{""ref"": 9561, ""promo"": ""A""}",9561,A
+856,Bob Smith,2022-02-12,2025-07-06,,82187.0,Germany,bob25@hotmail.com,+446111483240,180.87,,No,85.573866,26.482781,,"P831,P677,P405,P628",1,Yes,"{""ref"": 2053, ""promo"": ""B""}",2053,B
+963,José D'Amico,2023-03-20,2024-04-02,59,4541.0,Spain,josé31@gmail.com,7562202175,229.58,Email,No,29.201788,77.516032,Great service!,P862,1,,"{""ref"": 8477, ""promo"": ""B""}",8477,B
+610,O'Neil Smith,2024-02-07,2024-02-13,,64595.0,France,oneil1@gmail.com,9699132935,335.44,Phone,No,,,,P975,1,No,"{""ref"": 5690, ""promo"": ""B""}",5690,B
+486,Diana Smith,2025-05-08,2025-09-01,26,43765.0,United States,,+448110965984,225.7,,No,-19.357526,91.53539,,"P410,P222,P901",1,No,"{""ref"": 7661, ""promo"": ""C""}",7661,C
+126,Diana Khan,2021-11-05,,,98835.0,United States,diana89@company.co.uk,9411800537,181.67,Email,Yes,-68.958353,158.339565,,"P504,P787,P479",,Yes,"{""ref"": 3783, ""promo"": null}",3783,
+924,O'Neil Khan,2023-09-28,2024-02-16,,45252.0,France,oneil20@example.com,6816522350,175.9,Phone,No,-49.611064,1.621053,,"P850,P746",1,No,"{""ref"": 9460, ""promo"": ""C""}",9460,C
+62,Diana Smith,2023-11-25,2025-07-29,46,61745.0,Australia,diana74@hotmail.com,6800722903,89.17,Email,Yes,79.241443,27.170704,spaced out,"P358,P323,P577,P409",1,Yes,"{""ref"": 9380, ""promo"": ""C""}",9380,C
+82,Élodie O'Reilly,2023-04-12,2024-11-16,,96278.0,Spain,élodie2@hotmail.com,8857448906,196.74,Phone,No,-8.182608,45.920909,,"P468,P673,P670",,Yes,"{""ref"": 4259, ""promo"": ""B""}",4259,B
+681,Zoë Lopez,2022-03-19,,11,92957.0,United States,zoë74@example.com,0482492202,125.81,Email,Yes,-87.965543,103.453905,spaced out,"P213,P965",,No,"{""ref"": 8046, ""promo"": ""B""}",8046,B
+325,Diana Brown,2022-12-13,,31,123954.0,Brazil,diana23@example.com,4628055077,74.86,,No,,,,"P310,P678",5,Yes,"{""ref"": 6317, ""promo"": ""A""}",6317,A
+386,Élodie O'Reilly,2021-04-10,2025-11-13,,61885.0,United States,élodie36@company.co.uk,+442947638083,-8.16,Email,Yes,-71.239535,-41.575922,spaced out,"P211,P815,P718",2,No,"{""ref"": 3952, ""promo"": ""A""}",3952,A
+57,Charlie O'Reilly,2021-10-13,2024-04-30,79,,United States,charlie29@gmail.com,5250029218,-1.55,,No,-25.924918,92.8246,,"P239,P261,P849",3,No,"{""ref"": 6846, ""promo"": ""B""}",6846,B
+20,José Johnson,2022-04-22,2024-08-24,,62426.0,United Kingdom,josé30@example.com,2284210205,197.49,Email,Yes,55.339228,142.592868,,P587,4,,"{""ref"": 4629, ""promo"": ""A""}",4629,A
+979,Alice Johnson,2024-07-14,2024-02-20,45,36060.0,Brazil,alice95@example.com,8336597470,72.85,,No,33.017295,33.726463,Great service!,"P328,P634",4,Yes,"{""ref"": 8702, ""promo"": null}",8702,
+87,Bob O'Reilly,2022-10-16,2025-11-11,57,48270.0,Brazil,bob77@mail.org,8570862095,-17.05,,No,84.584592,123.162812,,"P727,P389",5,,"{""ref"": 2092, ""promo"": ""A""}",2092,A
+839,Mikhail Lopez,2024-03-07,2025-11-18,,32321.0,Spain,mikhail6@example.com,1575229508,90.76,Email,No,19.766297,-93.310626,,"P552,P970,P468,P505",3,Yes,"{""ref"": 6168, ""promo"": ""B""}",6168,B
+759,O'Neil Lopez,2024-07-02,2024-11-02,62,76623.0,Australia,oneil23@mail.org,2679406015,46.03,Phone,Yes,-47.353681,-145.092358,Loved it 😊,"P730,P238",5,,"{""ref"": 7394, ""promo"": ""B""}",7394,B
+650,Charlie O'Reilly Jr,2024-03-30,2025-11-09,25,27940.5,United Kingdom,charlie21@mail.org,7846797008,43.2,Email,,-88.054005,117.558387,Great service!,"P622,P337,P429",,No,"{""ref"": 3736, ""promo"": null}",3736,
+317,Zoë Johnson,2023-09-09,2025-06-15,59,76829.0,Brazil,zoë9@mail.org,5306935882,108.92,Email,Yes,-88.320308,-91.195609,,P832,5,Yes,"{""ref"": 7962, ""promo"": ""C""}",7962,C
+35,Anne-Marie García,2022-11-16,2025-07-06,72,65806.0,Spain,annemarie32@gmail.com,+11657120826,143.45,Email,No,-89.088915,-122.109101,Great service!,P767,1,No,"{""ref"": 7846, ""promo"": ""B""}",7846,B
+809,Sara García,2025-06-15,2024-04-14,83,57341.0,United States,sara28@hotmail.com,0420700026,199.65,Phone,No,-15.273782,-28.010796,,P534,5,No,"{""ref"": 4314, ""promo"": ""A""}",4314,A
+139,Anne-Marie Brown,2022-05-12,2025-01-07,,,United States,annemarie53@mail.org,0411807156,185.85,Email,No,-27.657721,-55.096847,Loved it 😊,"P109,P326,P860,P120",2,Yes,"{""ref"": 5967, ""promo"": ""B""}",5967,B
+767,Zoë Khan,2022-12-30,2024-12-08,31,30000.0,Germany,zoë64@company.co.uk,+449274622689,104.16,Email,,-14.689884,-51.18795,Loved it 😊,"P237,P979,P772,P126",1,Yes,"{""ref"": 5911, ""promo"": ""C""}",5911,C
+589,Bob Smith,2025-09-02,2024-10-27,34,99085.0,Australia,bob84@example.com,5052602706,54.53,,No,-48.802417,34.866676,,"P714,P286",2,,"{""ref"": 2798, ""promo"": ""B""}",2798,B
+905,O'Neil Lopez,2021-03-13,2025-06-08,48,71995.0,France,oneil8@hotmail.com,1436659453,98.51,Phone,Yes,64.414401,-70.234875,spaced out,"P323,P457",2,,"{""ref"": 7805, ""promo"": ""C""}",7805,C
+499,José García,2023-01-01,2023-12-21,,71551.0,Brazil,josé93@company.co.uk,7146220148,182.67,Phone,No,55.204834,174.549025,,"P498,P111",4,Yes,"{""ref"": 8679, ""promo"": null}",8679,
+539,Diana Khan,2022-02-12,2025-03-27,28,25473.0,Australia,diana52@gmail.com,+440151200393,144.31,Email,No,51.729665,-16.435648,,"P802,P343",1,,"{""ref"": 3581, ""promo"": null}",3581,
+801,Diana García,2024-04-23,,,38736.0,United States,diana87@mail.org,+445045686969,318.82,,Yes,-7.038299,118.335234,Great service!,"P225,P420,P752",2,No,"{""ref"": 7932, ""promo"": null}",7932,
+556,李 D'Amico,2021-12-06,2025-04-24,11,38292.0,Germany,李35@example.com,+14876507752,162.77,,No,0.020295,-31.695086,Great service!,"P778,P609",,Yes,"{""ref"": 8200, ""promo"": ""A""}",8200,A
+97,Charlie Khan,2024-11-01,2025-05-04,,57771.0,United States,charlie43@example.com,3557702727,15.64,,Yes,-76.344601,-133.6033,,"P668,P648,P119",3,Yes,"{""ref"": 3446, ""promo"": ""C""}",3446,C
+84,O'Neil O'Reilly,2025-10-05,2024-05-28,,6902.0,Germany,oneil70@hotmail.com,2400825478,-77.94,,Yes,15.0581,-152.015531,Great service!,"P293,P521,P674",4,No,"{""ref"": 4614, ""promo"": ""C""}",4614,C
+475,José Johnson,2023-07-14,,89,112238.0,Australia,josé82@hotmail.com,9082611035,-8.61,Email,Yes,0.108643,64.66332,,"P591,P491",4,,"{""ref"": 3838, ""promo"": ""B""}",3838,B
+765,Charlie Johnson,2024-02-17,2024-08-14,28,70609.0,Australia,charlie50@hotmail.com,3265720798,222.36,Phone,No,-17.506893,7.060203,,"P779,P436,P266,P817",4,No,"{""ref"": 7370, ""promo"": ""A""}",7370,A
+367,Bob Chen,2022-04-28,2024-11-05,,36939.0,Brazil,bob46@mail.org,+447041309091,249.23,,Yes,27.206565,43.534284,,"P236,P457,P370,P906",2,No,"{""ref"": 2392, ""promo"": ""A""}",2392,A
+874,Zoë Khan,2024-02-12,2024-09-14,,35000.0,United Kingdom,zoë58@gmail.com,6712747069,135.89,Email,No,-83.437011,-161.012177,,P778,5,No,"{""ref"": 8312, ""promo"": ""B""}",8312,B
+698,O'Neil Khan,2024-11-12,2024-04-06,29,82509.0,United States,oneil67@mail.org,8460363839,156.1,Email,Yes,-31.620712,63.53415,Great service!,"P573,P439,P804",2,Yes,"{""ref"": 9240, ""promo"": ""C""}",9240,C
+586,José Khan,2021-03-09,2025-06-25,58,87044.0,Germany,josé76@company.co.uk,0486108597,15.02,Email,No,-48.236728,-174.822679,Loved it 😊,"P380,P378,P608,P152",4,,"{""ref"": 7951, ""promo"": ""C""}",7951,C
+886,Alice Khan,2025-06-02,2025-07-30,,30000.0,Germany,alice86@gmail.com,+441974005975,204.32,,No,-56.871941,92.322392,,P116,3,Yes,"{""ref"": 9416, ""promo"": ""B""}",9416,B
+959,Sara Nguyen,2022-07-08,2024-10-01,,86798.0,Brazil,sara28@hotmail.com,+13398930904,49.66,Email,,27.03369,173.693729,Great service!,P411,3,,"{""ref"": 1006, ""promo"": ""B""}",1006,B
+761,Sara Nguyen,2023-04-06,2024-07-18,16,58797.0,Germany,sara8@company.co.uk,+445691070861,105.35,Email,Yes,-27.011186,101.673292,spaced out,P122,4,Yes,"{""ref"": 5017, ""promo"": ""C""}",5017,C
+919,Charlie Khan,2023-06-21,2023-12-28,,14000.0,Spain,charlie67@company.co.uk,0476762135,-71.36,Phone,No,-59.550859,171.884363,Loved it 😊,"P800,P411",5,,"{""ref"": 6942, ""promo"": ""B""}",6942,B
+402,Sara Khan,2024-07-13,2024-05-12,44,31406.0,France,sara13@example.com,0412260001,128.68,,Yes,-87.89281,-28.067666,,"P858,P767,P777",5,Yes,"{""ref"": 4567, ""promo"": ""C""}",4567,C
+760,Mikhail García,2023-07-24,,16,72404.0,Spain,mikhail99@mail.org,0600126646,77.17,Email,No,31.958245,16.894395,,P148,5,Yes,"{""ref"": 6061, ""promo"": ""C""}",6061,C
+393,Anne-Marie Brown Jr,2024-02-05,2024-09-23,43,41200.0,United Kingdom,annemarie50@example.com,3727768576,94.48,Email,No,1.334149,134.720109,Great service!,"P538,P928,P171",5,No,"{""ref"": 1323, ""promo"": ""A""}",1323,A
+960,O'Neil Lopez,2021-05-05,2024-08-17,,56870.0,Brazil,oneil25@company.co.uk,+16367717752,187.75,Email,Yes,-82.809365,-49.574344,spaced out,"P824,P653,P747",1,,"{""ref"": 5338, ""promo"": ""A""}",5338,A
+746,Sara Khan,2024-12-17,2024-05-26,,,United Kingdom,sara11@example.com,0459602769,227.7,,No,-15.454608,164.86051,,P967,3,No,"{""ref"": 3452, ""promo"": ""C""}",3452,C
+272,Unknown,2021-02-19,2024-10-16,,101814.0,Germany,,0950556057,153.52,Phone,No,-6.26299,-158.348757,,"P222,P739,P930",3,No,"{""ref"": 6112, ""promo"": null}",6112,
+507,Anne-Marie Chen,2025-06-29,2025-06-08,66,79473.0,United States,annemarie90@gmail.com,+12022017545,156.62,Email,,80.47632,-1.346849,,P989,4,Yes,"{""ref"": 1293, ""promo"": ""A""}",1293,A
+435,Diana Khan,2025-09-24,2025-04-26,42,72000.0,France,diana89@example.com,+447930148116,68.68,Phone,Yes,45.617026,96.812202,,"P139,P254",4,Yes,"{""ref"": 7622, ""promo"": ""A""}",7622,A
+649,Sara Khan,,2023-12-06,33,64995.0,United States,sara60@mail.org,3267011678,141.12,,Yes,28.26549,143.419128,Great service!,"P427,P198",2,No,"{""ref"": 8248, ""promo"": ""B""}",8248,B
+943,Zoë Nguyen Jr,2021-08-29,2024-11-15,50,31157.0,Germany,zoë73@example.com,6123190024,180.38,,No,-61.854815,90.647339,,"P441,P309",5,No,"{""ref"": 8118, ""promo"": null}",8118,
+808,Charlie Lopez,2023-09-10,2025-03-19,,85315.0,United Kingdom,charlie16@gmail.com,0447980117,107.35,,No,0.993743,2.792822,spaced out,"P874,P473,P560,P706",2,No,"{""ref"": 8555, ""promo"": ""C""}",8555,C
+562,Mikhail Smith Sr,2025-11-06,2025-02-15,,87411.0,Germany,mikhail81@hotmail.com,0433728756,69.95,Email,Yes,-8.76706,-113.960809,spaced out,"P380,P752,P567,P828",5,No,"{""ref"": 2060, ""promo"": null}",2060,
+208,O'Neil Lopez,2025-10-04,2025-07-21,23,97369.5,Germany,oneil41@hotmail.com,0406601382,176.72,Phone,Yes,53.376712,-6.651953,Great service!,"P380,P674,P459",1,,"{""ref"": 8585, ""promo"": ""A""}",8585,A
+320,Mikhail Johnson,2021-07-06,2025-07-14,,56649.0,Germany,mikhail24@gmail.com,9671500666,121.18,,Yes,46.978337,-167.287912,,"P388,P101",5,,"{""ref"": 5405, ""promo"": null}",5405,
+133,Bob O'Reilly,2025-02-23,2025-03-26,26,28883.0,United Kingdom,bob55@company.co.uk,0450720811,-22.3,,Yes,-6.838955,161.022002,,P746,3,No,"{""ref"": 7586, ""promo"": ""C""}",7586,C
+51,Alice Khan,2021-11-14,2025-04-24,65,87223.0,France,alice89@gmail.com,0498364037,125.14,Email,No,48.59884,-102.30443,,"P981,P959,P682,P530",1,Yes,"{""ref"": 2106, ""promo"": ""A""}",2106,A
+239,Mikhail Nguyen,2025-10-12,2025-06-21,71,,Spain,mikhail42@example.com,+13060906913,-208.65,,No,-53.666379,62.435676,,"P560,P866,P343,P799",4,No,"{""ref"": 3509, ""promo"": null}",3509,
+565,Mikhail O'Reilly,2021-02-21,2025-01-12,,65282.0,United States,mikhail6@hotmail.com,+12626930326,216.01,,No,-11.974998,178.985647,Great service!,P572,1,,"{""ref"": 7243, ""promo"": ""B""}",7243,B
+593,Bob Brown,2023-03-13,2025-02-24,80,60092.0,United States,bob44@mail.org,+18196954487,200.92,Email,Yes,-40.448122,-123.765635,,"P854,P131,P622",3,Yes,"{""ref"": 4888, ""promo"": ""C""}",4888,C
+451,Élodie Brown,2023-12-21,2025-04-01,36,56565.0,United States,élodie70@example.com,0302853272,151.24,Phone,Yes,-73.927886,67.326936,spaced out,P268,3,No,"{""ref"": 2744, ""promo"": ""B""}",2744,B
+32,Mikhail D'Amico,2025-08-02,2025-01-16,,80000.0,United Kingdom,mikhail35@company.co.uk,+449632595327,21.53,Phone,Yes,57.099996,19.872292,Loved it 😊,"P697,P461",5,,"{""ref"": 8710, ""promo"": ""C""}",8710,C
+122,Mikhail Lopez,2024-09-22,2024-06-05,,47809.0,Australia,mikhail9@hotmail.com,4936312303,85.4,,,-60.432156,113.246899,Loved it 😊,"P379,P239",3,,"{""ref"": 3883, ""promo"": ""A""}",3883,A
+212,Charlie D'Amico,2022-02-19,2024-10-21,,35825.0,United States,charlie86@company.co.uk,1978575851,116.18,Phone,Yes,,-46.431897,,"P627,P932",4,Yes,"{""ref"": 1652, ""promo"": ""A""}",1652,A
+352,Alice Johnson,2024-02-02,2025-07-19,36,52704.0,Australia,alice52@example.com,,-5.06,Email,No,87.298138,97.924491,Loved it 😊,P388,5,,"{""ref"": 2833, ""promo"": ""A""}",2833,A
+455,Charlie Lopez,2024-01-20,2024-01-17,,75000.0,France,charlie3@example.com,3271630335,4.49,Phone,Yes,,,Great service!,P839,,Yes,"{""ref"": 8264, ""promo"": ""A""}",8264,A
+303,Bob Chen,2025-02-20,,70,63000.0,France,bob58@hotmail.com,+443393049366,90.77,Email,Yes,-77.173789,-175.640949,,"P202,P192",5,No,"{""ref"": 6523, ""promo"": ""A""}",6523,A
+709,Sara Chen,2022-07-02,2024-10-12,26,42194.0,United States,sara16@mail.org,0475788273,214.94,,No,16.823049,-174.15236,Loved it 😊,"P965,P494,P521,P127",5,Yes,"{""ref"": 6488, ""promo"": ""A""}",6488,A
+89,Anne-Marie Brown,2022-07-23,2024-11-17,,-61174.0,United States,annemarie77@gmail.com,3350488899,83.99,,No,-8.902056,-133.502611,,"P194,P684,P509",,No,"{""ref"": 3832, ""promo"": null}",3832,
+326,Mikhail García,2022-07-23,,42,111000.0,Australia,mikhail91@company.co.uk,0695354120,216.67,,Yes,,31.764229,,P180,2,Yes,"{""ref"": 5253, ""promo"": null}",5253,
+324,O'Neil Johnson,2022-02-08,2024-02-02,57,21858.0,Germany,oneil17@mail.org,+441982734813,221.01,Email,Yes,52.95552,-146.52337,,"P801,P287",2,,"{""ref"": 6897, ""promo"": null}",6897,
+256,O'Neil García,2022-07-20,,38,64497.0,United Kingdom,oneil88@mail.org,1122299077,231.36,,,-33.964614,39.720162,,"P134,P385,P546,P670",,No,"{""ref"": 7575, ""promo"": ""B""}",7575,B
+893,José Smith,2022-02-14,2025-04-11,,40529.0,France,josé55@hotmail.com,0487733521,228.09,,No,85.791175,-44.207358,,"P331,P262,P189,P640",3,Yes,"{""ref"": 1998, ""promo"": ""C""}",1998,C
+571,Élodie Chen,2021-09-11,2024-12-04,,38000.0,United Kingdom,élodie74@mail.org,0424343548,232.27,Phone,,-59.421419,-109.808928,Great service!,"P616,P562",1,No,"{""ref"": 6408, ""promo"": ""C""}",6408,C
+546,Unknown,2021-02-23,2024-07-25,24,26223.0,France,,+17847214617,14.2,Email,No,59.140008,104.145425,,"P556,P985,P959,P538",4,,"{""ref"": 9876, ""promo"": null}",9876,
+551,Alice O'Reilly,2023-08-15,2024-08-29,,37032.0,Australia,alice44@company.co.uk,0446733229,86.61,,No,-60.248792,-179.282831,,P110,5,Yes,"{""ref"": 6124, ""promo"": ""C""}",6124,C
+360,Anne-Marie Brown,2023-05-29,2024-11-26,23,60605.0,Germany,annemarie15@company.co.uk,0473449305,232.98,Phone,Yes,,,,"P345,P945",4,Yes,"{""ref"": 9404, ""promo"": null}",9404,
+52,Alice Smith,2024-04-25,2024-02-16,,41740.0,United Kingdom,alice94@hotmail.com,+449904210202,137.32,Email,Yes,-80.69729,11.287667,,P889,5,Yes,"{""ref"": 5308, ""promo"": ""A""}",5308,A
+876,Sara Smith,2024-02-12,2025-07-03,,114248.0,Spain,sara32@mail.org,9225437636,6.11,Phone,Yes,12.76327,-60.326391,Loved it 😊,"P711,P875,P440",3,Yes,"{""ref"": 7963, ""promo"": ""C""}",7963,C
+939,Bob Khan,2024-10-19,2025-06-25,,16357.0,Australia,bob78@mail.org,0445892251,159.58,Email,No,62.075535,-50.516798,spaced out,"P475,P422,P204,P266",5,,"{""ref"": 6457, ""promo"": null}",6457,
+773,Mikhail O'Reilly,2025-11-28,,82,59192.0,Spain,mikhail62@hotmail.com,+13151861759,171.24,Email,,-58.606332,-10.206183,,"P760,P202,P724",5,No,"{""ref"": 3967, ""promo"": ""C""}",3967,C
+103,Zoë Johnson,2022-03-14,2025-10-09,76,54475.0,Germany,zoë39@mail.org,0404904712,169.13,Email,Yes,-56.786217,-104.634244,Great service!,P718,4,Yes,"{""ref"": 3873, ""promo"": ""C""}",3873,C
+196,Bob García,2025-07-24,2025-07-25,,,France,bob57@mail.org,4405809351,123.71,,No,23.726435,-86.470711,,P757,,Yes,"{""ref"": 7686, ""promo"": ""C""}",7686,C
+680,Anne-Marie D'Amico Sr,2021-10-27,,,72280.0,France,annemarie93@company.co.uk,+10667884573,91.36,Email,,76.763484,-28.934142,Loved it 😊,"P454,P372",,Yes,"{""ref"": 1250, ""promo"": null}",1250,
+806,Charlie Brown,2023-04-20,2024-02-17,,,Australia,charlie85@hotmail.com,+449074390648,228.18,Email,Yes,-64.934267,-176.142493,,"P113,P798,P589",5,,"{""ref"": 1006, ""promo"": ""A""}",1006,A
+629,José Johnson,2023-10-18,2024-02-28,42,6735.0,United States,josé46@hotmail.com,0483187309,181.46,,No,1.773722,0.459232,Loved it 😊,P233,3,Yes,"{""ref"": 6101, ""promo"": ""C""}",6101,C
+125,Anne-Marie O'Reilly,2021-06-23,2024-04-04,,101910.0,United States,annemarie83@mail.org,4206969421,-146.15,,No,-20.89958,15.67903,,P329,3,Yes,"{""ref"": 9096, ""promo"": null}",9096,
+405,O'Neil D'Amico Jr,2023-08-04,2025-11-27,30,104382.0,France,oneil69@mail.org,0918580558,24.51,,Yes,-34.86357,104.034658,,"P354,P716,P782",4,Yes,"{""ref"": 1828, ""promo"": ""C""}",1828,C
+731,Sara Lopez,2021-12-17,2024-08-18,22,17000.0,France,sara31@example.com,3010753502,-23.51,Email,No,28.744249,-20.867968,,"P285,P333",2,,"{""ref"": 6271, ""promo"": null}",6271,
+288,Anne-Marie García,2021-02-12,2025-04-18,,98268.0,Germany,annemarie57@hotmail.com,3893595382,217.5,Email,Yes,-62.635526,-157.914134,,P245,1,,"{""ref"": 3412, ""promo"": null}",3412,
+832,Alice Nguyen,2024-12-18,2025-06-26,,50002.0,Germany,alice27@company.co.uk,3109156830,141.54,Phone,Yes,86.626364,-42.61806,spaced out,"P855,P980",4,,"{""ref"": 8594, ""promo"": ""A""}",8594,A
+48,Anne-Marie García,2021-10-04,,85,83850.0,France,annemarie39@gmail.com,+441339596292,172.11,Email,No,70.200962,-58.321744,spaced out,"P396,P686,P373",1,No,"{""ref"": 7743, ""promo"": ""A""}",7743,A
+726,Mikhail O'Reilly,2021-02-11,,,-25854.0,United States,mikhail86@example.com,+17824116434,108.08,Phone,No,36.312889,20.327269,,"P998,P398,P774",5,No,"{""ref"": 3079, ""promo"": ""B""}",3079,B
+588,Zoë D'Amico,,,,66232.0,Spain,zoë53@example.com,0463346746,203.61,,Yes,14.571068,176.644497,,"P301,P941,P902,P684",2,Yes,"{""ref"": 5647, ""promo"": ""A""}",5647,A
+608,Bob Khan,2024-11-10,,42,,France,bob17@mail.org,3552620294,45.86,Phone,Yes,65.638606,-124.226888,,"P397,P863",2,No,"{""ref"": 3251, ""promo"": ""B""}",3251,B
+434,李 Nguyen,2021-08-02,2024-04-19,52,83828.0,France,李2@hotmail.com,1126649719,161.05,Phone,No,-36.968509,-174.8465,,P207,5,Yes,"{""ref"": 2861, ""promo"": null}",2861,
+675,李 Chen,2022-08-03,2025-06-06,55,74588.0,United Kingdom,李98@hotmail.com,8825269901,109.64,Phone,No,50.993637,-84.265758,,"P906,P337",4,Yes,"{""ref"": 7888, ""promo"": null}",7888,
+264,Bob Khan,2024-03-29,2024-02-18,33,30310.0,Australia,bob60@hotmail.com,1450576619,144.79,,No,42.637274,130.606948,Loved it 😊,"P618,P269,P111",3,Yes,"{""ref"": 1404, ""promo"": ""B""}",1404,B
+361,Charlie Lopez,2023-03-26,2025-01-13,24,70707.0,United States,charlie14@example.com,+447177629691,105.03,Email,Yes,-60.797987,-175.461293,,"P449,P153,P724",,Yes,"{""ref"": 1790, ""promo"": ""C""}",1790,C
+76,Diana Johnson,2022-03-04,2025-10-16,82,23797.0,Germany,diana33@company.co.uk,7790827231,7.4,Phone,,56.303922,161.009488,spaced out,P593,4,Yes,"{""ref"": 4992, ""promo"": ""A""}",4992,A
+467,Anne-Marie O'Reilly,2023-02-02,2024-09-01,,61272.0,United Kingdom,annemarie71@hotmail.com,0431681636,133.87,Phone,,50.467702,-15.121527,,"P855,P489",3,,"{""ref"": 8964, ""promo"": null}",8964,
+300,Mikhail Lopez,2025-08-16,2025-06-06,,76948.0,Spain,mikhail22@gmail.com,0414388232,80.97,Phone,No,-83.083257,144.634317,,"P527,P225,P600",4,No,"{""ref"": 3647, ""promo"": null}",3647,
+535,Zoë Khan,2020-12-18,2024-12-31,,42106.0,Spain,zoë72@mail.org,3976309007,174.56,Email,Yes,31.1169,-150.786296,,"P383,P212,P970",2,,"{""ref"": 7980, ""promo"": ""B""}",7980,B
+585,Sara Nguyen,2022-06-15,,24,53897.0,United Kingdom,sara85@mail.org,+443806799673,116.86,Phone,Yes,51.072885,23.825049,Loved it 😊,"P285,P542,P412,P329",4,,"{""ref"": 8189, ""promo"": ""B""}",8189,B
+494,Bob Chen,2025-01-23,2025-06-16,,90894.0,Brazil,,4943436877,34.32,Email,Yes,48.802107,55.674247,,P598,1,Yes,"{""ref"": 4448, ""promo"": ""C""}",4448,C
+528,Diana Chen,2022-06-02,2024-03-13,,54265.0,Germany,diana40@hotmail.com,8058771555,116.52,,Yes,14.92669,-88.883446,,P275,1,,"{""ref"": 5365, ""promo"": null}",5365,
+169,O'Neil Khan,2024-03-13,2024-05-25,38,75000.0,Australia,oneil46@example.com,1721314519,134.22,Email,No,67.13025,83.600959,,"P714,P285,P795",5,Yes,"{""ref"": 6707, ""promo"": ""A""}",6707,A

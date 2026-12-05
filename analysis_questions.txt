@@ -1,0 +1,6 @@
+Which promo group makes the most purchases and which age group buys it most?
+What is the average feedback score in each country?
+What percentage of customers canceled, and what is their average feedback score?
+Do canceled customers spend less than active customers?
+How many customers signed up per year?
+What is the age distribution of customers, and which age group is the biggest?
