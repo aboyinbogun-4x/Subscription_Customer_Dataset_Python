@@ -2,20 +2,18 @@
 
 ![Dashboard](Screenshots/dashboard.png)
 
-A data cleaning and analysis project on 1,000 subscription customers. The dataset was messy on purpose (mixed date formats, misspelled countries, prices written as text, fake emails and more). I cleaned it with **Python (pandas)** and built an interactive dashboard in **Power BI** to answer 6 business questions.
+This is a customer dataset that came very messy on purpose. I cleaned it in Python (pandas), then built a dashboard in Power BI to answer 6 questions about the customers.
 
-## Project files
+## What's in this folder
 
-| File | What it is |
-|---|---|
-| `data_cleaning_challenge.csv` | The original messy data |
-| `data_cleaning.ipynb` | Python notebook with every cleaning step |
-| `cleaned_data.csv` | The cleaned data (feeds Power BI) |
-| `subscription_customer_dashboard.pbix` | The Power BI dashboard |
-| `analysis_questions.txt` | The 6 questions the project answers |
-| `Screenshots/dashboard.png` | Picture of the dashboard |
+- `data_cleaning_challenge.csv` - the original messy data
+- `data_cleaning.ipynb` - my Python notebook with all the cleaning steps
+- `cleaned_data.csv` - the cleaned data I loaded into Power BI
+- `subscription_customer_dashboard.pbix` - the dashboard
+- `analysis_questions.txt` - the 6 questions
+- `Screenshots/dashboard.png` - a picture of the dashboard
 
-## The 6 questions
+## The questions
 
 1. Which promo group makes the most purchases, and which age group buys it most?
 2. What is the average feedback score in each country?
@@ -24,52 +22,46 @@ A data cleaning and analysis project on 1,000 subscription customers. The datase
 5. How many customers signed up per year?
 6. What is the age distribution of customers, and which age group is the biggest?
 
-## Data cleaning (Python)
+## How I cleaned the data
 
-The file was loaded with every column as text, so nothing was changed by accident. It started with **1,020 rows and 19 columns**.
+I loaded everything as text first, so pandas wouldn't change anything on its own. The file had 1,020 rows. I removed 20 exact duplicates, which left 1,000 rows. After that I went through the columns one by one.
 
-**Step 1: Remove duplicates.** 20 exact duplicate rows were removed, leaving **1,000 rows**.
-
-**Step 2: Clean each column.**
-
-| Column | Problem found | What I did |
+| Column | What was wrong | What I did |
 |---|---|---|
-| `name` | 5 rows had the text `name,signup_date,age,income` instead of a name, 30 were empty, extra spaces, mixed upper/lower case, `Jr`/`Sr` stuck to the surname (`ChenJr.`) | Fake text made empty, spaces trimmed, case fixed, suffix separated (`Chen Jr`), all 35 empty names set to `Unknown` |
-| `signup_date` | 8 different date formats, a time added to some, `—` symbols | Time removed, `—` made empty, converted to real dates. 24 empty |
-| `last_login` | Same date problems, plus `never` (108 rows) | Same fix. `never` made empty (no login date exists). 135 empty |
-| `age` | `24 yrs` style values, `unknown` (252 rows) | Turned into whole numbers, `unknown` made empty. 496 empty |
-| `income` | `$`, `€`, `USD`, `AUD`, commas, `$57k`, brackets for negatives `($92,095)` | Symbols removed, `k` turned into 000, brackets turned into a minus sign, converted to numbers. 43 empty |
-| `country` | 17 spellings of 7 countries (`Uk`, `Untied States`, `AUS`, `DEU`, `Brasil`, `España`) | Merged into 7 countries |
-| `email` | Fake values (`@missing.com`, `unknown@`, `noemail`, `user at domain.com`), `at` instead of `@`, a dot at the end | Fake values made empty, `at` turned into `@`, dot removed. 47 empty |
-| `phone` | Mixed formats, extensions (`ext.123`, `x99`) | Extensions, spaces, dashes and brackets removed. 31 empty |
-| `purchase_amount` | `$` and commas, text instead of numbers | Symbols removed, converted to numbers |
-| `preferred_contact` | `Phone`/`phone`, `email`/`Email`/`E-mail`, `—` | Merged into `Phone` and `Email`, `—` made empty. 382 empty |
-| `subscription` | `Y`, `Yes`, `TRUE`, `1`, `Subscribed`, `N`, `No`, `FALSE`, `0`, `unsubscribed` | Made `Yes` or `No`. 89 empty |
-| `latitude` | `9999` placeholder (34 rows), `N` letter at the end, 18 impossible values (above 90 or below -90) | Placeholder and impossible values made empty, letter removed. 52 empty |
-| `longitude` | `9999` placeholder (34 rows), `E` letter at the end | Placeholder made empty, letter removed. 34 empty |
-| `comments` | Extra spaces, `no comment`, reference codes (`REF: 000123`), script code | Spaces trimmed, the last three kinds made empty. Only 3 real comments remain (361 rows) |
-| `product_codes` | Some separated with `\|`, some with a comma at the end | One format: `P123,P456` |
-| `feedback_score` | The word `five`, and `no score` | `five` turned into 5, `no score` made empty. 85 empty |
-| `canceled` | `Y`, `yes`, `N`, `no` | Made `Yes` or `No`. 300 empty kept as empty |
-| `extra_json` | Two values stored in one text field | Split into `ref_id` and `promo_group` (A, B, C). 259 have no promo |
+| name | 5 rows had the text "name,signup_date,age,income" instead of a name. 30 were empty. Extra spaces, mixed capital letters, and Jr/Sr stuck to the surname ("ChenJr.") | Made the fake text empty, trimmed spaces, fixed the capitals, put a space before Jr/Sr, and wrote "Unknown" for the 35 empty names |
+| signup_date | 8 different date formats, a time on some, and "—" symbols | Removed the time, made "—" empty, converted to real dates. 24 are empty |
+| last_login | Same date problems, and 108 rows say "never" | Same fix. "never" became empty because there's no date to show. 135 are empty |
+| age | Values like "24 yrs", and 252 say "unknown" | Kept only the number, made "unknown" empty. 496 are empty |
+| income | $, €, USD, AUD, commas, "$57k", and brackets for negatives like ($92,095) | Removed the symbols, turned k into 000, turned brackets into a minus sign, and converted to numbers. 43 are empty |
+| country | 17 spellings for 7 countries (Uk, Untied States, AUS, DEU, Brasil, España) | Merged them into 7 countries |
+| email | Fake emails (@missing.com, unknown@, noemail, user at domain.com), "at" instead of "@", and a dot at the end | Made the fake ones empty, fixed the "@", removed the dot. 47 are empty |
+| phone | Mixed formats and extensions (ext.123, x99) | Removed the extensions, spaces, dashes and brackets. 31 are empty |
+| purchase_amount | Had $ and commas, so it was text | Removed them and converted to numbers |
+| preferred_contact | Phone/phone, email/Email/E-mail, and "—" | Two values left (Phone, Email). "—" became empty. 382 are empty |
+| subscription | Y, Yes, TRUE, 1, Subscribed, N, No, FALSE, 0, unsubscribed | Made everything Yes or No. 89 are empty |
+| latitude | 34 rows with 9999, an "N" letter at the end, and 18 values that can't be real (above 90 or below -90) | Made the 9999 and the impossible values empty, removed the letter. 52 are empty |
+| longitude | 34 rows with 9999 and an "E" at the end | Same idea. 34 are empty |
+| comments | Extra spaces, "no comment", reference codes, and some script code | Trimmed spaces and made the rest empty. Only 361 real comments are left, and they're just 3 different ones |
+| product_codes | Some used "\|" and some had a comma at the end | One format: P123,P456 |
+| feedback_score | The word "five" and "no score" | "five" became 5, "no score" became empty. 85 are empty |
+| canceled | Y, yes, N, no | Yes or No. The 300 empty ones stayed empty |
+| extra_json | Two values packed into one text field | Split into ref_id and promo_group (A, B or C). 259 have no promo |
 
-**Result:** 1,000 rows and 21 columns (the original 19 plus `ref_id` and `promo_group`), with the right data type in every column.
+In the end I had 1,000 rows and 21 columns (the 19 original ones plus ref_id and promo_group).
 
-**Rule I followed:** missing values were left empty and never guessed. Filling in 496 missing ages or 300 missing cancel statuses would have added invented data to the analysis.
+One decision I kept the same everywhere: I left missing values empty instead of guessing them. I didn't want to invent 496 ages or 300 cancel statuses and show them like real data.
 
-## Dashboard (Power BI)
+## The dashboard
 
-- 5 summary cards with trend lines: total customers, cancel %, average feedback, median purchase, feedback of canceled customers
-- 5 charts, one for each question
-- Filters: year, country, promo group, canceled, age group
-- A `Dim_Date` calendar table linked to `signup_date`
-- DAX measures and calculated columns for age groups and the cancel rate
+I built it in Power BI. It has five cards at the top (total customers, cancel %, average feedback, median purchase and feedback of canceled customers), each with a small trend line. Under them are five charts, one for each question, and a filter panel for year, country, promo group, canceled and age group.
 
-## Key findings
+I also made a date table linked to signup_date, and used DAX for the age groups and the cancel rate.
 
-**1. Promo group.** Group **C** has the most purchases (267), ahead of A (237) and B (237). In group C, the biggest age group is **26-35** (32 customers).
+## What I found
 
-**2. Feedback by country.** Brazil is highest and the UK is lowest, but the gap is small. The overall average is 3.07.
+1. **Promo group:** group C has the most purchases (267), ahead of A and B (237 each). Inside group C, the biggest age group is 26-35 (32 customers).
+
+2. **Feedback by country:** Brazil is the highest and the UK is the lowest, but the gap is small. The overall average is 3.07.
 
 | Country | Average feedback |
 |---|---|
@@ -81,11 +73,11 @@ The file was loaded with every column as text, so nothing was changed by acciden
 | United States | 2.99 |
 | United Kingdom | 2.92 |
 
-**3. Cancellations.** **51.43%** of customers canceled (360 of the 700 with a known status). Their average feedback is **3.00**, against **3.08** for active customers.
+3. **Cancellations:** 51.43% of customers canceled (360 out of the 700 where I know the status). Their average feedback is 3.00, and for active customers it's 3.08.
 
-**4. Spending.** Canceled customers do **not** spend less. The median purchase is **124.98** for canceled and **122.56** for active customers, so the two groups spend about the same.
+4. **Spending:** canceled customers don't spend less. The median purchase is 124.98 for canceled and 122.56 for active customers, so they spend about the same.
 
-**5. Sign-ups per year.** About 200 a year.
+5. **Sign-ups per year:** roughly 200 a year.
 
 | Year | Sign-ups |
 |---|---|
@@ -96,7 +88,7 @@ The file was loaded with every column as text, so nothing was changed by acciden
 | 2024 | 176 |
 | 2025 | 193 |
 
-**6. Age.** The biggest group is **26-35** (107 customers), followed by 36-45 (100).
+6. **Age:** the biggest group is 26-35 (107 customers), then 36-45 (100).
 
 | Age group | Customers |
 |---|---|
@@ -108,17 +100,23 @@ The file was loaded with every column as text, so nothing was changed by acciden
 | 56-65 | 55 |
 | 65+ | 87 |
 
-## Limitations
+## Things to keep in mind
 
-- **Missing ages.** 496 customers have no age, so the age results cover only 504 customers.
-- **Missing cancel status.** 300 customers have no cancel status, so the cancel rate is 360 out of 700, not out of 1,000.
-- **Missing sign-up dates.** 24 customers have no sign-up date and do not appear in the yearly chart. 2020 is only December, and December 2025 is only the first two days.
-- **Very large purchases.** 11 purchase amounts are far above normal (10 between 5,972 and 32,480, and one of -3,357), while most purchases are between 60 and 180. For this reason I used the **median** purchase and not the average. These amounts also change question 1: by total purchase value, promo A comes first, but only because 6 of these amounts are in group A. Without them, group C leads again, which matches the purchase count.
-- **Negative purchases.** 89 purchase amounts are negative. They could be refunds, so I kept them.
-- **Currencies.** Incomes appear in USD, EUR and AUD, and no conversion was done. Income is not used in the 6 questions.
-- **Date format assumption.** Dates with slashes (`22/02/2023`) were read as day/month/year, and dates with dashes (`12-15-22`) as month-day-year. This was based on the values in the file.
-- **Other assumptions.** In `subscription`, `1` was read as Yes and `0` as No. `Jr` and `Sr` were kept as part of the name. Phone numbers were cleaned for format only, not checked to be real.
-- **Small differences.** The gaps in feedback between countries, and between canceled and active customers, are small. This analysis shows patterns in the data, not causes.
+- 496 customers have no age, so the age results only cover 504 customers.
+- 300 customers have no cancel status, so the cancel rate is out of 700, not 1,000.
+- 24 customers have no signup date, so they're missing from the yearly chart. 2020 is only December, and December 2025 is only the first two days.
+- 11 purchase amounts are way bigger than the rest (10 between 5,972 and 32,480, plus one of -3,357). Most purchases are between 60 and 180. Because of those, I used the median instead of the average for purchases. They also change question 1: if you add up the purchase amounts, promo A comes first, but only because 6 of those big amounts are in group A. Without them, C is first again, same as the purchase count.
+- 89 purchase amounts are negative. They might be refunds, so I kept them.
+- Incomes are in USD, EUR and AUD and I didn't convert them. Income isn't used in any of the 6 questions.
+- I read dates with slashes (22/02/2023) as day/month/year and dates with dashes (12-15-22) as month-day-year. I picked this by looking at the values in the file, so it's an assumption.
+- In subscription I read 1 as Yes and 0 as No. I kept Jr and Sr as part of the name, and I only fixed the format of the phone numbers, I didn't check if they're real.
+- The differences in feedback between countries, and between canceled and active customers, are small. This shows patterns in the data, not reasons.
+
+## My notes
+
+The date columns took me the longest, because the same format could mean two different things depending on the separator. The most useful decision was to leave the missing values empty and say so, instead of filling them in.
+
+If I did this again, I would check the large purchase amounts with whoever owns the data before deciding what to do with them.
 
 ## Tools
 
